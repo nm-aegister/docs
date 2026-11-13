@@ -59,7 +59,8 @@ tokens and your console session. Some costly calls have their own limit, also pe
 |---|---|
 | AI task fill (`POST …/tasks/{tid}/prefill`) | 20 an hour |
 | Cloud Defender web app check (precheck) | 30 a minute |
-| Reports and PDF exports | 10 a minute |
+| V-CISO workflow report (`GET …/workflows/{wid}/report`) | 30 a minute |
+| Cloud Defender, Threat Blocker and threat-intelligence PDF exports | 10 a minute |
 
 Aegister can also set a daily cap on a token, or on one endpoint for your account. Over a limit the
 call answers HTTP `429` with a `Retry-After` header, in seconds:

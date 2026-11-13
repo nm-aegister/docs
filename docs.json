@@ -333,6 +333,7 @@
                     "group": "Branding",
                     "pages": [
                       "api-reference/it/organizations/get-organization-branding",
+                      "api-reference/it/organizations/download-organization-logo",
                       "api-reference/it/organizations/upload-organization-logo",
                       "api-reference/it/organizations/refresh-organization-logo",
                       "api-reference/it/organizations/update-organization-branding",
@@ -376,7 +377,9 @@
                       "api-reference/it/notifications/mark-all-notifications-as-read",
                       "api-reference/it/notifications/dismiss-notification",
                       "api-reference/it/notifications/dismiss-all-notifications",
-                      "api-reference/it/notifications/restore-notifications"
+                      "api-reference/it/notifications/restore-notifications",
+                      "api-reference/it/notifications/get-notification-switches",
+                      "api-reference/it/notifications/update-notification-switches"
                     ]
                   },
                   {
@@ -716,6 +719,7 @@
                     "group": "Branding",
                     "pages": [
                       "api-reference/organizations/get-organization-branding",
+                      "api-reference/organizations/download-organization-logo",
                       "api-reference/organizations/upload-organization-logo",
                       "api-reference/organizations/refresh-organization-logo",
                       "api-reference/organizations/update-organization-branding",
@@ -759,7 +763,9 @@
                       "api-reference/notifications/mark-all-notifications-as-read",
                       "api-reference/notifications/dismiss-notification",
                       "api-reference/notifications/dismiss-all-notifications",
-                      "api-reference/notifications/restore-notifications"
+                      "api-reference/notifications/restore-notifications",
+                      "api-reference/notifications/get-notification-switches",
+                      "api-reference/notifications/update-notification-switches"
                     ]
                   },
                   {

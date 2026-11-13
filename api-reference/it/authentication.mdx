@@ -60,7 +60,8 @@ sempre per utente:
 |---|---|
 | Compilazione AI di un'attività (`POST …/tasks/{tid}/prefill`) | 20 all'ora |
 | Verifica di un'applicazione web Cloud Defender (precheck) | 30 al minuto |
-| Report ed esportazioni PDF | 10 al minuto |
+| Report di un workflow V-CISO (`GET …/workflows/{wid}/report`) | 30 al minuto |
+| Esportazioni PDF di Cloud Defender, Threat Blocker e threat intelligence | 10 al minuto |
 
 Aegister può inoltre impostare un limite giornaliero su un token, o su un endpoint per il tuo
 account. Oltre un limite la chiamata risponde HTTP `429` con un header `Retry-After`, in secondi:
