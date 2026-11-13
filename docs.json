@@ -41,7 +41,8 @@
                 "pages": [
                   "documentation/it/vciso/what-is-vciso",
                   "documentation/it/vciso/how-to-get-started",
-                  "documentation/it/vciso/notify-an-incident-to-acn"
+                  "documentation/it/vciso/notify-an-incident-to-acn",
+                  "documentation/it/vciso/csirt-bulletins"
                 ]
               },
               {
@@ -184,6 +185,14 @@
                           "api-reference/it/v-ciso/delete-incident-attachment"
                         ]
                       }
+                    ]
+                  },
+                  {
+                    "group": "Bollettini CSIRT",
+                    "pages": [
+                      "api-reference/it/v-ciso/list-csirt-bulletins",
+                      "api-reference/it/v-ciso/get-csirt-bulletin",
+                      "api-reference/it/v-ciso/record-csirt-bulletin-opened"
                     ]
                   }
                 ]
@@ -427,7 +436,8 @@
                 "pages": [
                   "documentation/en/vciso/what-is-vciso",
                   "documentation/en/vciso/how-to-get-started",
-                  "documentation/en/vciso/notify-an-incident-to-acn"
+                  "documentation/en/vciso/notify-an-incident-to-acn",
+                  "documentation/en/vciso/csirt-bulletins"
                 ]
               },
               {
@@ -570,6 +580,14 @@
                           "api-reference/v-ciso/delete-incident-attachment"
                         ]
                       }
+                    ]
+                  },
+                  {
+                    "group": "CSIRT Bulletins",
+                    "pages": [
+                      "api-reference/v-ciso/list-csirt-bulletins",
+                      "api-reference/v-ciso/get-csirt-bulletin",
+                      "api-reference/v-ciso/record-csirt-bulletin-opened"
                     ]
                   }
                 ]

@@ -1,0 +1,6 @@
+---
+title: "Elenca i bollettini CSIRT di un'organizzazione"
+sidebarTitle: "Elenco bollettini"
+description: "Leggi ciò che mostra la pagina Bollettini CSIRT: i bollettini di vulnerabilità di CSIRT Italia confrontati con gli inventari hardware e software V-CISO dell'organizzazione. Ricevi i due inventari (con `stale` dopo sei mesi), i bollettini sui vostri sistemi che nessuno ha ancora aperto (`attention`), i vostri sistemi con i bollettini che nominano ciascuno, e una pagina di tutti i bollettini da un anno prima dell'inizio della licenza, filtrati e ordinati con i parametri di query. I testi arrivano nella lingua della richiesta. All'organizzazione servono le licenze Bollettini CSIRT e V-CISO: `missing` indica quelle che mancano, e in quel caso il resto è vuoto. Ogni membro può leggerlo."
+openapi: get /api/v1/v-ciso/organizations/{organizationid}/csirt-bulletins
+---
