@@ -16,16 +16,20 @@ scegliere chi riceverà le email: le impostazioni qui sotto si applicano non app
 
 ## Quando la protezione si interrompe
 
-Cloud Defender verifica ogni dominio una volta all'ora. Dopo due verifiche fallite di seguito
-compare una notifica sotto la campanella della Cyber Console e le persone che hanno aderito ricevono
-un'email. Quando il dominio torna protetto vieni avvisato di nuovo, se l'interruzione era stata
+Cloud Defender verifica ogni dominio una volta all'ora. Dopo due verifiche fallite di seguito, chi
+ha attivato la campanella di Cloud Defender vede una notifica sotto la campanella della Cyber Console,
+e chi ne ha attivato l'email la riceve. Quando il dominio torna protetto vieni avvisato di nuovo, se l'interruzione era stata
 comunicata via email.
 
-## Rilevamenti da valutare
+## Sorgenti da controllare
 
-Una volta al giorno alle 08:00 (ora italiana), ogni dominio con nuove anomalie riceve una notifica
-sotto la campanella, che indica quanti nuovi rilevamenti attendono la tua valutazione. La notifica
-apre la scheda **Rilevamenti** del dominio. Per i rilevamenti non viene inviata nessuna email.
+Cloud Defender blocca da solo gli attacchi noti. Ciò che sembrava solo sospetto viene segnalato, non
+bloccato, per non fermare mai i tuoi utenti per errore: decidi tu. Una volta al giorno alle 08:00
+(ora italiana), ogni dominio con sorgenti da controllare riceve una notifica sotto la campanella, ad
+esempio “example.com: 3 sorgenti da controllare”. Una sorgente è un indirizzo non bloccato, ancora
+senza decisione, con una corrispondenza a confidenza media o alta. La notifica sostituisce quella del
+giorno prima e apre la scheda **Rilevamenti** del dominio. Per i rilevamenti non viene inviata
+nessuna email.
 
 ## Ciò che Cloud Defender ha bloccato
 
@@ -35,32 +39,49 @@ stato e nel report settimanale.
 ## Il report settimanale
 
 Ogni lunedì alle 08:00 (ora italiana) un PDF che copre i sette giorni precedenti, inviato alle
-persone che hanno aderito. Si apre con **Richiede la vostra attenzione**, poi mostra cosa ha
-bloccato ciascun livello, gli attacchi e le anomalie per tipo, **Le vostre liste** e gli indirizzi
+persone che hanno aderito. Si apre con **Richiede la vostra attenzione**, che conta le sorgenti da
+controllare, poi mostra cosa ha bloccato ciascun livello, gli attacchi e le sorgenti da controllare
+per tipo (le corrispondenze probabilmente innocue vengono solo contate), **Le vostre liste** e gli indirizzi
 attaccanti con reputazione e rete.
 
 Notifiche, avvisi via email e report settimanale richiedono una licenza Cloud Defender valida.
 
 ## Scegliere chi riceve gli avvisi
 
-Gli avvisi via email e il report settimanale sono **su adesione, per persona e per prodotto**.
-Nessuno li riceve in virtù del ruolo che ricopre: qualcuno deve deciderlo.
+Email e notifiche nella campanella sono **su adesione, per persona, per organizzazione e per
+servizio**. Nessuno le riceve in virtù del ruolo che ricopre: qualcuno deve deciderlo.
 
-In **Organizzazioni → la tua organizzazione → Membri**, la colonna **Avvisi** ha per ogni membro
-una casella per prodotto: Aegister Threat Blocker e Cloud Defender. Selezionandola quella persona
-riceve gli avvisi di quel prodotto per quell'organizzazione. La selezione viene salvata subito.
+Ogni membro ha due interruttori per ogni servizio per cui l'organizzazione ha una licenza:
 
-- All'inizio nessuna casella è selezionata. Un'organizzazione in cui nessuno è selezionato non riceve
-  avvisi: è la risposta voluta, non una dimenticanza. Un elenco di destinatari non confermato non è
-  un elenco.
-- Solo un **Owner** può modificarle. I Security Officer le vedono in sola lettura.
-- La casella di un prodotto è disabilitata se l'organizzazione non ha l'abbonamento a quel prodotto.
-- Un invito in sospeso mostra un trattino: finché l'invito non è accettato non esiste un'associazione
-  a cui legare la preferenza.
+| Servizio | Email | Campanella |
+|---|---|---|
+| Cloud Defender | Protezione interrotta, e di nuovo attiva; il report settimanale | Protezione interrotta, e di nuovo attiva; sorgenti da controllare, una volta al giorno |
+| Aegister Threat Blocker | Dispositivo offline o con un controllo fallito, e di nuovo regolare | Lo stesso |
+| Virtual CISO | Nessuna email | Attività scadute o in scadenza; documenti pronti da scaricare |
+| Bollettini CSIRT | Un bollettino che riguarda uno dei vostri sistemi, con cosa fare | I bollettini che riguardano i vostri sistemi, finché qualcuno non li apre |
+
+Si impostano in due punti:
+
+- **I tuoi interruttori:** **Profilo → Notifiche** mostra una scheda per ogni organizzazione di cui
+  fai parte, con il tuo ruolo e un interruttore per ogni email e ogni campanella. Ogni interruttore
+  si salva appena lo sposti.
+- **Gli interruttori di ogni membro:** in **Organizzazioni → la tua organizzazione → Membri**, la
+  colonna **Notifiche** ha una riga per ogni servizio con licenza, con una busta (email) e una
+  campanella per ogni membro. Pieno significa attivo, e un clic lo salva. Qui solo un
+  **Owner** può modificarli; gli altri ruoli li vedono in sola lettura.
+
+- All'inizio è tutto spento. Un'organizzazione in cui nessuno ha attivato nulla non riceve avvisi: è
+  la risposta voluta, non una dimenticanza. Un elenco di destinatari non confermato non è un elenco.
+- Un servizio per cui l'organizzazione non ha una licenza non ha interruttori.
+- Un invito in sospeso mostra “Da impostare dopo l'accettazione dell'invito”: finché l'invito non è
+  accettato non esiste un'associazione a cui legare l'interruttore.
 
 Le email sono scritte nella **Lingua delle comunicazioni** dell'organizzazione, impostata in
-**Organizzazioni → la tua organizzazione → Generale** (inglese se non la cambi). Le notifiche nella
-console sono visibili a chiunque possa aprire l'organizzazione.
+**Organizzazioni → la tua organizzazione → Generale** (inglese se non la cambi).
+
+Alcuni avvisi non hanno interruttore, perché chi li riceve è indicato dalla legge o dal contratto:
+le scadenze degli incidenti e della licenza vanno agli Owner e ai contatti amministrativi, e
+l'avviso del limite giornaliero delle API va al proprietario del token che l'ha raggiunto.
 
 ## Comunicazioni amministrative
 
@@ -70,5 +91,5 @@ su licenze e rinnovi. Non riceve avvisi di sicurezza né il report tecnico setti
 
 Gli avvisi di scadenza licenza vanno agli Owner e a quei contatti amministrativi, senza adesione: la
 scadenza di una licenza è un fatto contrattuale e chi può rinnovarla deve esserne informato,
-indipendentemente da qualsiasi casella. Si viene avvisati 30 giorni prima, di nuovo il giorno prima e
+indipendentemente da qualsiasi interruttore. Si viene avvisati 30 giorni prima, di nuovo il giorno prima e
 una volta ancora alla scadenza.

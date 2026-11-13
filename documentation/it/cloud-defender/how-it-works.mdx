@@ -63,14 +63,14 @@ conosca l'indirizzo può saltare l'intero percorso descritto sopra.
 - **Regole a firme (rilevano, o bloccano se lo scegli):** ogni richiesta viene confrontata con
   l'OWASP Core Rule Set, che copre SQL injection, cross-site scripting e altri schemi di attacco come
   la command injection e la file inclusion. Per impostazione predefinita questi controlli rilevano
-  e non bloccano: le corrispondenze vengono registrate come anomalie ed elencate nella scheda
-  **Rilevamenti** della pagina di stato, dove le valuti tu. Un Owner o un Security Officer può
+  e non bloccano: le corrispondenze vengono segnalate, non bloccate, ed elencate nella scheda
+  **Rilevamenti** della pagina di stato, dove decidi tu. Un Owner o un Security Officer può
   portare **SQL injection e XSS** nella scheda **Protezione** da **In rilevamento** a **Blocco
   attivo**: le richieste corrispondenti vengono allora rifiutate, entro circa cinque minuti. Prima
   di farlo leggi [le FAQ](/documentation/it/cloud-defender/faq).
 - **Rilevamento degli scanner (solo rilevamento):** gli schemi di richiesta tipici degli scanner
   automatici, come un'alta quota di pagine non trovate o una scansione di molti percorsi, vengono
-  registrati come anomalie ed elencati anch'essi in **Rilevamenti**. Il rilevamento guarda il
+  segnalati, non bloccati, ed elencati anch'essi in **Rilevamenti**. Il rilevamento guarda il
   comportamento, mai il nome con cui un client si presenta.
 - **Controlli di salute:** Cloud Defender verifica periodicamente che il tuo dominio e il tuo
   server rispondano, e che le richieste al tuo sito passino davvero attraverso la protezione.
@@ -79,5 +79,5 @@ conosca l'indirizzo può saltare l'intero percorso descritto sopra.
 ## Cosa vedi
 
 Ogni richiesta respinta da Cloud Defender viene registrata con orario, sorgente, richiesta e livello
-che l'ha respinta. Le anomalie segnalate senza blocco attendono la tua valutazione. Trovi entrambe
+che l'ha respinta. Ciò che ha segnalato, non bloccato, attende la tua decisione. Trovi entrambe
 nella [pagina di stato](/documentation/it/cloud-defender/reading-your-status-page).

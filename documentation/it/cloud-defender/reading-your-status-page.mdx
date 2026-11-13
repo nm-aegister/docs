@@ -31,12 +31,13 @@ sito**. **Esporta** la scarica.
 
 La scheda **Rilevamenti** elenca ciò che Cloud Defender ha riconosciuto, raggruppato per sorgente:
 corrispondenze di SQL injection e cross-site scripting e comportamenti da scanner. La maggior parte
-è stata bloccata da un altro livello. Una riga non bloccata ha raggiunto il tuo sito: è un'anomalia
-che attende la tua decisione. Quando il blocco di SQL injection e XSS è attivo per il sito, quelle
+è stata bloccata da un altro livello. Una riga non bloccata è stata segnalata, non bloccata, e
+attende la tua decisione. Quando il blocco di SQL injection e XSS è attivo per il sito, quelle
 corrispondenze vengono rifiutate e risultano **Bloccate**.
 
-- I filtri in alto sono **Da valutare** (non bloccate e ancora senza decisione), **Non bloccate**,
-  **Bloccate** e **Tutti**. Il titolo della scheda mostra quante righe sono da valutare.
+- I filtri in alto sono **Da controllare** (non bloccate, ancora senza decisione, confidenza media o
+  alta), **Probabilmente innocui** (lo stesso, con confidenza bassa), **Bloccate** e **Tutti**.
+  L'elenco si apre su **Da controllare** quando c'è qualcosa in attesa, altrimenti su **Tutti**.
 - **Legittimo** indica che quelle richieste sono previste: lo stesso tipo di richiesta da quella
   sorgente non viene più contato né segnalato. **Annulla** torna indietro.
 - **Blocca** aggiunge la sorgente ai tuoi indirizzi bloccati.

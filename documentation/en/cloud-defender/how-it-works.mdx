@@ -59,12 +59,12 @@ its address can skip the whole path above.
 - **Signature rules (detect, or block if you choose):** every request is checked against the OWASP
   Core Rule Set, which covers SQL injection, cross-site scripting and other attack patterns such as
   command injection and file inclusion. By default these checks detect and do not block: matches
-  are recorded as anomalies and listed in the **Detections** tab of the status page, where you
-  review them. An Owner or Security Officer can switch **SQL injection and XSS** on the
+  are flagged, not blocked, and listed in the **Detections** tab of the status page, where you
+  decide on them. An Owner or Security Officer can switch **SQL injection and XSS** on the
   **Protection** tab from **Detecting** to **Blocking**: matching requests are then refused, within
   about five minutes. Read [the FAQ](/documentation/en/cloud-defender/faq) before you do.
 - **Scanner detection (detection only):** request patterns typical of automated scanners, such as a
-  high share of not-found pages or a walk through many paths, are recorded as anomalies and listed
+  high share of not-found pages or a walk through many paths, are flagged, not blocked, and listed
   in **Detections** too. The detection looks at behaviour, never at the name a client gives itself.
 - **Health checks:** Cloud Defender periodically checks that your domain and your server respond,
   and that requests to your site really pass through the protection. The result is shown on the
@@ -73,5 +73,5 @@ its address can skip the whole path above.
 ## What you see
 
 Every request Cloud Defender refuses is recorded with its time, source, request and the layer that
-refused it. The anomalies it flagged without blocking wait for your review. Both are on the
+refused it. What it flagged, not blocked, waits for your decision. Both are on the
 [status page](/documentation/en/cloud-defender/reading-your-status-page).

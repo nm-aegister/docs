@@ -60,17 +60,18 @@ because we are no longer contracted to protect it.
 ### Who receives the weekly report and the alerts?
 
 The in-app notifications, the weekly report and the email alerts are not available to customers
-yet. Once they start, the notifications are visible to everyone who can open the organization.
-The emails go only to the people ticked for Cloud Defender on Organizations → your organization → Members.
-Nothing is sent on the basis of somebody's role, and an organization with nobody ticked receives
-no email. An Owner can change it. Licence and renewal notices are separate: those go to Owners and to the administrative
+yet. Once they start, both are opt-in: the bell notifications show only to the people who switched
+on Cloud Defender's bell, and the emails go only to those who switched on its email. Each person
+sets their own in Profile → Notifications, and an Owner sets them for every member on Organizations →
+your organization → Members. Nothing is sent on the basis of somebody's role, and an organization
+where nobody switched anything on receives nothing. Licence and renewal notices are separate: those go to Owners and to the administrative
 point of contact.
 
 ### Does Cloud Defender block SQL injection and cross-site scripting?
 
 Yes, once you switch it on for the site. Every request is checked against the OWASP Core Rule Set,
 which covers SQL injection, cross-site scripting and other attack patterns. By default these checks
-detect and do not block: the matching requests are recorded as anomalies and listed in the
+detect and do not block: the matching requests are flagged, not blocked, and listed in the
 **Detections** tab of the status page, where you mark a source **Legit** when its requests are
 expected, or **Ban** it.
 

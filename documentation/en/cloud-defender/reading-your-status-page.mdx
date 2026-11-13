@@ -30,11 +30,12 @@ application refused, as **Your site**. **Export** downloads it.
 
 The **Detections** tab lists what Cloud Defender recognised, grouped by source: SQL injection and
 cross-site scripting matches and scanner behaviour. Most of it was blocked by another layer. A row
-that was not blocked reached your site: it is an anomaly, waiting for your decision. When SQL
+that was not blocked was flagged, not blocked, and waits for your decision. When SQL
 injection and XSS blocking is on for the site, those matches are refused and show as **Blocked**.
 
-- The filters at the top are **To review** (not blocked and still without a decision), **Not
-  blocked**, **Blocked** and **All**. The tab title shows how many rows are to review.
+- The filters at the top are **To check** (not blocked, no decision yet, medium or high
+  confidence), **Probably harmless** (the same, with low confidence), **Blocked** and **All**. The
+  list opens on **To check** when something is waiting, otherwise on **All**.
 - **Legit** says those requests are expected: the same kind of request from that source is no
   longer counted or alerted. **Undo** takes it back.
 - **Ban** adds the source to your banned addresses.
