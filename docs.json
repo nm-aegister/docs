@@ -100,7 +100,6 @@
                       {
                         "group": "Workflow",
                         "pages": [
-                          "api-reference/it/v-ciso/list-workflow-associations",
                           "api-reference/it/v-ciso/get-organization-workflow-associations",
                           "api-reference/it/v-ciso-•-workflows/list-available-workflows",
                           "api-reference/it/cyber-assurance-•-workflows/associate-workflow-to-organization",
@@ -495,7 +494,6 @@
                       {
                         "group": "Workflows",
                         "pages": [
-                          "api-reference/v-ciso/list-workflow-associations",
                           "api-reference/v-ciso/get-organization-workflow-associations",
                           "api-reference/v-ciso-•-workflows/list-available-workflows",
                           "api-reference/cyber-assurance-•-workflows/associate-workflow-to-organization",
@@ -837,6 +835,16 @@
     }
   },
   "redirects": [
+    {
+      "source": "/api-reference/v-ciso/list-workflow-associations",
+      "destination": "/api-reference/v-ciso/get-organization-workflow-associations",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/v-ciso/list-workflow-associations",
+      "destination": "/api-reference/it/v-ciso/get-organization-workflow-associations",
+      "permanent": true
+    },
     {
       "source": "/api-reference/notifications/put-api-v1-notifications",
       "destination": "/api-reference/notifications/mark-notifications-as-read",

@@ -41,7 +41,7 @@ needs. Tap the organization name under the header to switch organization. Tables
 ### What can each role do?
 - **Viewer**: read only. Dashboards, Cyber Posture and evaluations, no changes. Incidents are for
   Security Officers and Owners.
-- **Security Officer**: everything a Viewer can do, plus evaluate and add frameworks, handle
+- **Security Officer**: everything a Viewer can do, plus answer controls and add frameworks, handle
   incident notifications, edit the organization profile and remove users.
 - **Owner**: everything a Security Officer can do, plus add users and change their roles, manage VPN
   profiles and request licences.
@@ -60,22 +60,22 @@ with the organization selector at the top.
 
 ## Virtual CISO
 
-### How do I evaluate a compliance framework?
-Open **vCISO → Evaluations** and click **Evaluate** on the framework's card. Pick a category: its
-controls appear one at a time, each with its level, a justification and evidence files. Move with
-**Next** and **Previous** and click **Save step** to save the category. You can also open a control
-from **Cyber Posture** and click **Evaluate** there.
+### How do I answer a compliance framework's controls?
+Open **vCISO → Cyber Posture**, open the framework's tab and click a control. In its panel click
+**Answer** (or **Update answer**), choose its level, write a justification, add evidence files and
+click **Submit**. Each control is answered on its own.
 
 ### How do I add a compliance framework to my organization?
-Open the organization from **Organizations** and go to its **Compliance** tab (or click **Manage
-frameworks** in a framework card's menu on **vCISO → Evaluations**). Switch on the frameworks it
-follows, for example NIS 2 or ISO 27001, and click **Save**: each one gets its card in vCISO. The
+Open the organization from **Organizations** and go to its **Compliance** tab (an organization
+with no framework yet also has **Manage frameworks** on **Cyber Posture**). Switch on the frameworks
+it follows, for example NIS 2 or ISO 27001, and click **Save**: each one gets its tab in Cyber
+Posture. The
 list shows the frameworks Aegister offers. Switching a framework off removes it from vCISO with its
 evaluations, and switching it on again brings them back. Owners and Security Officers manage the frameworks.
 
-### Why don't I see the Evaluate button?
+### Why don't I see the Answer button?
 It needs the organization's vCISO licence and the Security Officer or Owner role. Viewers see the
-evaluations without it.
+control and its answer without it.
 
 ### Does the console send incident notifications to CSIRT Italia for me?
 No. In **vCISO → Incident Notifications** click **New incident** and go through three steps:
