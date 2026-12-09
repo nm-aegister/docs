@@ -62,6 +62,7 @@ Segui questi passaggi:
 3. **Configurazione delle Regole di Sicurezza:**  
    - Crea o modifica le regole del firewall per bloccare il traffico da e verso gli IP della blacklist.  
    - Di norma servono almeno due regole, una per il traffico in ingresso e una per quello in uscita, con azione "Deny" o "Block".
+   - Metti le regole in cima, sopra ogni regola che consente traffico, comprese quelle che pubblicano i server verso Internet (port forwarding, NAT, VIP): il firewall applica la prima regola che corrisponde, e una regola di blocco posta sotto non ferma il traffico già consentito.
    - **Comunica ad Aegister i nomi delle Regole del Firewall, così teniamo traccia delle richieste bloccate dalle nostre regole.**
 
 4. **Impostazioni Avanzate e Sicurezza della Connessione:**  
@@ -100,12 +101,22 @@ Se colleghi ATB in parallelo a un firewall Fortigate esistente, segui questi pas
    - **Regola 1:**  
      - **From:** Any  
      - **To:** Aegister_Blacklist  
-     - Configura la regola con un ID elevato e imposta l’azione su **Deny**.
+     - Imposta l’azione su **Deny**.
      
    - **Regola 2:**  
      - **From:** Aegister_Blacklist  
      - **To:** Any  
-     - Configura anche questa regola in modalità Deny, con ID elevato.
+     - Imposta anche per questa regola l’azione su **Deny**.
+
+   - **Posizione:** sposta le due regole in cima all'elenco delle policy, sopra ogni regola che consente traffico. Su Fortigate conta la posizione nella sequenza, non l'ID della regola.
+   - **Server pubblicati (VIP):** il traffico verso un Virtual IP non viene bloccato da una regola Deny se non abiliti la corrispondenza sui VIP. Nella CLI, per la regola in ingresso:
+     ```
+     config firewall policy
+         edit <ID_REGOLA>
+             set match-vip enable
+         next
+     end
+     ```
 
 4. **Abilitazione dei Log:**  
    Abilita il logging sulla porta UDP **514** per monitorare gli eventi relativi alle regole configurate.

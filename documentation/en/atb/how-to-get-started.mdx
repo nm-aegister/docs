@@ -61,6 +61,7 @@ Follow these steps:
 3. **Security rules configuration:**  
    - Create or change firewall rules to block traffic to or from the IPs in the blacklist.  
    - You need at least two rules: one for inbound traffic and one for outbound, with the action set to "Deny" or "Block".
+   - Put the rules at the top, above every rule that allows traffic, including the rules that publish servers to the Internet (port forwarding, NAT, VIP): the firewall applies the first matching rule, and a block rule placed below does not stop traffic already allowed.
    - **Share the rule names with the Aegister team, so we can track the requests your rules block.**
 
 4. **Advanced settings and connection security:**  
@@ -99,12 +100,22 @@ To connect ATB in parallel to an existing Fortigate firewall, follow these steps
    - **Rule 1:**  
      - **From:** Any  
      - **To:** Aegister_Blacklist  
-     - Assign a high rule ID and set the action to **Deny**.
+     - Set the action to **Deny**.
      
    - **Rule 2:**  
      - **From:** Aegister_Blacklist  
      - **To:** Any  
-     - Also configure this rule in Deny mode with a high rule ID.
+     - Set this rule's action to **Deny** as well.
+
+   - **Position:** move both rules to the top of the policy list, above every rule that allows traffic. On Fortigate the position in the sequence counts, not the rule ID.
+   - **Published servers (VIP):** a Deny rule does not block traffic to a Virtual IP unless VIP matching is enabled. In the CLI, for the inbound rule:
+     ```
+     config firewall policy
+         edit <RULE_ID>
+             set match-vip enable
+         next
+     end
+     ```
 
 4. **Enable logging:**  
    Turn on logging on UDP port **514** to monitor events tied to these rules.
