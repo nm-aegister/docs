@@ -1,0 +1,6 @@
+---
+title: "Get one Cloud Defender traffic entry"
+sidebarTitle: "Get a traffic entry"
+description: "Read one request of a domain's traffic log, with the fields of a row of \"List Traffic\" (`detected`, `can_ban`, `reputation`); it is what a link to a request on the status page opens. `days` (1 to 365, default 30) sets how far back `detected` looks for a detection of the same source. An entry of another domain, or one you cannot see, answers 404. Every role that can see the domain can read it."
+openapi: get /api/v1/cloud-defender/{id}/traffic/{traffic_id}
+---

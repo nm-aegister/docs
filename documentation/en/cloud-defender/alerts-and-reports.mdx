@@ -1,91 +1,125 @@
 ---
-title: "Cloud Defender: alerts and reports"
+title: "Cloud Defender: alerts, daily summary and weekly report"
 sidebarTitle: "Alerts and reports"
-description: "The notifications, alerts and weekly report Cloud Defender sends, and who receives them."
+description: "The bells and emails Cloud Defender sends: protection down and restored, sources to review, the daily summary and the weekly report. Who receives them, and the switches for every service."
 ---
 
-Cloud Defender tells you only what needs you: a domain whose protection went down, and detections
-waiting for your review. What it **blocked** needs nobody: the weekly report counts it.
+Cloud Defender tells you what needs you: a domain whose protection went down, and sources waiting
+for your review. What it **blocked** needs nobody: you read it, if you want, in the daily summary
+and the weekly report.
 
-<Note>
-**Coming soon.** The in-app notifications and the emails on this page (alerts, the weekly report and
-the licence expiry warnings) are not available to customers yet. You can already choose who receives
-the emails: the settings below apply as soon as sending starts.
-</Note>
+Cloud Defender has three switches, one for each kind of message:
+
+| Switch | Email | Bell |
+|---|---|---|
+| **Cloud Defender status** | Protection down and restored | Protection down and restored; sources to review, once a day |
+| **Cloud Defender weekly report** | Weekly report | No bell |
+| **Cloud Defender daily summary** | Daily summary: traffic, blocks and sources to review | No bell |
+
+Each person switches on only what they want, so the weekly report can reach a manager while the
+alerts reach the IT contact. All three need a live Cloud Defender licence.
 
 ## When protection goes down
 
 Cloud Defender checks every domain once an hour. After two failed checks in a row, the people who
-switched on Cloud Defender's bell see a notification under the bell in the Cyber Console, and those
-who switched on its email receive one. When the
-domain is protected again you are told again, if the outage was emailed.
+switched on **Cloud Defender status** are told: the bell shows a notification in the Cyber Console,
+and the email names the domain, the checks that failed and what to do. When the domain is protected
+again, they are told again.
 
-## Sources to check
+## Sources to review
 
 Cloud Defender blocks known attacks by itself. What only looked suspicious is flagged, not blocked,
 so it never stops your users by mistake: you decide. Once a day at 08:00 (Italy time), each domain
-with sources to check gets one notification under the bell, such as “example.com: 3 sources to
-check”. A source is one address that is not blocked, has no decision yet and matched with medium or
+with sources to review gets one notification under the bell, such as "example.com: 3 sources to
+review". A source is one address that is not blocked, has no decision yet and matched with medium or
 high confidence. The notification replaces the previous day's and opens the domain's **Detections**
-tab. There is no email for detections.
+tab, where you mark each source **Legitimate** or **Block** it.
 
-## What Cloud Defender blocked
+This bell comes with the **Cloud Defender status** switch. By email, the sources to review are in
+the daily summary.
 
-No notification and no email: blocking is Cloud Defender doing its job. You find it on the status
-page and in the weekly report.
+## The daily summary
+
+An email each morning, after 08:00 (Italy time), covering the last 24 hours of every Cloud Defender
+domain of the organization:
+
+- **Requests handled**, **Requests blocked**, **Addresses with refused requests** and **Sources to
+  review**.
+- **Blocks by protection layer** and **Attacks blocked by type**.
+- **Intrusion detection**: the requests the attack signatures matched but did not block, by type,
+  for the domains where signature blocking is off. Mark what you recognise as legitimate in
+  **Detections**, and block the sources that are not.
+- A button to the domain's **Detections** tab when something waits for you.
+
+A day with nothing blocked and nothing to review sends nothing. Switch: **Cloud Defender daily
+summary**.
 
 ## The weekly report
 
-Every Monday at 08:00 (Italy time), a PDF covering the previous seven days, sent to the people who
-opted in. It opens with **Needs your attention**, which counts the sources to check, then shows what each
-layer blocked, the attacks and the sources to check by type (probably harmless matches are only
-counted), **Your lists** and the attacking addresses with their reputation and
-network.
+Every Monday morning, an email with the previous seven days and the full report attached as a PDF.
+Switch: **Cloud Defender weekly report**.
 
-Notifications, email alerts and the weekly report need a live Cloud Defender licence.
+The email is a short tuning summary: **Requests handled**, **Requests blocked**, **Addresses with
+refused requests** and **Domains protected**, then **Protection tuning**, one block per domain. It
+lists the requests the attack signatures matched without blocking, by type, and any restricted page
+or country rule still in test that would have refused requests, with what to do.
+
+The attached PDF, **Cloud Defender report**, holds the summary, the protection tuning, the blocks by
+protection layer, the traffic and blocks over the period, the most blocked sources, the protection
+status of each domain and, as an appendix, your block and access rules. You can download the same
+report at any time with the **PDF report** button on the status page.
+
+## What Cloud Defender blocked
+
+No bell and no alert: blocking is Cloud Defender doing its job. You find it on the
+[status page](/documentation/en/cloud-defender/reading-your-status-page), in the daily summary and in
+the weekly report.
 
 ## Choosing who receives alerts
 
 Emails and bell notifications are **opt-in, per person, per organization and per service**. Nobody
-receives them because of the role they hold; somebody has to decide.
+receives them because of the role they hold; somebody has to decide. Everything starts off: an
+organization where nobody switched anything on receives no alerts.
 
-Each member has two switches for each service the organization is licensed for:
+Each member has an email switch and a bell switch for each service the organization is licensed
+for. These are all the services, with what each switch brings:
 
-| Service | Email | Bell |
-|---|---|---|
-| Cloud Defender | Protection down, and protected again; the weekly report | Protection down, and protected again; sources to check, once a day |
-| Aegister Threat Blocker | Device offline or failing a check, and back to normal | The same |
-| Virtual CISO | No email | Tasks past or near their deadline; documents ready to download |
-| CSIRT bulletins | A bulletin that concerns one of your systems, with what to do | Bulletins that concern your systems, until someone opens them |
+| Service | Email | Bell | Who can switch it on |
+|---|---|---|---|
+| Threat Blocker | Appliance offline or failing a check, back to normal; IP list not applied or not updated; weekly report | Appliance offline or failing a check, back to normal; IP list not applied or not updated | Every role |
+| Cloud Defender status | Protection down and restored | Protection down and restored; sources to review, once a day | Every role |
+| Cloud Defender weekly report | Weekly report | No bell | Every role |
+| Cloud Defender daily summary | Daily summary: traffic, blocks and sources to review | No bell | Every role |
+| Virtual CISO | Tasks past or near their deadline | Tasks past or near their deadline; documents ready | Every role |
+| Incident notifications | Before the 24 and 72-hour deadlines of an open incident | The same | Owner, Security Officer |
+| CSIRT bulletins | Bulletins about your systems, with what to do | Bulletins about your systems, until someone reads them | Every role |
+| Cyber Risk Investigation | New exposed credentials, and reports ready to download | The same | Owner, Security Officer |
+| Vulnerability Assessment | Reports released | Reports released, requests declined, and scans that ended without a report | Owner, Security Officer |
+| Training | Monthly progress: courses completed, courses overdue, seats in use | People overdue; seats nearly all in use; the register waiting for a Cyber Posture task | Owner, Security Officer |
+
+A service the organization has no licence for has no switch, and a service closed to your role has
+none either.
 
 There are two places to set them:
 
-- **Your own switches:** **Profile → Notifications** shows a card for each organization you belong
-  to, with your role and a switch for each email and each bell. Each switch saves as you move it.
-- **Every member's switches:** on **Organizations → your organization → Members**, the
-  **Notifications** column has a line per licensed service, with an envelope (email) and a bell
-  button for each member. Filled means on, and a click saves it. Only an **Owner** can change them
-  here; other roles see them read-only.
+- **Your own switches:** **Profile → Notifications** has one **Alerts** card, with a row for each
+  organization and service and an **Email** and a **Bell** switch on each. **All alerts** switches
+  every service of an organization at once. Each switch saves as you move it.
+- **Every member's switches:** **Organizations → your organization → Alerts** shows **Who receives
+  alerts**, service by service, by email and in the bell. A service nobody receives is marked
+  **Nobody**. Open a service to see each member's switches. Only an **Owner** changes them here;
+  a Security Officer sees them read-only. **Switch on for owners and security officers** (Owner
+  only) switches email and bell on for them in every service, and switches nobody off.
 
-- Everything starts off. An organization where nobody switched anything on receives no alerts, which
-  is the intended answer rather than an oversight: an unconfirmed distribution list is not a list.
-- A service the organization has no licence for has no switch.
-- A pending invitation shows “Set after the invitation is accepted”: there is no membership to attach
-  a switch to until the invitation is accepted.
+A pending invitation has no switches until it is accepted: there is no membership to attach them
+to yet.
+
+The same **Profile → Notifications** page has a **Your account** row for your **API tokens**: a
+token near or at its daily limit. It is yours alone, in every organization, and starts on.
 
 The emails are written in the organization's **Communication language**, set on **Organizations →
-your organization → General** (English unless you change it).
+your organization → General** (English unless you change it). Each one ends with a link to
+**Profile, Notifications**, where you can switch it off.
 
-Some notices have no switch, because the law or the contract names who receives them: incident
-deadlines and licence expiry go to Owners and the administrative contacts, and the daily API limit
-notice goes to the owner of the token that reached it.
-
-## Administrative notices
-
-Separate from the above, and separate on purpose. On **Organizations → your organization → General**,
-each entry under **Points of contact** has an *Administrative notices* setting. That address receives licence and renewal
-notices. It does not receive security alerts or the technical weekly report.
-
-Licence expiry warnings go to Owners and to those administrative contacts, without opt-in: a licence
-running out is contractual, and the people who can renew it need to hear about it whether or not
-anyone switched anything on. You are warned 30 days out, again the day before, and once more when it expires.
+The **Administrative notices** setting of a point of contact, on the same **General** tab, is for
+contractual matters: it receives none of the alerts and reports on this page.

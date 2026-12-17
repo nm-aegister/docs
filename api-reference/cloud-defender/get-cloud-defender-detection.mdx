@@ -1,0 +1,6 @@
+---
+title: "Get one Cloud Defender detection"
+sidebarTitle: "Get a detection"
+description: "Read one detection of a domain, with the fields of a row of \"List Detections\" (`result`, `verdict`, `to_check`, `can_ban`, `reputation`); it is what a link to a detection on the Detections tab opens, even after it leaves the list's window. Only Owners and Security Officers also get the captured request (`matched_field`, `matched_value`). A detection of another domain answers 404. Every role that can see the domain can read it."
+openapi: get /api/v1/cloud-defender/{id}/security-events/{event_id}
+---

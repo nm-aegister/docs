@@ -1,95 +1,131 @@
 ---
-title: "Cloud Defender: avvisi e report"
+title: "Cloud Defender: avvisi, riepilogo giornaliero e report settimanale"
 sidebarTitle: "Avvisi e report"
-description: "Le notifiche, gli avvisi e il report settimanale di Cloud Defender, e chi li riceve."
+description: "Le notifiche nella campanella e le email di Cloud Defender: protezione interrotta e ripristinata, sorgenti da valutare, il riepilogo giornaliero e il report settimanale. Chi li riceve, e gli interruttori di ogni servizio."
 ---
 
-Cloud Defender ti segnala solo ciò che richiede il tuo intervento: un dominio la cui protezione si è
-interrotta e i rilevamenti in attesa della tua valutazione. Ciò che ha **bloccato** non richiede
-nessuno: lo conta il report settimanale.
+Cloud Defender ti segnala ciò che richiede il tuo intervento: un dominio la cui protezione si è
+interrotta e le sorgenti in attesa della tua valutazione. Ciò che ha **bloccato** non richiede
+nessuno: se vuoi, lo leggi nel riepilogo giornaliero e nel report settimanale.
 
-<Note>
-**In arrivo.** Le notifiche nella console e le email descritte in questa pagina (avvisi, report
-settimanale e avvisi di scadenza licenza) non sono ancora disponibili per i clienti. Puoi già
-scegliere chi riceverà le email: le impostazioni qui sotto si applicano non appena l'invio parte.
-</Note>
+Cloud Defender ha tre interruttori, uno per ogni tipo di messaggio:
+
+| Interruttore | Email | Campanella |
+|---|---|---|
+| **Stato Cloud Defender** | Protezione interrotta e ripristinata | Protezione interrotta e ripristinata; sorgenti da valutare, una volta al giorno |
+| **Report settimanale di Cloud Defender** | Report settimanale | Nessuna campanella |
+| **Riepilogo giornaliero di Cloud Defender** | Riepilogo giornaliero: traffico, blocchi e sorgenti da valutare | Nessuna campanella |
+
+Ogni persona attiva solo ciò che vuole, così il report settimanale può arrivare a un responsabile e
+gli avvisi al referente IT. Tutti e tre richiedono una licenza Cloud Defender valida.
 
 ## Quando la protezione si interrompe
 
-Cloud Defender verifica ogni dominio una volta all'ora. Dopo due verifiche fallite di seguito, chi
-ha attivato la campanella di Cloud Defender vede una notifica sotto la campanella della Cyber Console,
-e chi ne ha attivato l'email la riceve. Quando il dominio torna protetto vieni avvisato di nuovo, se l'interruzione era stata
-comunicata via email.
+Cloud Defender verifica ogni dominio una volta all'ora. Dopo due verifiche fallite di seguito,
+viene avvisato chi ha attivato **Stato Cloud Defender**: la campanella mostra una notifica nella
+Cyber Console, e l'email indica il dominio, i controlli non superati e cosa fare. Quando il dominio
+torna protetto, viene avvisato di nuovo.
 
-## Sorgenti da controllare
+## Sorgenti da valutare
 
 Cloud Defender blocca da solo gli attacchi noti. Ciò che sembrava solo sospetto viene segnalato, non
 bloccato, per non fermare mai i tuoi utenti per errore: decidi tu. Una volta al giorno alle 08:00
-(ora italiana), ogni dominio con sorgenti da controllare riceve una notifica sotto la campanella, ad
-esempio “example.com: 3 sorgenti da controllare”. Una sorgente è un indirizzo non bloccato, ancora
+(ora italiana), ogni dominio con sorgenti da valutare riceve una notifica sotto la campanella, ad
+esempio "example.com: 3 sorgenti da valutare". Una sorgente è un indirizzo non bloccato, ancora
 senza decisione, con una corrispondenza a confidenza media o alta. La notifica sostituisce quella del
-giorno prima e apre la scheda **Rilevamenti** del dominio. Per i rilevamenti non viene inviata
-nessuna email.
+giorno prima e apre la scheda **Rilevamenti** del dominio, dove segni ogni sorgente come
+**Legittimo** o la blocchi con **Blocca**.
 
-## Ciò che Cloud Defender ha bloccato
+Questa notifica arriva con l'interruttore **Stato Cloud Defender**. Via email, le sorgenti da
+valutare sono nel riepilogo giornaliero.
 
-Nessuna notifica e nessuna email: bloccare è il lavoro di Cloud Defender. Lo trovi nella pagina di
-stato e nel report settimanale.
+## Il riepilogo giornaliero
+
+Un'email ogni mattina, dopo le 08:00 (ora italiana), sulle ultime 24 ore di tutti i domini Cloud
+Defender dell'organizzazione:
+
+- **Richieste gestite**, **Richieste bloccate**, **Indirizzi con richieste rifiutate** e **Sorgenti
+  da valutare**.
+- **Blocchi per livello di protezione** e **Attacchi bloccati per tipo**.
+- **Rilevamento delle intrusioni**: le richieste che le firme di attacco hanno riconosciuto senza
+  bloccarle, per tipo, sui domini dove il blocco delle firme è spento. In **Rilevamenti** segna come
+  legittimo ciò che riconosci e blocca le sorgenti che non lo sono.
+- Un pulsante verso la scheda **Rilevamenti** del dominio quando qualcosa ti aspetta.
+
+In un giorno senza blocchi e senza nulla da valutare non arriva nulla. Interruttore: **Riepilogo
+giornaliero di Cloud Defender**.
 
 ## Il report settimanale
 
-Ogni lunedì alle 08:00 (ora italiana) un PDF che copre i sette giorni precedenti, inviato alle
-persone che hanno aderito. Si apre con **Richiede la vostra attenzione**, che conta le sorgenti da
-controllare, poi mostra cosa ha bloccato ciascun livello, gli attacchi e le sorgenti da controllare
-per tipo (le corrispondenze probabilmente innocue vengono solo contate), **Le vostre liste** e gli indirizzi
-attaccanti con reputazione e rete.
+Ogni lunedì mattina, un'email con i sette giorni precedenti e il report completo allegato in PDF.
+Interruttore: **Report settimanale di Cloud Defender**.
 
-Notifiche, avvisi via email e report settimanale richiedono una licenza Cloud Defender valida.
+L'email è un breve riepilogo di messa a punto: **Richieste gestite**, **Richieste bloccate**,
+**Indirizzi con richieste rifiutate** e **Domini protetti**, poi **Messa a punto della protezione**,
+un blocco per dominio. Elenca le richieste che le firme di attacco hanno riconosciuto senza
+bloccarle, per tipo, e ogni pagina riservata o regola paesi ancora in prova che avrebbe rifiutato
+delle richieste, con cosa fare.
+
+Il PDF allegato contiene il riepilogo, la messa a punto della protezione, i blocchi per livello di
+protezione, il traffico e i blocchi nel periodo, le sorgenti più bloccate, lo stato della protezione
+di ogni dominio e, in appendice, le tue regole di blocco e di accesso. Puoi scaricare lo stesso
+report in qualsiasi momento con il pulsante **Report PDF** della pagina di stato.
+
+## Ciò che Cloud Defender ha bloccato
+
+Nessuna campanella e nessun avviso: bloccare è il lavoro di Cloud Defender. Lo trovi nella
+[pagina di stato](/documentation/it/cloud-defender/reading-your-status-page), nel riepilogo
+giornaliero e nel report settimanale.
 
 ## Scegliere chi riceve gli avvisi
 
 Email e notifiche nella campanella sono **su adesione, per persona, per organizzazione e per
-servizio**. Nessuno le riceve in virtù del ruolo che ricopre: qualcuno deve deciderlo.
+servizio**. Nessuno le riceve in virtù del ruolo che ricopre: qualcuno deve deciderlo. All'inizio è
+tutto spento: un'organizzazione in cui nessuno ha attivato nulla non riceve avvisi.
 
-Ogni membro ha due interruttori per ogni servizio per cui l'organizzazione ha una licenza:
+Ogni membro ha un interruttore per l'email e uno per la campanella per ogni servizio per cui
+l'organizzazione ha una licenza. Ecco tutti i servizi, con ciò che porta ciascun interruttore:
 
-| Servizio | Email | Campanella |
-|---|---|---|
-| Cloud Defender | Protezione interrotta, e di nuovo attiva; il report settimanale | Protezione interrotta, e di nuovo attiva; sorgenti da controllare, una volta al giorno |
-| Aegister Threat Blocker | Dispositivo offline o con un controllo fallito, e di nuovo regolare | Lo stesso |
-| Virtual CISO | Nessuna email | Attività scadute o in scadenza; documenti pronti da scaricare |
-| Bollettini CSIRT | Un bollettino che riguarda uno dei vostri sistemi, con cosa fare | I bollettini che riguardano i vostri sistemi, finché qualcuno non li apre |
+| Servizio | Email | Campanella | Chi può attivarlo |
+|---|---|---|---|
+| Threat Blocker | Apparato offline o controllo non superato, poi il ritorno alla normalità; elenco IP non applicato o non aggiornato; report settimanale | Apparato offline o controllo non superato, poi il ritorno alla normalità; elenco IP non applicato o non aggiornato | Ogni ruolo |
+| Stato Cloud Defender | Protezione interrotta e ripristinata | Protezione interrotta e ripristinata; sorgenti da valutare, una volta al giorno | Ogni ruolo |
+| Report settimanale di Cloud Defender | Report settimanale | Nessuna campanella | Ogni ruolo |
+| Riepilogo giornaliero di Cloud Defender | Riepilogo giornaliero: traffico, blocchi e sorgenti da valutare | Nessuna campanella | Ogni ruolo |
+| Virtual CISO | Task scaduti o in scadenza | Task scaduti o in scadenza; documenti pronti | Ogni ruolo |
+| Notifiche incidenti | Prima delle scadenze di 24 e 72 ore di un incidente aperto | Lo stesso | Proprietario, Responsabile della sicurezza |
+| Bollettini CSIRT | Bollettini sui vostri sistemi, con le azioni da fare | Bollettini sui vostri sistemi, finché qualcuno non li legge | Ogni ruolo |
+| Cyber Risk Investigation | Nuove credenziali esposte e report pronti da scaricare | Lo stesso | Proprietario, Responsabile della sicurezza |
+| Vulnerability Assessment | Report rilasciati | Report rilasciati, richieste rifiutate e scansioni terminate senza report | Proprietario, Responsabile della sicurezza |
+| Formazione | Andamento mensile: corsi completati, corsi in ritardo, posti in uso | Persone in ritardo; posti quasi esauriti; registro in attesa di un task di Postura Cyber | Proprietario, Responsabile della sicurezza |
+
+Un servizio per cui l'organizzazione non ha una licenza non ha interruttori, e nemmeno un servizio
+chiuso al tuo ruolo.
 
 Si impostano in due punti:
 
-- **I tuoi interruttori:** **Profilo → Notifiche** mostra una scheda per ogni organizzazione di cui
-  fai parte, con il tuo ruolo e un interruttore per ogni email e ogni campanella. Ogni interruttore
-  si salva appena lo sposti.
-- **Gli interruttori di ogni membro:** in **Organizzazioni → la tua organizzazione → Membri**, la
-  colonna **Notifiche** ha una riga per ogni servizio con licenza, con una busta (email) e una
-  campanella per ogni membro. Pieno significa attivo, e un clic lo salva. Qui solo un
-  **Owner** può modificarli; gli altri ruoli li vedono in sola lettura.
+- **I tuoi interruttori:** **Profilo → Notifiche** ha una scheda **Avvisi**, con una riga per ogni
+  organizzazione e servizio e un interruttore **Email** e uno **Campanella** su ciascuna. **Tutti
+  gli avvisi** attiva o spegne insieme tutti i servizi di un'organizzazione. Ogni interruttore si
+  salva appena lo sposti.
+- **Gli interruttori di ogni membro:** **Organizzazioni → la tua organizzazione → Avvisi** mostra
+  **Chi riceve gli avvisi**, servizio per servizio, via email e nella campanella. Un servizio che
+  nessuno riceve è segnato **Nessuno**. Apri un servizio per vedere gli interruttori di ogni membro.
+  Qui solo un **Proprietario** li modifica; un Responsabile della sicurezza li vede in sola lettura.
+  **Attivare per proprietari e responsabili** (solo Proprietario) attiva email e campanella per loro
+  in ogni servizio, e non spegne nessuno.
 
-- All'inizio è tutto spento. Un'organizzazione in cui nessuno ha attivato nulla non riceve avvisi: è
-  la risposta voluta, non una dimenticanza. Un elenco di destinatari non confermato non è un elenco.
-- Un servizio per cui l'organizzazione non ha una licenza non ha interruttori.
-- Un invito in sospeso mostra “Da impostare dopo l'accettazione dell'invito”: finché l'invito non è
-  accettato non esiste un'associazione a cui legare l'interruttore.
+Un invito in sospeso non ha interruttori finché non viene accettato: non esiste ancora
+un'associazione a cui legarli.
+
+La stessa pagina **Profilo → Notifiche** ha una riga **Il vostro account** per i tuoi **Token API**:
+un token vicino al limite giornaliero o che lo ha raggiunto. Riguarda solo te, in tutte le
+organizzazioni, ed è attiva fin dall'inizio.
 
 Le email sono scritte nella **Lingua delle comunicazioni** dell'organizzazione, impostata in
-**Organizzazioni → la tua organizzazione → Generale** (inglese se non la cambi).
+**Organizzazioni → la tua organizzazione → Generale** (inglese se non la cambi). Ognuna termina con
+un collegamento a **Profilo, Notifiche**, dove puoi spegnerla.
 
-Alcuni avvisi non hanno interruttore, perché chi li riceve è indicato dalla legge o dal contratto:
-le scadenze degli incidenti e della licenza vanno agli Owner e ai contatti amministrativi, e
-l'avviso del limite giornaliero delle API va al proprietario del token che l'ha raggiunto.
-
-## Comunicazioni amministrative
-
-Separate dalle precedenti, e di proposito. In **Organizzazioni → la tua organizzazione → Generale**,
-ogni voce dei **Punti di contatto** ha l'impostazione *Comunicazioni amministrative*. Quell'indirizzo riceve le comunicazioni
-su licenze e rinnovi. Non riceve avvisi di sicurezza né il report tecnico settimanale.
-
-Gli avvisi di scadenza licenza vanno agli Owner e a quei contatti amministrativi, senza adesione: la
-scadenza di una licenza è un fatto contrattuale e chi può rinnovarla deve esserne informato,
-indipendentemente da qualsiasi interruttore. Si viene avvisati 30 giorni prima, di nuovo il giorno prima e
-una volta ancora alla scadenza.
+L'impostazione **Comunicazioni amministrative** di un punto di contatto, nella stessa scheda
+**Generale**, riguarda gli aspetti contrattuali: non riceve nessuno degli avvisi e dei report di
+questa pagina.

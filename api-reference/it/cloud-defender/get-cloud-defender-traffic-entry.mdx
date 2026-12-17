@@ -1,0 +1,6 @@
+---
+title: "Recupera una voce del traffico di Cloud Defender"
+sidebarTitle: "Recupera una voce del traffico"
+description: "Legge una richiesta del registro del traffico di un dominio, con i campi di una riga di «Elenco traffico» (`detected`, `can_ban`, `reputation`); è ciò che apre un link a una richiesta nella pagina di stato. `days` (da 1 a 365, predefinito 30) indica quanto indietro `detected` cerca un rilevamento della stessa sorgente. Una voce di un altro dominio, o che non puoi vedere, risponde 404. Può leggerla ogni ruolo che vede il dominio."
+openapi: get /api/v1/cloud-defender/{id}/traffic/{traffic_id}
+---

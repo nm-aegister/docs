@@ -19,21 +19,20 @@ members report the threats they see, and tells you how risky it is.
 | **File** | any file on your computer | drop it on the page |
 
 As you type, the field names the kind of value it recognised. A value it cannot look up is marked **Not
-something we can look up**. Only IPv4 addresses are recognised, not IPv6 ones.
+an IP address, a URL, a domain or a digest.** Only IPv4 addresses are recognised: an IPv6 address gets
+**IPv6 is not supported yet.**
 
 Each kind of lookup needs its own Threat Intelligence licence (IP addresses, URLs, domains, files). A kind
-your organization does not have is shown with a lock; looking it up says that these lookups are not in
-your plan, and an Owner can click **Acquire license** to ask Aegister for it. Every role (Viewer, Security
-Officer, Owner) can run lookups.
+your organization does not have is shown with a lock; looking it up says **%s lookups are not in your
+plan** and asks you to ask Aegister to add the licence. An Owner also sees **See the service**, which
+opens the service so you can request it. Every role (Viewer, Security Officer, Owner) can run lookups.
 
 ## Where to look it up
 
-- **Perimeter Protection → Threat Intelligence** in the side menu
+- **Protection → Threat Intelligence** in the side menu
   ([app.aegister.com/perimeter-protection/threat-intelligence/](https://app.aegister.com/perimeter-protection/threat-intelligence/)):
-  paste the value in the field and click **Check**, or drop a file on **Or drop a file here, or choose
-  one**.
-- **The home page**: the search field at the top, **Threat Intelligence: look up an IP, URL, domain or
-  hash**, opens the result directly. It is shown when your organization has the IP address licence.
+  paste the value in **Value to look up** and press Enter or the search button, or drop a file on the
+  page (or choose one).
 - **The search palette** (⌘K or Ctrl+K): type a value and pick **Look up … in Threat Intelligence**.
 
 <Note>
@@ -71,32 +70,33 @@ when, and for an IP address what it was reported for most often.
 - **First reported** and **Last reported**: when it was first and last seen.
 
 For an IP address the verdict also shows **Network** (the autonomous system and its name), **Domain** and
-**Located in** (the country). For a file it shows its SHA-256, SHA-1 and MD5 fingerprints and its type.
+**Located in** (the country). If the address is one of your organization's public IPs, the verdict says
+**Address of** your organization, followed by the note you gave the address under **Public IPs** on the organization's
+**General** tab. For a file it shows its SHA-256, SHA-1 and MD5 fingerprints and its type.
 URLs, domains and files can also carry tags describing the threat.
 
 ### The full report for an IP address
 
-An IP address gets a full report below the verdict, with an index of its sections:
+An IP address gets a full report below the verdict, in tabs:
 
-- **Score over time**: how the crime score changed, with the lowest and highest values.
-- **What it was reported for**: the kinds of activity reported, the number of Suricata / Emerging
-  Threats signatures it triggered and the **MITRE ATT&CK tactics** involved.
-- **Techniques and defences**: each MITRE ATT&CK technique (for example `T1110`), linked to the MITRE
-  site, with **How to defend** against it when a defence is known.
-- **Who reported it**: the alliance members that reported it and **Their sectors**.
-- **Where it was reported from**: the countries the reports came from.
-- **Seen by Aegister sensors**: what Aegister's own sensors (Cloud Defender, Threat Blocker) reported
-  about this address: **When**, **Source**, **Confidence** and **What was seen**.
-- **STIX indicators**: machine-readable indicators for a SIEM or firewall, which you can download as a
-  `.json` file.
+- **Summary**: the **Score over time**, with the lowest and highest values, the **Reasons for the
+  reports** (the kinds of activity reported, the Suricata / Emerging Threats signatures it triggered and
+  the **MITRE ATT&CK tactics** involved) and the **Countries of the reports**.
+- **Techniques**: **Techniques and defences**, each MITRE ATT&CK technique (for example `T1110`), linked
+  to the MITRE site, with **How to defend** against it when a defence is known.
+- **Members**: **Who reported it**, the alliance members that reported it, and **Their sectors**.
+- **Aegister sensors**: what Aegister's own sensors (Cloud Defender, Threat Blocker) saw of this
+  address: **When**, **Source**, **Result** and **Request**.
+- **STIX**: the **STIX indicators**, machine-readable indicators for a SIEM or firewall, which you can
+  copy or download as a `.json` file.
 
 ### When nothing is found
 
 **Nothing reported** means the value has no reports in the alliance. That is not a guarantee: new
 threats are reported every day.
 
-If the lookup service does not answer in time, the page says **The lookup did not answer**: click
-**Retry**.
+If the lookup service does not answer in time, the page says **OneFirewall did not respond in time.
+Try again in a moment.**
 
 ## The PDF report
 
@@ -112,11 +112,11 @@ Malicious addresses are handled for you by the Aegister services you have:
 
 - **[Threat Blocker](/documentation/en/atb/what-is-atb)** blocks the hosts whose crime score is at or
   above your threshold, both attackers reaching in and hosts your devices try to reach, and reports the
-  malicious addresses it sees to the alliance automatically. Its status page shows your threshold and the
-  hosts it blocked.
+  malicious addresses it sees to the alliance automatically. Its status page lists the listed hosts that
+  reached your network.
 - **[Cloud Defender](/documentation/en/cloud-defender/what-is-cloud-defender)** does the same for your web
   applications: requests from sources known for attacking are refused before they reach your site, and
-  the attacks it sees are reported automatically. The **Attackers** tab of its status page shows the
+  the attacks it sees are reported automatically. The **Addresses** tab of its status page shows the
   reputation of each source.
 
 Then:

@@ -1,6 +1,6 @@
 ---
-title: "Get Threat Blocker attacker insights"
-sidebarTitle: "Attacker insights"
-description: "Retrieve the Attacker insights section of the Threat Blocker status page: the source IPs most blocked by Threat Intelligence with reputation, country and network, a per-country rollup, the most targeted ports, and the inbound/outbound split of blocked traffic."
+title: "Get Threat Blocker listed hosts"
+sidebarTitle: "Listed hosts"
+description: "Return the data of the Listed hosts tab of the status page: how many listed hosts reached your network and the top ones (allowed and refused connections, days seen, ports, Crime Score, country and network), their countries and the ports they reached. `outbound` gives the internal devices that contacted listed hosts. The fields `total_allowed`, `firewall_blocked`, `ti_*` and `by_direction` are no longer returned. Every role that can see the appliance can read it."
 openapi: get /api/v1/atb/{atb_id}/insights
 ---

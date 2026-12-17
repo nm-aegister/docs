@@ -1,6 +1,6 @@
 ---
 title: "Recupera i log di traffico di Threat Blocker v2"
 sidebarTitle: "Elenca traffico V2"
-description: "Restituisce fino a 10000 voci di log di traffico più recenti di un dispositivo Threat Blocker, dalla più recente: IP sorgente e destinazione, porta di destinazione, regola del firewall, direzione, azione, punteggio e livello di rischio. Usa hours per limitare la finestra e before (timestamp ISO) per scorrere i blocchi più vecchi."
+description: "Legge il registro delle connessioni di un apparato, dalla più recente, come nella scheda Registro delle connessioni: indirizzi, porta, regola del firewall, direzione, azione, `outcome`, punteggio e livello di rischio. Limita l'intervallo con `minutes` (e `until`) o `hours`, leggi una pagina con `offset` e `size`, e restringi con `action`, `outcome`, `direction`, `level`, `port`, `rule` o `q`; `order` ordina, `facets=1` aggiunge le porte e le regole più frequenti, e `id` legge una sola voce. Senza `before`, la risposta riporta anche `outcomes`, il conteggio di ogni esito; può leggerlo ogni ruolo che vede l'apparato."
 openapi: get /api/v1/atb/{id}/traffic-v2
 ---

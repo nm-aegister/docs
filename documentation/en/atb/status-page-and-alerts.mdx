@@ -1,0 +1,95 @@
+---
+title: "Threat Blocker: status page, alerts and weekly report"
+sidebarTitle: "Status page and alerts"
+description: "What the Threat Blocker pages of the Cyber Console show (cards, Listed hosts, Connection log, Device and its health checks), and the alerts and weekly report Threat Blocker sends."
+---
+
+Open **Protection → Threat Blocker** to see your appliances. Every Viewer, Security Officer and
+Owner of the organization can open these pages.
+
+## The list of appliances
+
+Cards at the top count the **Blocked connections** in the last 7 days, the **Average per day**, your
+**Devices** and those **Not reporting**. The table lists each appliance with its **Public IP**, its
+**Services**, its **Status** and the connections **Blocked in 7 days**. The status reads:
+
+- **Active:** the appliance reports and every check passes.
+- **Active (degraded):** it reports, but a check on the device is failing.
+- **Not reporting:** it stopped reporting, or never reported.
+- **Not active:** the licence has ended. Historical data is still available.
+
+## The status page
+
+Click an appliance to open its status page. Choose the window at the top (**30 min**, **3h**,
+**12h**, **24h**, **7 days**, **30 days**). The **Report** button downloads a PDF for the **Last 7
+days** or the **Last 30 days**.
+
+Four cards sit at the top, each a way into its tab:
+
+- **Blocked connections:** the connections refused in the window. **Of which by the Threat
+  Blocker** counts those refused by the firewall rule that applies the Threat Blocker's list (in
+  series mode, every refusal: the Threat Blocker is your firewall).
+- **Listed hosts:** the addresses on the threat list that connected, with their countries and the
+  most active one.
+- **Connections inspected:** the share allowed and blocked. **Allowed with listed hosts** counts the
+  connections the firewall let through with an address on the list, which the list should have
+  stopped; in parallel mode, **Blocked by the firewall** counts the refusals of the firewall's
+  other rules.
+- **Device:** whether the appliance is communicating, when data last arrived, and its mode (**In
+  parallel** or **In series**).
+
+The tabs:
+
+- **Overview:** the countries the connections came from, the activity over time (traffic or crime
+  level), the time of day and the connection outcomes.
+- **Listed hosts:** the listed addresses that reached your network, ranked, with their **Crime
+  Score**, the **Ports reached**, and the **Devices that contacted listed hosts** from inside your
+  network.
+- **Connection log:** every connection the appliance recorded, with its **Outcome**: **Blocked by
+  the Threat Blocker**, **Blocked by the firewall**, **Allowed with a listed host** or **Allowed**.
+  Filter by outcome, **Destination port**, **Direction**, **Crime level** or **Firewall rule**, and
+  **Export** what you see.
+- **Device:** the appliance's details (services, configuration type, last data received, public and
+  private IP) and its three **Health checks**:
+  - **Threat list:** **Up to date** when the appliance keeps the list of addresses known as threats
+    current.
+  - **Event forwarding:** **Active** when the appliance is sending its connection log.
+  - **Remote access:** **Reachable** when Aegister reaches the appliance through its VPN to manage
+    and update it.
+
+In parallel mode, the outcomes, the listed hosts, the IP-list alerts and the weekly report come from
+the logs your firewall mirrors to the appliance (see
+[How to activate](/documentation/en/atb/how-to-get-started)). Without log mirroring these pages
+stay empty.
+
+## Alerts
+
+Threat Blocker alerts are **opt-in, per person**. Each person switches them on in **Profile →
+Notifications** (row **Threat Blocker**), and an Owner can switch them on for any member on
+**Organizations → your organization → Alerts**. See
+[Choosing who receives alerts](/documentation/en/cloud-defender/alerts-and-reports#choosing-who-receives-alerts).
+
+By email and in the bell, the switch brings:
+
+- **Appliance offline or failing a check; back to normal:** when the appliance stops reporting or
+  one of its health checks fails, and again when it is back to normal.
+- **IP list not applied or not updated**, for appliances in parallel with log mirroring:
+  - *not applied*: in the last 24 hours the firewall allowed connections with listed addresses, and
+    the rule that applies the list blocked none of them, in both directions or inbound only. The
+    email names the rules that allowed the traffic and what to check, usually that the list's rule
+    comes before the rules that publish your servers.
+  - *not updated*: the appliance reports, but has stopped downloading the IP list from the Cyber
+    Console.
+
+  You are told again when the list is applied or updated again.
+
+By email only, the same switch brings the **Weekly report**.
+
+## The weekly report
+
+Every Monday, an email with the previous week of each of your appliances, and one PDF report per
+appliance attached. For each appliance it gives the **Blocked connections**, **Of which by the
+Threat Blocker**, the connections **Allowed with listed hosts** and the **Listed hosts that
+connected**. A **To check** list follows: an appliance whose firewall allowed connections with listed
+hosts, or whose internal devices contacted listed hosts. When there is nothing, the email says
+**Nothing needs your attention**.

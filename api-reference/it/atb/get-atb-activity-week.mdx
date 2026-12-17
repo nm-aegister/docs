@@ -1,6 +1,6 @@
 ---
-title: "Recupera i blocchi del Threat Blocker per giorno e ora"
+title: "Recupera le connessioni degli host in elenco del Threat Blocker per giorno e ora"
 sidebarTitle: "Attività per giorno e ora"
-description: "Conta quando avvengono i blocchi di Threat Intelligence del Threat Blocker: una griglia giorno per ora, dal lunedì, ore da 0 a 23 in ora italiana. È la heatmap della pagina di stato. Può leggerla ogni ruolo che vede il dispositivo."
+description: "Conta quando gli host in elenco (indirizzi pari o superiori alla soglia di Crime Score) raggiungono la tua rete: una griglia giorno per ora delle loro connessioni in entrata, qualunque cosa abbia fatto il firewall, dal lunedì, ore da 0 a 23 in ora italiana. È la heatmap della pagina di stato; `minutes` imposta l'intervallo. Può leggerla ogni ruolo che vede l'apparato."
 openapi: get /api/v1/atb/{atb_id}/activity-week
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Crea profilo VPN"
 sidebarTitle: "Crea profilo VPN"
-description: "Crea un profilo VPN per una persona della tua organizzazione: invia l'`organization` e l'`email` della persona (nella GUI: Virtual Private Network → Gestisci VPN → Nuovo profilo VPN). Gli altri campi vengono ignorati: il profilo riceve da Aegister il certificato e il nome account dell'organizzazione. Richiede il ruolo Owner e una licenza VPN attiva con un posto libero. La persona diventa membro dell'organizzazione e riceve un'email con le istruzioni per collegarsi."
+description: "Crea un profilo VPN per una persona della tua organizzazione: invia l'`organization` e l'`email` della persona, come con Secure VPN → Gestione → Aggiungi una persona → Crea nella Cyber Console. Il profilo riceve da Aegister il certificato dell'organizzazione, la persona diventa membro dell'organizzazione e riceve un'email con le istruzioni per collegarsi. Solo Proprietari, con una licenza VPN attiva (altrimenti 403) e un posto libero (422 quando tutti i posti sono occupati). 409 quando la persona ha già un profilo nell'organizzazione, o con «This address cannot be given this role.» quando l'indirizzo è di un partecipante alla Formazione."
 openapi: post /api/v1/vpn
 ---

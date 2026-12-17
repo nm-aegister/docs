@@ -1,6 +1,6 @@
 ---
 title: "Most blocked IPs"
 sidebarTitle: "Most blocked IPs"
-description: "Returns the 3 public IPs the Threat Blocker blocked most over the last 7 × 24 hours (the source of inbound traffic, the destination of outbound traffic), with the same definition of blocked as /blocked-requests."
+description: "Return the 3 public IPs refused most over the last 7 × 24 hours (the source of inbound traffic, the destination of outbound traffic). Blocked means every refusal, by the Threat Blocker's rule or by another firewall rule, as in \"List blocked connections\". Every role that can see the appliance can read it."
 openapi: get /api/v1/atb/{atb_id}/most-blocked-ips
 ---

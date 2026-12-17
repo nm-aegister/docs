@@ -7,13 +7,13 @@ description: "Domande frequenti su Aegister Cloud Defender."
 ### È possibile bloccare o autorizzare indirizzi IP specifici, o limitare l'accesso a una pagina?
 
 Sì, per singolo sito, dalla scheda **Protezione** della pagina di stato del dominio. Le modifiche
-le fa un Owner o un Security Officer; gli altri ruoli le vedono.
+le fa un Proprietario o un Responsabile della sicurezza; gli altri ruoli le vedono.
 
 - **IP bloccati:** rifiuta un indirizzo o una rete, per un giorno, una settimana, un mese o fino
-  alla rimozione. Un pulsante **Blocca** è presente anche nelle tabelle **Attaccanti**, **Richieste
+  alla rimozione. Un pulsante **Blocca** è presente anche nelle tabelle **Indirizzi**, **Richieste
   bloccate** e **Rilevamenti**, e **Sblocca** toglie un blocco.
-- **Whitelist:** indirizzi che passano sempre, come quelli del tuo ufficio, così Cloud Defender non
-  li rifiuta mai per errore.
+- **IP sempre consentiti:** indirizzi che passano sempre, come quelli del tuo ufficio, così Cloud
+  Defender non li rifiuta mai per errore.
 - **Pagine riservate:** apri una pagina di login o di amministrazione (per esempio `/wp-admin/` e
   `/wp-login.php` su WordPress) solo agli indirizzi e ai paesi che indichi.
 - **Regola paesi:** rifiuta i paesi che il tuo sito non serve, oppure accetta solo quelli che serve.
@@ -49,7 +49,7 @@ tuo sito. È inoltre un servizio gestito: Aegister gestisce e mantiene le regole
 Le richieste bloccate prima che Cloud Defender iniziasse ad acquisire l'indirizzo del client portano
 l'indirizzo della nostra CDN e non quello del mittente. Rientrano nel totale, perché sono state
 davvero bloccate, ma non possono essere attribuite a una sorgente: per questo non compaiono nella
-tabella degli attaccanti e sono riportate a parte nella frase sotto il totale.
+scheda **Indirizzi**.
 
 ### Il mio dominio risulta "Non attivo" ma il sito funziona. Perché?
 
@@ -59,14 +59,13 @@ perché non siamo più incaricati di proteggerlo.
 
 ### Chi riceve il report settimanale e gli avvisi?
 
-Le notifiche nella console, il report settimanale e gli avvisi via email non sono ancora
-disponibili per i clienti. Quando partiranno, saranno entrambi su adesione: le notifiche nella
-campanella compariranno solo a chi ha attivato la campanella di Cloud Defender, e le email
-arriveranno solo a chi ne ha attivato l'email. Ognuno imposta i propri in Profilo → Notifiche, e un
-Owner li imposta per ogni membro in Organizzazioni → la tua organizzazione → Membri. Nulla viene
-inviato in base al ruolo, e un'organizzazione in cui nessuno ha attivato nulla non riceve niente. Le
-comunicazioni su licenze e rinnovi sono separate: vanno agli Owner e al punto di contatto
-amministrativo.
+Solo le persone che li hanno chiesti. Cloud Defender ha tre interruttori: **Stato Cloud Defender**
+(protezione interrotta e ripristinata, via email e nella campanella, più una notifica giornaliera con
+le sorgenti da valutare), **Report settimanale di Cloud Defender** e **Riepilogo giornaliero di Cloud
+Defender** (entrambi via email). Ognuno imposta i propri in **Profilo → Notifiche**, e un
+Proprietario li imposta per ogni membro in **Organizzazioni → la tua organizzazione → Avvisi**. Nulla
+viene inviato in base al ruolo, e un'organizzazione in cui nessuno ha attivato nulla non riceve
+niente. Vedi [Avvisi e report](/documentation/it/cloud-defender/alerts-and-reports).
 
 ### Cloud Defender blocca SQL injection e cross-site scripting?
 
@@ -76,18 +75,21 @@ questi controlli rilevano e non bloccano: le richieste corrispondenti vengono se
 bloccate, ed elencate nella scheda **Rilevamenti** della pagina di stato, dove segni una sorgente come
 **Legittimo** quando le sue richieste sono previste, oppure la blocchi con **Blocca**.
 
-Per bloccarle, un Owner o un Security Officer apre la scheda **Protezione** e porta **SQL injection
-e XSS** da **In rilevamento** a **Blocco attivo**. La conferma mostra quante richieste del periodo
-selezionato corrispondevano e sarebbero state rifiutate. Entro circa cinque minuti le richieste
-corrispondenti vengono rifiutate e compaiono in **Richieste bloccate** come **Regola di firma**.
-Tornare a **In rilevamento** lo annulla negli stessi tempi. Serve una licenza attiva.
+Per bloccarle, un Proprietario o un Responsabile della sicurezza apre la scheda **Protezione** e, sulla
+riga **Firme di attacco**, attiva **Bloccare queste richieste**: la riga passa da **Solo
+rilevamento** a **Blocco attivo**. La conferma mostra quante richieste del periodo selezionato
+corrispondevano e sarebbero state rifiutate. Entro circa cinque minuti le richieste corrispondenti
+vengono rifiutate e compaiono in **Richieste bloccate** come **Regola di firma**. Spegnere
+l'interruttore lo annulla negli stessi tempi. Serve una licenza attiva.
 
 <Warning>
 Una firma può corrispondere anche a una richiesta di cui il tuo sito ha bisogno, e bloccarla può
 interrompere una parte del tuo servizio. Prima di attivarlo guarda **Rilevamenti**: ciò che elenca
-come non bloccato è ciò che il blocco rifiuterebbe. Dopo averlo attivato, prova le funzioni
-principali del sito (accesso, moduli, caricamenti, eventuali API) e controlla **Richieste bloccate**
-nei giorni successivi. Se una richiesta legittima viene rifiutata, torna a **In rilevamento**.
+come non bloccato è ciò che il blocco rifiuterebbe. Se qualcosa è legittimo, non attivare il
+blocco: contatta Aegister da **Assistenza e supporto**. La calibrazione delle regole sulle tue
+applicazioni è inclusa nel servizio. Dopo averlo attivato, prova le funzioni principali del sito
+(accesso, moduli, caricamenti, eventuali API) e controlla **Richieste bloccate** nei giorni
+successivi. Se una richiesta legittima viene rifiutata, spegni di nuovo il blocco.
 </Warning>
 
 Gli altri livelli bloccano su ogni sito: il blocco dell'origine, la Threat Intelligence, la regola

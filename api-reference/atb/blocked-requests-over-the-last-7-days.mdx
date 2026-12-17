@@ -1,6 +1,6 @@
 ---
-title: "Blocked requests over the last 7 days"
-sidebarTitle: "List Blocked Requests"
-description: "Returns a daily count of the requests the Threat Blocker blocked over the last 7 × 24 hours: every denied request when it is installed in series (it is the firewall), the requests denied from Threat Intelligence IPs (crime level high) when it is installed in parallel."
+title: "Connections blocked over the last 7 days"
+sidebarTitle: "List blocked connections"
+description: "Return a daily count of the connections refused over the last 7 × 24 hours (Rome days): every refusal, by the rule that applies the Threat Blocker's list or by another firewall rule, in series and in parallel alike. It is the count behind the Blocked connections card of the status page. Every role that can see the appliance can read it."
 openapi: get /api/v1/atb/{atb_id}/blocked-requests
 ---

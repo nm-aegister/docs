@@ -1,8 +1,6 @@
 ---
 title: "Get Cloud Defender traffic summary"
 sidebarTitle: "Traffic Summary"
-description: "Aggregated blocked-traffic figures for one protected domain over a window: totals, the busiest sources, the blocking layer and the daily series.
-
-Blocked requests recorded before the sending address was captured are counted in the total but reported separately, because they cannot be attributed to a source."
+description: "Aggregated blocked-request figures for one protected domain over a window: totals, the busiest sources, the blocking layer and the daily series, as on the status page. Add `by=hour` to also get `by_hour`, the blocked requests per UTC hour for each layer. Blocked requests recorded before the sending address was captured are counted in the total but reported separately. Every role that can see the domain can read it."
 openapi: get /api/v1/cloud-defender/{id}/traffic/summary
 ---

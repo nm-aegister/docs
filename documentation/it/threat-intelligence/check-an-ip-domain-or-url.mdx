@@ -19,24 +19,21 @@ OneFirewall, i cui membri segnalano le minacce che vedono, e ti dice quanto è r
 | **File** | un qualsiasi file sul tuo computer | trascinalo nella pagina |
 
 Mentre scrivi, il campo indica il tipo di valore che ha riconosciuto. Un valore che non si può cercare è
-segnato come **Non è un valore che possiamo cercare**. Sono riconosciuti solo gli indirizzi IPv4, non gli
-IPv6.
+segnato come **Non è un indirizzo IP, un URL, un dominio o un digest.** Sono riconosciuti solo gli
+indirizzi IPv4: per un indirizzo IPv6 compare **IPv6 non è ancora supportato.**
 
 Ogni tipo di ricerca richiede una licenza Threat Intelligence dedicata (indirizzi IP, URL, domini, file).
 Un tipo che la tua organizzazione non ha è mostrato con un lucchetto; se lo cerchi, la pagina indica che
-queste ricerche non sono incluse nel tuo piano, e un Proprietario può fare clic su **Acquista licenza**
-per richiederlo ad Aegister. Tutti i ruoli (Visualizzatore, Responsabile sicurezza, Proprietario) possono
+**Le ricerche di tipo %s non sono incluse nel piano** e ti invita a chiedere ad Aegister di aggiungere la
+licenza. Un Proprietario vede anche **Vedi il servizio**, che apre il servizio per richiederlo. Tutti i ruoli (Visualizzatore, Responsabile della sicurezza, Proprietario) possono
 fare ricerche.
 
 ## Dove cercare
 
-- **Protezione Perimetrale → Threat Intelligence** nel menu laterale
+- **Protezione → Threat Intelligence** nel menu laterale
   ([app.aegister.com/perimeter-protection/threat-intelligence/](https://app.aegister.com/perimeter-protection/threat-intelligence/)):
-  incolla il valore nel campo e fai clic su **Verifica**, oppure trascina un file su **Oppure trascina
-  qui un file, o sceglilo**.
-- **La home page**: il campo di ricerca in alto, **Threat Intelligence: cerca un IP, URL, dominio o
-  hash**, apre direttamente il risultato. Compare quando la tua organizzazione ha la licenza per gli
-  indirizzi IP.
+  incolla il valore in **Valore da cercare** e premi Invio o il pulsante di ricerca, oppure trascina un
+  file nella pagina (o sceglilo).
 - **La ricerca rapida** (⌘K o Ctrl+K): scrivi un valore e scegli **Cerca … in Threat Intelligence**.
 
 <Note>
@@ -74,32 +71,34 @@ quando, e per un indirizzo IP per cosa è stato segnalato più spesso.
 - **Prima segnalazione** e **Ultima segnalazione**: quando è stato visto la prima e l'ultima volta.
 
 Per un indirizzo IP il verdetto mostra anche **Rete** (il sistema autonomo e il suo nome), **Dominio** e
-**Si trova in** (il paese). Per un file mostra le impronte SHA-256, SHA-1 e MD5 e il tipo. URL, domini e
+**Si trova in** (il paese). Se l'indirizzo è uno degli IP pubblici della tua organizzazione, il verdetto
+indica **Indirizzo di** e la tua organizzazione, seguito dalla nota che hai dato all'indirizzo in **IP pubblici**,
+nella scheda **Generale** dell'organizzazione. Per un file mostra le impronte SHA-256, SHA-1 e MD5 e il tipo. URL, domini e
 file possono avere anche delle etichette che descrivono la minaccia.
 
 ### Il report completo di un indirizzo IP
 
-Un indirizzo IP ha un report completo sotto il verdetto, con un indice delle sezioni:
+Un indirizzo IP ha un report completo sotto il verdetto, diviso in schede:
 
-- **Punteggio nel tempo**: come è cambiato il crime score, con il valore più basso e il più alto.
-- **Per cosa è stato segnalato**: i tipi di attività segnalati, il numero di firme Suricata / Emerging
-  Threats attivate e le **Tattiche MITRE ATT&CK** coinvolte.
-- **Tecniche e difese**: ogni tecnica MITRE ATT&CK (ad esempio `T1110`), con il link al sito MITRE e,
-  quando è nota una difesa, **Come difendersi**.
-- **Chi lo ha segnalato**: i membri dell'alleanza che lo hanno segnalato e **I loro settori**.
-- **Da dove è stato segnalato**: i paesi da cui sono arrivate le segnalazioni.
-- **Visto dai sensori Aegister**: cosa hanno segnalato su questo indirizzo i sensori di Aegister (Cloud
-  Defender, Threat Blocker): **Quando**, **Sorgente**, **Affidabilità** e **Cosa è stato visto**.
-- **Indicatori STIX**: indicatori leggibili da un SIEM o da un firewall, che puoi scaricare come file
-  `.json`.
+- **Riepilogo**: il **Punteggio nel tempo**, con il valore più basso e il più alto, i **Motivi delle
+  segnalazioni** (i tipi di attività segnalati, le firme Suricata / Emerging Threats attivate e le
+  **Tattiche MITRE ATT&CK** coinvolte) e i **Paesi delle segnalazioni**.
+- **Tecniche**: **Tecniche e difese**, ogni tecnica MITRE ATT&CK (ad esempio `T1110`), con il link al
+  sito MITRE e, quando è nota una difesa, **Come difendersi**.
+- **Membri**: **Chi lo ha segnalato**, i membri dell'alleanza che lo hanno segnalato, e **I loro
+  settori**.
+- **Sensori Aegister**: cosa hanno visto di questo indirizzo i sensori di Aegister (Cloud Defender,
+  Threat Blocker): **Quando**, **Fonte**, **Esito** e **Richiesta**.
+- **STIX**: gli **Indicatori STIX**, indicatori leggibili da un SIEM o da un firewall, che puoi copiare
+  o scaricare come file `.json`.
 
 ### Quando non si trova nulla
 
 **Nessuna segnalazione** significa che il valore non ha segnalazioni nell'alleanza. Non è una garanzia:
 ogni giorno vengono segnalate nuove minacce.
 
-Se il servizio di ricerca non risponde in tempo, la pagina indica **La ricerca non ha risposto**: fai
-clic su **Riprova**.
+Se il servizio di ricerca non risponde in tempo, la pagina indica **OneFirewall non ha risposto in
+tempo. Riprovare tra poco.**
 
 ## Il report PDF
 
@@ -115,10 +114,10 @@ Gli indirizzi malevoli li gestiscono per te i servizi Aegister che hai:
 - **[Threat Blocker](/documentation/it/atb/what-is-atb)** blocca gli host il cui crime score è pari o
   superiore alla tua soglia, sia gli attaccanti che entrano sia gli host che i tuoi dispositivi cercano di
   raggiungere, e segnala automaticamente all'alleanza gli indirizzi malevoli che vede. La sua pagina di
-  stato mostra la soglia e gli host bloccati.
+  stato mostra gli host in elenco che hanno raggiunto la tua rete.
 - **[Cloud Defender](/documentation/it/cloud-defender/what-is-cloud-defender)** fa lo stesso per le tue
   applicazioni web: le richieste da sorgenti note per attacchi vengono rifiutate prima di raggiungere il
-  sito e gli attacchi che vede vengono segnalati automaticamente. La scheda **Attaccanti** della sua pagina
+  sito e gli attacchi che vede vengono segnalati automaticamente. La scheda **Indirizzi** della sua pagina
   di stato mostra la reputazione di ogni sorgente.
 
 Poi:

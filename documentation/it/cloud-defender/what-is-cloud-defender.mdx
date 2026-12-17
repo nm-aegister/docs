@@ -1,7 +1,7 @@
 ---
 title: "Cloud Defender: introduzione"
 sidebarTitle: "Introduzione"
-description: "Aegister Cloud Defender protegge siti e applicazioni web: il tuo sito dietro Cloudflare e Google Cloud, gli attaccanti noti bloccati dalla Threat Intelligence, le tue liste di indirizzi bloccati e autorizzati, ogni blocco visibile nella Cyber Console."
+description: "Aegister Cloud Defender protegge siti e applicazioni web: il tuo sito dietro Cloudflare e Google Cloud, gli attaccanti noti bloccati dalla Threat Intelligence, le tue liste di indirizzi bloccati e sempre consentiti, ogni blocco visibile nella Cyber Console."
 ---
 
 **Aegister Cloud Defender** protegge i siti e le applicazioni web esposti su internet. Il tuo sito
@@ -17,20 +17,20 @@ protezione prima di raggiungere il tuo server.
 - **Threat Intelligence:** le richieste dagli indirizzi presenti nella lista di threat intelligence
   di Aegister, sorgenti già viste attaccare altri obiettivi, vengono respinte prima di raggiungere il
   tuo sito.
-- **Regola sugli URL di attacco** (**Attacchi noti** nella Cyber Console): valuta solo l'indirizzo e
+- **Regola sugli URL di attacco** (**Schemi di attacco noti** nella Cyber Console): valuta solo l'indirizzo e
   gli header di una richiesta: ricerca di file sensibili come `/.env` o `/.git`, path traversal,
   stringhe Log4Shell, HTTP malformato o abusivo e strumenti di scansione che si dichiarano tali. Non
   legge mai campi dei moduli, corpi JSON o cookie, quindi ciò che scrivono i tuoi utenti non viene
   mai valutato da questa regola. Una sorgente che continua a inviare queste richieste viene inoltre
   bloccata automaticamente sul tuo sito per 24 ore.
-- **Le tue liste:** blocchi indirizzi, tieni una whitelist di indirizzi sempre autorizzati, apri le
-  pagine di login e di amministrazione solo agli indirizzi o ai paesi che scegli e rifiuti i
-  visitatori per paese. Le modifiche si applicano entro circa due minuti.
-- **SQL injection e cross-site scripting:** ogni richiesta viene anche confrontata con l'OWASP Core
-  Rule Set (SQL injection, cross-site scripting e altri schemi di attacco). Per impostazione
+- **Le tue liste:** blocchi indirizzi, tieni un elenco di IP sempre consentiti, apri le pagine di
+  login e di amministrazione solo agli indirizzi o ai paesi che scegli e rifiuti i visitatori per
+  paese. Le modifiche si applicano entro circa due minuti.
+- **Firme di attacco:** ogni richiesta viene anche confrontata con l'OWASP Core Rule Set (SQL
+  injection, cross-site scripting, esecuzione di codice e altri schemi di attacco). Per impostazione
   predefinita questi controlli rilevano e non bloccano: le richieste corrispondenti vengono
-  elencate perché tu le valuti. Un Owner o un Security Officer può attivare il blocco per ogni sito,
-  e da quel momento le richieste corrispondenti vengono rifiutate.
+  elencate perché tu le valuti. Un Proprietario o un Responsabile della sicurezza può attivare il blocco
+  per ogni sito, e da quel momento le richieste corrispondenti vengono rifiutate.
 - **Rilevamento degli scanner:** gli schemi di richiesta tipici degli scanner vengono rilevati ed
   elencati perché tu li valuti; non vengono bloccati.
 - **Controlli di salute:** Cloud Defender verifica che il tuo sito risponda e che il suo traffico
@@ -38,36 +38,28 @@ protezione prima di raggiungere il tuo server.
 
 Cloudflare, davanti al sito, fornisce anche mitigazione DDoS e caching.
 
-## Caratteristiche Distintive
+## Nella Cyber Console
 
-### Dashboard Interattiva
+Apri **Protezione → Cloud Defender** per vedere tutti i domini che proteggi, poi un dominio per la
+sua pagina di stato, sul periodo che scegli:
 
-Dall'**Aegister Cyber Console** hai una vista completa su ciò che accade al tuo dominio.
-
-<img className="block dark:hidden" src="/images/console/cloud-defender-it-light.webp" alt="Pagina di stato del Cloud Defender" />
-<img className="hidden dark:block" src="/images/console/cloud-defender-it-dark.webp" alt="Pagina di stato del Cloud Defender" />
-
-- **Stato del servizio:** stato della protezione e una verifica per dominio, endpoint e proxy.
-- **Indicatori del periodo:** richieste bloccate, sorgenti distinte e volume di traffico gestito,
-  su una finestra a scelta.
-- **Dove e quando:** una mappa delle minacce fermate prima del tuo sito e una vista per giorno e
-  ora di quando arrivano.
-- **Andamento nel tempo:** blocchi e volume di traffico giorno per giorno, con zoom sull'intervallo.
-
-**Attaccanti.** Ogni indirizzo bloccato è arricchito con la Threat Intelligence di
-Aegister: reputazione, paese di origine e rete di appartenenza.
-
-![Attaccanti](/images/cloud-defender-attacker-insights-it.png)
-
+- **I quattro riquadri in alto:** richieste bloccate, indirizzi bloccati, traffico gestito e stato
+  della protezione con i suoi controlli orari.
+- **Panoramica:** blocchi e traffico nel tempo, una mappa della provenienza delle richieste bloccate
+  e una vista per giorno e ora di quando arrivano.
+- **Indirizzi:** ogni indirizzo bloccato, arricchito con la Threat Intelligence di Aegister:
+  reputazione, paese di origine e rete di appartenenza.
 - **Richieste bloccate:** ogni richiesta negata con orario, sorgente, richiesta e livello che l'ha
-  fermata, filtrabile per livello ed esportabile.
+  fermata, filtrabile per motivo ed esportabile.
 - **Rilevamenti:** ciò che Cloud Defender ha segnalato senza bloccarlo, perché tu lo valuti: segna
   una sorgente come **Legittimo** quando le sue richieste sono previste, oppure bloccala con
-  **Blocca**.
-- **Protezione:** cosa ha fatto ciascun livello nel periodo, e le tue liste di indirizzi bloccati,
-  indirizzi sempre autorizzati, pagine riservate e paesi. Un pulsante **Blocca** è presente in ogni
-  tabella.
-- **Notifiche** nella Cyber Console e **avvisi via email** quando la protezione di un dominio si
-  interrompe, una notifica giornaliera quando ci sono rilevamenti da valutare e un **report
-  settimanale in PDF** per le persone che scegli (in arrivo, vedi
-  [Avvisi e report](/documentation/it/cloud-defender/alerts-and-reports)).
+  **Blocca**. **Blocca N indirizzi** blocca in una volta tutte le sorgenti da valutare.
+- **Protezione:** cosa ha fatto ciascun livello nel periodo, e le tue liste di IP bloccati, IP sempre
+  consentiti, pagine riservate e la regola paesi.
+- **Avvisi e report:** una notifica nella campanella e un'email quando la protezione di un dominio si
+  interrompe, una notifica giornaliera quando ci sono sorgenti da valutare e, per chi li chiede, un
+  riepilogo giornaliero e un report settimanale in PDF via email. Vedi
+  [Avvisi e report](/documentation/it/cloud-defender/alerts-and-reports).
+
+La pagina è spiegata scheda per scheda in
+[Leggere la pagina di stato](/documentation/it/cloud-defender/reading-your-status-page).

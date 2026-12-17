@@ -1,61 +1,87 @@
 ---
 title: "Cloud Defender: reading your status page"
 sidebarTitle: "Reading your status page"
-description: "What each figure and tab on the Cloud Defender status page shows, and what it does not."
+description: "What each module and tab on the Cloud Defender status page shows, and what it does not."
 ---
 
-The status page answers separate questions, and they are deliberately not the same number. Choose
-the window at the top (**24h**, **7 days**, **30 days**, **12 months**); the **Threat overview**
-holds the key figures and the tabs below go into detail: **Overview**, **Attackers**, **Blocked
-requests**, **Detections** and **Protection**.
+Open **Protection → Cloud Defender** and choose a domain. The status page answers separate
+questions, and they are deliberately not the same number. Choose the window at the top (**24
+hours**, **7 days**, **30 days**, **12 months**). Four modules sit at the top, each a way into its
+tab, and the tabs below go into detail: **Overview**, **Addresses**, **Blocked requests**,
+**Detections** and **Protection**. The **PDF report** button downloads the same report the weekly
+email attaches.
 
-## Threats blocked
+## The four modules
 
-Requests Cloud Defender **refused**, over the selected window. Every one of them was stopped before
-it reached your application.
+- **Blocked requests:** the requests Cloud Defender **refused** in the window, with a small chart.
+  Every one of them was stopped before it reached your application. Under it, **To review** counts
+  the detections waiting for your decision, and **Refused by your site** counts the requests Cloud
+  Defender let through and your own site then refused. Those are not part of the figure.
+- **Blocked addresses:** how many distinct addresses were refused, from how many **Countries**, and
+  the **Most active** one.
+- **Traffic:** the requests handled, and the share passed and blocked. Traffic counts are kept for 7
+  days.
+- **Protection:** **Active** or **Not active**, with the three hourly checks (**DNS**, **Site**,
+  **Traffic**), the licence expiry and, while signature blocking is off, **Attack signatures:
+  Detection only**. When protection fails, this module moves first.
 
-## Attackers
+## Addresses
 
-The **Attackers** tab lists the sources we can identify, ranked by how many of their requests were refused, enriched with
-Aegister Threat Intelligence: reputation, country of origin and the network each address belongs to.
+The **Addresses** tab lists the sources we can identify, ranked by how many of their requests were
+refused, enriched with Aegister Threat Intelligence: reputation, country of origin and the network
+each address belongs to.
 
 ## Blocked requests
 
-The **Blocked requests** tab lists every request Cloud Defender denied, with the layer that refused
-it in the **Blocked by** column: for example **Threat intelligence**, **Known attacks**, **IPs you
-banned**, **Auto-ban**, **Country rule**, **Restricted page** or **Signature rule**. It also lists the requests your own
-application refused, as **Your site**. **Export** downloads it.
+The **Blocked requests** tab lists every request Cloud Defender refused, with the layer that refused
+it in the **Reason** column: **Threat Intelligence**, **Origin lockdown**, **Known attack pattern**,
+**Blocked IPs**, **Auto-ban**, **Country rule**, **Restricted page**, **Signature rule** or **Write
+restriction**. The requests your own application refused have their own filter, **Refused by your
+site**. **Export** downloads the list as CSV. The latest 100,000 requests are kept.
 
 ## Detections
 
-The **Detections** tab lists what Cloud Defender recognised, grouped by source: SQL injection and
-cross-site scripting matches and scanner behaviour. Most of it was blocked by another layer. A row
-that was not blocked was flagged, not blocked, and waits for your decision. When SQL
-injection and XSS blocking is on for the site, those matches are refused and show as **Blocked**.
+The **Detections** tab lists what Cloud Defender recognised, grouped by source: attack signature
+matches (SQL injection, cross-site scripting and other families) and scanner behaviour. Most of it
+was blocked by another layer. A row that was not blocked was flagged, and waits for your decision.
+When signature blocking is on for the site, those matches are refused and show as **Blocked**.
 
-- The filters at the top are **To check** (not blocked, no decision yet, medium or high
-  confidence), **Probably harmless** (the same, with low confidence), **Blocked** and **All**. The
-  list opens on **To check** when something is waiting, otherwise on **All**.
-- **Legit** says those requests are expected: the same kind of request from that source is no
+- The filters at the top are **To review** (not blocked or blocked only in part, no decision yet,
+  medium or high confidence), **Probably harmless** (the same, with low confidence: nothing to
+  decide), **Blocked** and **All**.
+- **Legitimate** says those requests are expected: the same kind of request from that source is no
   longer counted or alerted. **Undo** takes it back.
-- **Ban** adds the source to your banned addresses.
-- Open a row for its details: the request, what matched and the source, with **Legit** and **Ban**.
+- **Block** adds the source to **Blocked IPs**, for the length you choose.
+- **Block all N addresses**, on the **To review** list, blocks every address the list shows at once,
+  after one confirmation that asks for how long. Addresses already on a list, or that Cloud Defender
+  never blocks, stay as they are. **Undo** in the message that follows takes the whole block back.
+- Open a row for its details: the request, what matched and the source, with **Legitimate** and
+  **Block**.
 
-Everyone who can open the organization sees this tab. The captured request content is shown only
-to Owners and Security Officers.
+Everyone who can open the organization sees this tab. **Legitimate**, **Block** and **Block all**
+are for Owners and Security Officers, and need a live licence. The captured request content is shown
+only to Owners and Security Officers.
 
 ## Protection
 
-The **Protection** tab shows how the site is protected and what each protection did in the
-selected window, from **Direct access closed**, **Threat intelligence**, **Known attacks** and
-**SQL injection and XSS** to your own lists: **Banned IP addresses**, **Countries**, **Whitelist**
-and **Restricted pages**. An Owner or Security Officer edits the lists here, and switches the
-**SQL injection and XSS** row between **Detecting** and **Blocking**; the other roles see them.
-After you remove an entry, unban an address or mark a source **Legit**, **Undo** appears for a few
-seconds and puts it back.
+The **Protection** tab shows how the site is protected and what each protection did in the selected
+window:
+
+- **Attack signatures:** SQL injection, XSS, code execution and other known attacks. It reads
+  **Detection only** until an Owner or Security Officer switches **Block these requests** on, then
+  **Blocking**. Read [the FAQ](/documentation/en/cloud-defender/faq) before you do.
+- **Direct access closed**, **Threat Intelligence** and **Known attack patterns**, which always
+  block.
+- Your own lists: **Blocked IPs**, **Country rule**, **IPs always allowed** and **Restricted
+  pages**.
+
+An Owner or Security Officer edits the lists here; the other roles see them. After you remove an
+entry, unblock an address or mark a source **Legitimate**, **Undo** appears for a few seconds and
+puts it back.
 
 ## Protection status
 
-The **Protection** figure reads **Active** when the licence is live and the health checks pass. A domain reads **Not active** if
-either is false, including when the licence has ended, whatever the health check says. We do not
-describe a domain as protected when we are no longer contracted to protect it.
+The **Protection** module reads **Active** when the licence is live and the health checks pass. A
+domain reads **Not active** if either is false, including when the licence has ended, whatever the
+health check says. We do not describe a domain as protected when we are no longer contracted to
+protect it.

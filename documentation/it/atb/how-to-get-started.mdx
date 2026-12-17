@@ -9,20 +9,20 @@ Questa guida descrive come collegare e attivare **Aegister Threat Blocker (ATB)*
 ## 1. Creazione dell'Account Aziendale
 
 - **Preliminare:**  
-  Prima di procedere, crea un account per la tua organizzazione sulla **Aegister Cyber Console**. Ti serve per gestire e monitorare il dispositivo ATB.
+  Prima di procedere, crea un account per la tua organizzazione sulla **Aegister Cyber Console**. Ti serve per gestire e monitorare l'apparato ATB.
   
-  N.B. per i dispositivi già preconfigurati da Aegister per i Partner l'organizzazione è stata già creata ed è possibile registrarsi direttamente in piattaforma [qui](https://app.aegister.com) con un account aziendale registrando email e password oppure tramite SSO. 
+  N.B. per gli apparati già preconfigurati da Aegister per i Partner l'organizzazione è stata già creata ed è possibile registrarsi direttamente in piattaforma [qui](https://app.aegister.com) con un account aziendale registrando email e password oppure tramite SSO. 
   Una volta registrati, richiedi al tuo contatto Aegister le autorizzazioni per accedere alla dashboard dell'ATB.
 
 ---
 
-## 2. Collegamento Fisico del Dispositivo
+## 2. Collegamento Fisico dell'Apparato
 
 - **Connessione alla Rete:**  
-  Collega fisicamente il dispositivo ATB al firewall, connettendolo in rete (utilizza una qualsiasi porta Ethernet **LAN1-4**).
+  Collega fisicamente l'apparato ATB al firewall, connettendolo in rete (utilizza una qualsiasi porta Ethernet **LAN1-4**).
   
 - **Conferma del Collegamento:**  
-  Una volta collegato il dispositivo, il nostro team riceve una notifica e avvia l'ultima fase di configurazione da remoto.
+  Una volta collegato l'apparato, il nostro team riceve una notifica e avvia l'ultima fase di configurazione da remoto.
 
 ---
 
@@ -35,12 +35,10 @@ Questa guida descrive come collegare e attivare **Aegister Threat Blocker (ATB)*
   Il team Aegister verifica che il tunnel VPN integrato funzioni e consenta l’accesso remoto per manutenzione e aggiornamenti.
   
 - **IP locale ATB:**  
-  Nella tua [Aegister Cyber Console](/documentation/it/acc/how-get-account) apri **Protezione Perimetrale → [Threat Blocker](https://app.aegister.com/perimeter-protection/aegister-threat-blocker/)**. L'elenco mostra il tuo dispositivo con l'**Endpoint** pubblico e lo **Stato**. Fai clic sul dispositivo: la pagina **Stato Threat Blocker** mostra il badge **Attivo**, le minacce bloccate dalla Threat Intelligence e una verifica per ogni servizio (**Console di gestione**, **Threat Intelligence**, **Monitoraggio eventi**). L'indirizzo locale dell'ATB è quello che ha nella tua rete: il team Aegister lo conferma con te durante queste verifiche.  
-  <img className="block dark:hidden" src="/images/console/threat-blocker-it-light.webp" alt="Stato Threat Blocker" />
-  <img className="hidden dark:block" src="/images/console/threat-blocker-it-dark.webp" alt="Stato Threat Blocker" />
+  Nella tua [Aegister Cyber Console](/documentation/it/acc/how-get-account) apri **Protezione → [Threat Blocker](https://app.aegister.com/perimeter-protection/aegister-threat-blocker/)**. L'elenco mostra il tuo apparato con il suo **IP pubblico** e lo **Stato**, che diventa **Attivo** quando l'apparato comunica. Fai clic sull'apparato: la sua pagina di stato mostra il riquadro **Connessioni bloccate**, e la scheda **Apparato** mostra i tre **Controlli dell'apparato** (**Elenco delle minacce**, **Invio degli eventi**, **Accesso remoto**). L'indirizzo locale dell'ATB è quello che ha nella tua rete: il team Aegister lo conferma con te durante queste verifiche. [Pagina di stato e avvisi](/documentation/it/atb/status-page-and-alerts) spiega la pagina.
 
 - **Call di Verifica:**  
-  In caso di malfunzionamenti, organizza una call con un nostro esperto per verificare il funzionamento e il collegamento del dispositivo con [app.aegister.com](https://app.aegister.com/perimeter-protection/aegister-threat-blocker/).
+  In caso di malfunzionamenti, organizza una call con un nostro esperto per verificare il funzionamento e il collegamento dell'apparato con [app.aegister.com](https://app.aegister.com/perimeter-protection/aegister-threat-blocker/).
 
 ---
 
@@ -52,7 +50,7 @@ Segui questi passaggi:
    Accedi all'interfaccia di gestione del tuo firewall tramite l'indirizzo IP o il nome host dedicato, con le credenziali di amministratore.
 
 2. **Verifica della Connettività:**  
-   - Assicurati che il dispositivo ATB sia collegato alla rete e raggiungibile.  
+   - Assicurati che l'apparato ATB sia collegato alla rete e raggiungibile.  
    - Il feed degli IP è disponibile su:
    ```
    http://<IP_LOCALE_ATB>:8080/blacklist.txt
@@ -67,7 +65,7 @@ Segui questi passaggi:
 
 4. **Impostazioni Avanzate e Sicurezza della Connessione:**  
    - Se il firewall supporta il download automatico della blacklist, configura l'aggiornamento periodico del file.  
-   - Per una connessione sicura (HTTPS), fornisci un certificato valido da installare sul dispositivo ATB; su richiesta possiamo installare un certificato self signed.
+   - Per una connessione sicura (HTTPS), fornisci un certificato valido da installare sull'apparato ATB; su richiesta possiamo installare un certificato self signed.
 
 5. **Configurazione del Logging e Monitoraggio:**  
    - Attiva il logging per monitorare gli eventi delle regole del firewall.  
@@ -122,7 +120,7 @@ Se colleghi ATB in parallelo a un firewall Fortigate esistente, segui questi pas
    Abilita il logging sulla porta UDP **514** per monitorare gli eventi relativi alle regole configurate.
 
 5. **Nota per Fortigate:**  
-   Installa un certificato sul dispositivo ATB, perché Fortigate accetta solo connessioni **HTTPS** per gli oggetti di Security Fabric. Inoltre, indica il nome completo del file `blacklist.txt` anziché il percorso predefinito `/blacklist`.
+   Installa un certificato sull'apparato ATB, perché Fortigate accetta solo connessioni **HTTPS** per gli oggetti di Security Fabric. Inoltre, indica il nome completo del file `blacklist.txt` anziché il percorso predefinito `/blacklist`.
 
 ---
 
@@ -146,25 +144,18 @@ Se usi un firewall SonicWall, segui questi passaggi, basati sulla [guida del pro
 
    **Dopo aver impostato le regole, comunica al team Aegister i nomi delle Firewall Rule usate.**
 
-4. **Impostazione Limite degli Oggetti (Team Aegister)**
-   Accedi alla pagina della Cyber Console relativa all'ATB, clicca su **Configurazione** e verifica che il campo "maximum_rules" valga 1999 (per aggirare un limite del Botnet Filter del SonicOS):
-   ```json
-   "maximum_rules": 1999
-   ```
-   In questo modo la lista resta entro il limite del Botnet Filter di SonicOS e contiene solo gli IP più pericolosi.
-
-   <img className="block dark:hidden" src="/images/console/atb-configuration-light.webp" alt="Configurazione in Parallelo" />
-   <img className="hidden dark:block" src="/images/console/atb-configuration-dark.webp" alt="Configurazione in Parallelo" />
+4. **Limite degli Oggetti (Team Aegister)**
+   Aegister limita a 1.999 indirizzi l'elenco servito al tuo SonicWall, entro il limite del Botnet Filter di SonicOS, così contiene solo gli IP più pericolosi. Da parte tua non c'è nulla da impostare.
 
 5. **Verifica della Configurazione:**
    A configurazione completata, verifica che il botnet filter scarichi gli IP e che compaia il simbolo di spunta verde, segno che la blacklist è aggiornata.
 
 6. **Abilitazione dei Log e Mirroring del Traffico:**  
-   Configura il mirroring del traffico wan-lan su `<IP_LOCALE_ATB>:514` (UDP) sul dispositivo ATB. I log grezzi vengono inviati automaticamente ad [app.aegister.com](https://app.aegister.com/perimeter-protection/aegister-threat-blocker/). Se i log non compaiono, il team Aegister interviene per individuare e correggere eventuali errori di parsing.
+   Configura il mirroring del traffico wan-lan su `<IP_LOCALE_ATB>:514` (UDP) sull'apparato ATB. I log grezzi vengono inviati automaticamente ad [app.aegister.com](https://app.aegister.com/perimeter-protection/aegister-threat-blocker/). Se i log non compaiono, il team Aegister interviene per individuare e correggere eventuali errori di parsing.
 
    Per la configurazione del Packet Mirroring su dispositivi SonicWall, consulta la documentazione ufficiale di SonicOS a questo [link](https://www.sonicwall.com/support/knowledge-base/configuring-packet-mirroring/170504587646444).
 
-   Il Log Mirroring è opzionale, a discrezione del cliente. Invia i Syslog del firewall alla dashboard di Aegister, che mostra gli eventi in tempo reale, in forma visiva e tabellare, con un focus sugli IP del traffico in ingresso e in uscita bloccati dalla nostra Threat Intelligence.
+   Il Log Mirroring è opzionale, a discrezione del cliente, ma consigliato. Invia i Syslog del firewall alla Cyber Console, e alimenta gli esiti del **Registro delle connessioni**, gli **Host in elenco**, l'avviso che ti segnala quando l'elenco IP non è applicato e il report settimanale. Senza, questi restano vuoti.
 
 ---
 

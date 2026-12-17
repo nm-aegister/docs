@@ -1,0 +1,6 @@
+---
+title: "Undo a Cloud Defender block of the detections to review"
+sidebarTitle: "Undo block all to review"
+description: "Take back a \"Block all to review\": send `{\"rules\": [...]}` with the ids that call answered with, like Undo after Block all N addresses. Each entry still in Blocked IPs comes off with its ban verdict, and Cloud Defender stops applying it within about two minutes; the answer gives the number `removed`. A missing or invalid `rules` gets 400. Owners and Security Officers with a live licence; anyone else gets 404."
+openapi: delete /api/v1/cloud-defender/{id}/security-events/review-ban
+---

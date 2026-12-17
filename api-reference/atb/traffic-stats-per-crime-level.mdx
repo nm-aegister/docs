@@ -1,6 +1,6 @@
 ---
 title: "Traffic stats per crime level"
 sidebarTitle: "Traffic stats per crime level"
-description: "Returns aggregated traffic logs for a specific ATB device, grouped by crime level (low, medium, high) over a specified time window."
+description: "Return an appliance's connections grouped by crime level (low, medium, high) over a time window (`minutes`, default 12 hours), with blocked meaning every refusal, by the Threat Blocker's rule or by another firewall rule. Every role that can see the appliance can read it."
 openapi: get /api/v1/atb/{atb_id}/traffic/crime-level-stats
 ---

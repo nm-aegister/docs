@@ -6,13 +6,13 @@ description: "Guida alla procedura di attivazione e configurazione di Aegister C
 
 ## 1. Aggiunta dell'applicazione web
 
-Quando la tua organizzazione è in fase di configurazione, la sua home page nella Cyber Console
-mostra una scheda con i primi passi. Il passo **Mettete il vostro sito dietro Cloud Defender**
-(**Aggiungi il sito**) apre **Proteggi un'applicazione web**, che compila un Owner o un Security
-Officer:
+Un Proprietario o un Responsabile della sicurezza apre **Protezione → Cloud Defender** e fa clic su
+**Aggiungere un dominio** (il pulsante **+**). Mentre la tua organizzazione è in fase di
+configurazione, la scheda **Per iniziare** della home page ha lo stesso passo, **Mettere il sito
+dietro Cloud Defender** (**Aggiungi il sito**). Entrambi aprono **Proteggi un'applicazione web**:
 
 - **Organizzazione:** l'organizzazione a cui appartiene l'applicazione web.
-- **Dominio:** il nome completo che digitano i visitatori (es. www.esempio.it).
+- **Dominio:** il nome completo che digitano i visitatori (es. www.example.com).
 - **Server di origine:** l'indirizzo IP pubblico o il nome host su cui l'applicazione web gira oggi.
   Deve rispondere in HTTPS sulla porta 443.
 - **Email del referente tecnico:** Aegister ti scrive qui per concordare la modifica DNS.
@@ -22,9 +22,9 @@ Officer:
 
 L'aggiunta dell'applicazione web avvisa Aegister, che la configura. La sua pagina di stato mostra poi
 una checklist di attivazione con ciascuno dei passaggi seguenti: **Dominio aggiunto**, **Aegister
-configura il dominio**, **Punta il dominio su Cloud Defender**, **Il traffico è in arrivo** e
-**Blocca l'origine**. Se la tua home page non mostra la scheda dei primi passi, invia gli stessi
-dati al tuo referente Aegister e aggiungiamo noi l'applicazione web.
+configura il dominio**, **Puntare il dominio su Cloud Defender**, **Il traffico è in arrivo** e
+**Blocca l'origine**. Puoi anche inviare gli stessi dati al tuo referente Aegister e aggiungiamo
+noi l'applicazione web.
 
 ---
 
@@ -50,15 +50,15 @@ Salva le modifiche e attendi la propagazione dei DNS, che di norma richiede da 1
 Dopo la propagazione dei DNS, esegui alcuni test per verificare che Aegister Cloud Defender protegga il sito:
 
 - **Navigazione:**  
-Accedi al dominio (es. www.esempio.it) e verifica che il sito si carichi.
+Accedi al dominio (es. www.example.com) e verifica che il sito si carichi.
 
 - **Checklist di attivazione:**  
 Nella pagina di stato, **Verifica ora** ti dice se il dominio risponde già attraverso Cloud
-Defender. Aegister lo verifica anche una volta all'ora. Quando risponde, **Punta il dominio su
+Defender. Aegister lo verifica anche una volta all'ora. Quando risponde, **Puntare il dominio su
 Cloud Defender** passa a **Fatto**.
 
 - **Monitoraggio del Traffico:**  
-Apri la pagina del Cloud Defender nella Cyber Console: trovi il traffico gestito, le richieste
+Apri **Protezione → Cloud Defender** e la pagina di stato del dominio: trovi il traffico gestito, le richieste
 bloccate e il dettaglio di ogni singolo blocco: orario, sorgente, richiesta e livello che l'ha
 fermata.
 
@@ -90,10 +90,10 @@ Se hai bisogno di mantenere un accesso diretto per manutenzione, autorizza espli
 indirizzi da cui ti colleghi, insieme a quelli del Cloud Defender.
 
 Bloccare l'origine è l'unico passaggio che puoi fare solo tu, per questo la checklist lo mostra come
-**Tocca a voi**. Quando è fatto, comunicalo a Cloud Defender: nelle prime ore dopo l'attivazione del
+**Da completare**. Quando è fatto, comunicalo a Cloud Defender: nelle prime ore dopo l'attivazione del
 dominio, la scheda **Panoramica** della sua pagina di stato mostra **La protezione è attiva**, il cui
-ultimo passaggio, **Blocca l'origine**, ha un pulsante **Segna come fatto** per Owner e Security
-Officer. Segnarlo completa la configurazione del dominio.
+ultimo passaggio, **Blocca l'origine**, ha un pulsante **Segna fatto** per il Proprietario e il
+Responsabile della sicurezza. Segnarlo completa la configurazione del dominio.
 
 ---
 

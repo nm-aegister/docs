@@ -1,6 +1,6 @@
 ---
-title: "Richieste bloccate negli ultimi 7 giorni"
-sidebarTitle: "Elenca richieste bloccate"
-description: "Restituisce il conteggio giornaliero delle richieste bloccate dal Threat Blocker nelle ultime 7 × 24 ore: ogni richiesta negata se è installato in serie (è il firewall), le richieste negate da IP della Threat Intelligence (livello di rischio alto) se è installato in parallelo."
+title: "Connessioni bloccate negli ultimi 7 giorni"
+sidebarTitle: "Elenca connessioni bloccate"
+description: "Restituisce il conteggio giornaliero delle connessioni rifiutate nelle ultime 7 × 24 ore (giorni in ora di Roma): ogni rifiuto, della regola che applica l'elenco del Threat Blocker o di un'altra regola del firewall, sia in serie sia in parallelo. È il conteggio del riquadro Connessioni bloccate della pagina di stato. Può leggerlo ogni ruolo che vede l'apparato."
 openapi: get /api/v1/atb/{atb_id}/blocked-requests
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Get Threat Blocker configuration"
 sidebarTitle: "Retrieve ATB"
-description: "Get one Threat Blocker device: the details shown on its Threat Blocker status page (organization, services, technical contact, configuration type, endpoint / private IP, last update). Accepts the numeric id or the ATB key."
+description: "Get one Threat Blocker appliance, as on its status page: organization, services, configuration type, endpoint and private IP. It also returns `reporting` and `last_seen` (whether and when the appliance last reported), `list_served_at` (when it last downloaded the threat list) and `ip_notes`, your organization's notes on its public addresses. Accepts the numeric id or the ATB key; every role that can see the appliance can read it."
 openapi: get /api/v1/atb/{id}
 ---

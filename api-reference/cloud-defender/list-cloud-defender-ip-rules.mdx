@@ -1,6 +1,6 @@
 ---
-title: "List Cloud Defender banned and allowed addresses"
-sidebarTitle: "List banned and allowed IPs"
-description: "List the addresses blocked on a protected domain (Banned IP addresses on the Protection tab) and the ones always allowed (Whitelist), newest first. Expired bans are left out. Automatic bans, which Cloud Defender adds for sources that keep requesting attack URLs, appear here too. Every role that can see the domain can read the list."
+title: "List Cloud Defender blocked and always allowed addresses"
+sidebarTitle: "List blocked and allowed IPs"
+description: "List the addresses blocked on a protected domain (Blocked IPs on the Protection tab) and the IPs always allowed, newest first. Expired blocks are left out; automatic blocks (Auto-ban) appear too. Each entry has `added_by`: the member who added it, \"Aegister\" for Aegister staff, or null for an automatic block. Every role that can see the domain can read the list."
 openapi: get /api/v1/cloud-defender/{id}/ip-rules
 ---

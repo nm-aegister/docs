@@ -1,6 +1,6 @@
 ---
-title: "Retrieve traffic statistics for a specific ATB device"
+title: "Get Threat Blocker connection outcomes"
 sidebarTitle: "List Stats V2"
-description: "Returns aggregated traffic logs (total and blocked requests) grouped into fixed time buckets within the last N minutes."
+description: "Return every connection of the last N minutes split by outcome (refused by the Threat Blocker's rule, refused by another firewall rule, allowed with a listed host, allowed), in time buckets (a day each from 7 days, otherwise 15) and by direction. It feeds the cards and charts of the status page; `blocked_requests` is no longer returned. Every role that can see the appliance can read it."
 openapi: get /api/v1/atb/{id}/traffic/stats-v2
 ---

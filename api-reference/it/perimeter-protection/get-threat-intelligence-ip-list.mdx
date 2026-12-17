@@ -1,6 +1,6 @@
 ---
 title: "Recupera elenco IP threat intelligence"
 sidebarTitle: "Elenco IP"
-description: "Scarica il feed degli IPv4 malevoli in testo semplice, un IP per riga, per gli IP con crime score almeno pari a score (obbligatorio). Autenticati con l'header X-Aegister-Token: un firewall che scarica l'elenco deve inviarlo come header. Fornito da <a href=\"https://onefirewall.com/?tag=aegister\" target=\"_blank\">OneFirewall</a>"
+description: "Scarica il feed degli IPv4 malevoli in testo semplice, un IP per riga, per gli IP con crime score almeno pari a `score` (obbligatorio: un numero intero, altrimenti 400). Autenticati solo con l'header X-Aegister-Token: il token non è più accettato come parametro della query, quindi un firewall che scarica l'elenco deve inviarlo come header. Fornito da <a href=\"https://onefirewall.com/?tag=aegister\" target=\"_blank\">OneFirewall</a>"
 openapi: get /api/v1/perimeter-protection/threat-intelligence/ip/list
 ---

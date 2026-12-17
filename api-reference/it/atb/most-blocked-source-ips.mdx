@@ -1,6 +1,6 @@
 ---
 title: "IP più bloccati"
 sidebarTitle: "IP più bloccati"
-description: "Restituisce i 3 IP pubblici più bloccati dal Threat Blocker nelle ultime 7 × 24 ore (la sorgente del traffico in entrata, la destinazione di quello in uscita), con la stessa definizione di bloccato di /blocked-requests."
+description: "Restituisce i 3 IP pubblici più rifiutati nelle ultime 7 × 24 ore (la sorgente del traffico in entrata, la destinazione di quello in uscita). Bloccato indica ogni rifiuto, della regola del Threat Blocker o di un'altra regola del firewall, come in «Elenca connessioni bloccate». Può leggerlo ogni ruolo che vede l'apparato."
 openapi: get /api/v1/atb/{atb_id}/most-blocked-ips
 ---

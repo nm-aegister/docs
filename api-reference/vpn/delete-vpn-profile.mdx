@@ -1,6 +1,6 @@
 ---
 title: "Delete VPN profile"
 sidebarTitle: "Delete VPN profile"
-description: "Delete a VPN profile (soft delete) and free its license seat. An Owner can delete any profile in the organizations they own."
+description: "Delete a VPN profile (soft delete) and free its licence seat, like Delete on the Manage tab of Secure VPN. An Owner can delete any profile in the organizations they own; anyone else gets 403. A profile already installed keeps connecting, since the organization shares one certificate."
 openapi: delete /api/v1/vpn/{id}
 ---

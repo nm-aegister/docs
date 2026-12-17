@@ -1,8 +1,6 @@
 ---
 title: "Get Cloud Defender configuration"
 sidebarTitle: "Retrieve Cloud Defender"
-description: "Get a Cloud Defender configuration from the Web Application.
-
-You can retrieve only a Cloud Defender configuration for an organization you can manage."
+description: "Get one Cloud Defender domain: its settings, its last check and licence state, and `failing_since`, when its health checks started failing (null while they pass). Every role that can see the domain's organization can read it."
 openapi: get /api/v1/cloud-defender/{id}
 ---

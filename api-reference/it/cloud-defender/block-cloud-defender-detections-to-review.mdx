@@ -1,0 +1,6 @@
+---
+title: "Blocca tutte le sorgenti dei rilevamenti Cloud Defender da valutare"
+sidebarTitle: "Blocca tutti da valutare"
+description: "Blocca in una volta ogni sorgente dei rilevamenti Da valutare (non bloccati, senza verdetto, affidabilità media o alta), come Blocca N indirizzi nella scheda Rilevamenti. Il corpo accetta i filtri dell'elenco (`days`, `search`, `severity`, `kind`) e `hours` (da 1 a 2160; se manca, fino alla rimozione); ogni sorgente riceve un blocco in IP bloccati e un verdetto di blocco, e la risposta elenca le nuove voci in `rules` e conta in `skipped` le sorgenti lasciate com'erano. È tutto o niente: 503 quando non si può leggere l'elenco degli indirizzi che Cloud Defender non blocca mai. Proprietari e Responsabili della sicurezza con licenza attiva; chiunque altro riceve 404."
+openapi: post /api/v1/cloud-defender/{id}/security-events/review-ban
+---

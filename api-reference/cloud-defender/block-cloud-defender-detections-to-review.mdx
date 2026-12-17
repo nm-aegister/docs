@@ -1,0 +1,6 @@
+---
+title: "Block every source of the Cloud Defender detections to review"
+sidebarTitle: "Block all to review"
+description: "Block at once every source of the detections To review (not blocked, no verdict, medium or high confidence), like Block all N addresses on the Detections tab. The body takes the list's filters (`days`, `search`, `severity`, `kind`) and `hours` (1 to 2160; absent means until removed); each source gets a block in Blocked IPs and a ban verdict, and the answer lists the new entries in `rules` and counts the sources left as they were in `skipped`. It is all or nothing: 503 when the list of addresses Cloud Defender never blocks cannot be read. Owners and Security Officers with a live licence; anyone else gets 404."
+openapi: post /api/v1/cloud-defender/{id}/security-events/review-ban
+---

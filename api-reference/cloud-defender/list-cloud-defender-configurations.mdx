@@ -1,8 +1,6 @@
 ---
 title: "List Cloud Defender configurations"
 sidebarTitle: "List Cloud Defender"
-description: "Retrieves Cloud Defender list configured in the Web Application.
-
-The list contains only Cloud Defenders for organizations you can manage."
+description: "List the Cloud Defender domains of the organizations you can see, as in Protection → Cloud Defender. Each row has its licence state, `blocked_requests` (the last 7 days) and `to_review`, the detections waiting for a decision over the same days. Add `summary=true` to leave out each domain's hourly readings (`check.web_stat`)."
 openapi: get /api/v1/cloud-defender
 ---

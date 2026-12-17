@@ -1,6 +1,6 @@
 ---
-title: "Recupera le statistiche di traffico per un dispositivo ATB specifico"
+title: "Recupera gli esiti delle connessioni del Threat Blocker"
 sidebarTitle: "Elenca statistiche V2"
-description: "Restituisce i log di traffico aggregati (richieste totali e bloccate) raggruppati in intervalli temporali fissi negli ultimi N minuti."
+description: "Restituisce ogni connessione degli ultimi N minuti divisa per esito (rifiutata dalla regola del Threat Blocker, rifiutata da un'altra regola del firewall, consentita con un host in elenco, consentita), in intervalli di tempo (un giorno ciascuno da 7 giorni, altrimenti 15) e per direzione. Alimenta i riquadri e i grafici della pagina di stato; `blocked_requests` non viene più restituito. Può leggerlo ogni ruolo che vede l'apparato."
 openapi: get /api/v1/atb/{id}/traffic/stats-v2
 ---

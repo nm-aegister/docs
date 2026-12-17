@@ -1,0 +1,6 @@
+---
+title: "Recupera un rilevamento di Cloud Defender"
+sidebarTitle: "Recupera un rilevamento"
+description: "Legge un rilevamento di un dominio, con i campi di una riga di «Elenco rilevamenti» (`result`, `verdict`, `to_check`, `can_ban`, `reputation`); è ciò che apre un link a un rilevamento della scheda Rilevamenti, anche quando è uscito dall'intervallo dell'elenco. Solo Proprietari e Responsabili della sicurezza ricevono anche la richiesta catturata (`matched_field`, `matched_value`). Un rilevamento di un altro dominio risponde 404. Può leggerlo ogni ruolo che vede il dominio."
+openapi: get /api/v1/cloud-defender/{id}/security-events/{event_id}
+---

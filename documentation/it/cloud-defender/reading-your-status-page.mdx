@@ -1,64 +1,92 @@
 ---
 title: "Cloud Defender: leggere la pagina di stato"
 sidebarTitle: "Leggere la pagina di stato"
-description: "Cosa mostra ciascun dato e ciascuna scheda della pagina di stato di Cloud Defender, e cosa non mostra."
+description: "Cosa mostra ciascun riquadro e ciascuna scheda della pagina di stato di Cloud Defender, e cosa non mostra."
 ---
 
-La pagina di stato risponde a domande distinte, e i numeri non coincidono di proposito. Scegli il
-periodo in alto (**24h**, **7 giorni**, **30 giorni**, **12 mesi**); la **Panoramica delle minacce**
-riporta i dati chiave e le schede sotto entrano nel dettaglio: **Panoramica**, **Attaccanti**,
-**Richieste bloccate**, **Rilevamenti** e **Protezione**.
+Apri **Protezione → Cloud Defender** e scegli un dominio. La pagina di stato risponde a domande
+distinte, e i numeri non coincidono di proposito. Scegli il periodo in alto (**24 ore**, **7
+giorni**, **30 giorni**, **12 mesi**). In alto ci sono quattro riquadri, ciascuno porta alla sua
+scheda, e le schede sotto entrano nel dettaglio: **Panoramica**, **Indirizzi**, **Richieste
+bloccate**, **Rilevamenti** e **Protezione**. Il pulsante **Report PDF** scarica lo stesso report
+allegato all'email settimanale.
 
-## Minacce bloccate
+## I quattro riquadri
 
-Le richieste che Cloud Defender ha **rifiutato** nell'intervallo selezionato. Ognuna è stata fermata
-prima di raggiungere la tua applicazione.
+- **Richieste bloccate:** le richieste che Cloud Defender ha **rifiutato** nel periodo, con un
+  piccolo grafico. Ognuna è stata fermata prima di raggiungere la tua applicazione. Sotto, **Da
+  valutare** conta i rilevamenti in attesa della tua decisione, e **Rifiutate dal vostro sito** conta
+  le richieste che Cloud Defender ha lasciato passare e che il tuo sito ha poi rifiutato. Queste non
+  fanno parte del numero.
+- **Indirizzi bloccati:** quanti indirizzi diversi sono stati rifiutati, da quanti **Paesi**, e il
+  **Più attivo**.
+- **Traffico:** le richieste gestite, e la quota inoltrata e bloccata. I conteggi del traffico sono
+  conservati per 7 giorni.
+- **Protezione:** **Attiva** o **Non attiva**, con i tre controlli orari (**DNS**, **Sito**,
+  **Traffico**), la scadenza della licenza e, finché il blocco delle firme è spento, **Firme di
+  attacco: Solo rilevamento**. Quando la protezione non funziona, questo riquadro passa al primo
+  posto.
 
-## Attaccanti
+## Indirizzi
 
-La scheda **Attaccanti** elenca le sorgenti che riusciamo a identificare, ordinate per numero di richieste rifiutate e arricchite
-con Aegister Threat Intelligence: reputazione, paese di origine e rete di appartenenza.
+La scheda **Indirizzi** elenca le sorgenti che riusciamo a identificare, ordinate per numero di
+richieste rifiutate e arricchite con Aegister Threat Intelligence: reputazione, paese di origine e
+rete di appartenenza.
 
 ## Richieste bloccate
 
 La scheda **Richieste bloccate** elenca ogni richiesta che Cloud Defender ha rifiutato, con il
-livello che l'ha fermata nella colonna **Bloccato da**: per esempio **Threat Intelligence**,
-**Attacchi noti**, **IP bloccati da voi**, **Blocco automatico**, **Regola paesi**, **Pagina
-riservata** o **Regola di firma**. Elenca anche le richieste rifiutate dalla tua stessa applicazione, come **Il vostro
-sito**. **Esporta** la scarica.
+livello che l'ha fermata nella colonna **Motivo**: **Threat Intelligence**, **Blocco dell'origine**,
+**Schema di attacco noto**, **IP bloccati**, **Blocco automatico**, **Regola paesi**, **Pagina
+riservata**, **Regola di firma** o **Restrizione di scrittura**. Le richieste rifiutate dalla tua
+stessa applicazione hanno un filtro a parte, **Rifiutata dal sito**. **Esporta** scarica l'elenco in
+CSV. Vengono conservate le ultime 100.000 richieste.
 
 ## Rilevamenti
 
 La scheda **Rilevamenti** elenca ciò che Cloud Defender ha riconosciuto, raggruppato per sorgente:
-corrispondenze di SQL injection e cross-site scripting e comportamenti da scanner. La maggior parte
-è stata bloccata da un altro livello. Una riga non bloccata è stata segnalata, non bloccata, e
-attende la tua decisione. Quando il blocco di SQL injection e XSS è attivo per il sito, quelle
-corrispondenze vengono rifiutate e risultano **Bloccate**.
+corrispondenze con le firme di attacco (SQL injection, cross-site scripting e altre famiglie) e
+comportamenti da scanner. La maggior parte è stata bloccata da un altro livello. Una riga non
+bloccata è stata segnalata e attende la tua decisione. Quando il blocco delle firme è attivo per il
+sito, quelle corrispondenze vengono rifiutate e risultano **Bloccati**.
 
-- I filtri in alto sono **Da controllare** (non bloccate, ancora senza decisione, confidenza media o
-  alta), **Probabilmente innocui** (lo stesso, con confidenza bassa), **Bloccate** e **Tutti**.
-  L'elenco si apre su **Da controllare** quando c'è qualcosa in attesa, altrimenti su **Tutti**.
+- I filtri in alto sono **Da valutare** (non bloccate o bloccate solo in parte, ancora senza
+  decisione, confidenza media o alta), **Probabilmente innocui** (lo stesso, con confidenza bassa:
+  nulla da decidere), **Bloccati** e **Tutti**.
 - **Legittimo** indica che quelle richieste sono previste: lo stesso tipo di richiesta da quella
   sorgente non viene più contato né segnalato. **Annulla** torna indietro.
-- **Blocca** aggiunge la sorgente ai tuoi indirizzi bloccati.
+- **Blocca** aggiunge la sorgente agli **IP bloccati**, per la durata che scegli.
+- **Blocca N indirizzi**, sull'elenco **Da valutare**, blocca in una volta tutti gli indirizzi che
+  l'elenco mostra, dopo una sola conferma che chiede per quanto tempo. Gli indirizzi già in un elenco,
+  o che Cloud Defender non blocca mai, restano come sono. **Annulla** nel messaggio che segue
+  annulla l'intero blocco.
 - Apri una riga per i dettagli: la richiesta, cosa corrispondeva e la sorgente, con **Legittimo** e
   **Blocca**.
 
-Chiunque possa aprire l'organizzazione vede questa scheda. Il contenuto della richiesta catturata è
-visibile solo agli Owner e ai Security Officer.
+Chiunque possa aprire l'organizzazione vede questa scheda. **Legittimo**, **Blocca** e **Blocca
+tutti** sono per il Proprietario e il Responsabile della sicurezza, e richiedono una licenza valida. Il
+contenuto della richiesta registrato è visibile solo al Proprietario e al Responsabile della sicurezza.
 
 ## Protezione
 
 La scheda **Protezione** mostra come è protetto il sito e cosa ha fatto ciascuna protezione nel
-periodo selezionato, da **Accesso diretto chiuso**, **Threat Intelligence**, **Attacchi noti** e
-**SQL injection e XSS** fino alle tue liste: **IP bloccati**, **Paesi**, **Whitelist** e **Pagine
-riservate**. Un Owner o un Security Officer modifica qui le liste e porta la riga **SQL injection e
-XSS** da **In rilevamento** a **Blocco attivo** o viceversa; gli altri ruoli le vedono. Dopo che
-hai rimosso una voce, sbloccato un indirizzo o segnato una sorgente come **Legittimo**, compare per
-qualche secondo **Annulla**, che la rimette.
+periodo selezionato:
+
+- **Firme di attacco:** SQL injection, XSS, esecuzione di codice e altri attacchi noti. Mostra
+  **Solo rilevamento** finché un Proprietario o un Responsabile della sicurezza non attiva **Bloccare queste
+  richieste**, poi **Blocco attivo**. Leggi [le FAQ](/documentation/it/cloud-defender/faq) prima di
+  farlo.
+- **Accesso diretto chiuso**, **Threat Intelligence** e **Schemi di attacco noti**, che bloccano
+  sempre.
+- Le tue liste: **IP bloccati**, **Regola paesi**, **IP sempre consentiti** e **Pagine riservate**.
+
+Un Proprietario o un Responsabile della sicurezza modifica qui le liste; gli altri ruoli le vedono. Dopo
+che hai rimosso una voce, sbloccato un indirizzo o segnato una sorgente come **Legittimo**, compare
+per qualche secondo **Annulla**, che la rimette.
 
 ## Stato della protezione
 
-Il dato **Protezione** vale **Attivo** quando la licenza è valida e i controlli di salute sono superati. Un dominio risulta **Non attivo**
-se una delle due condizioni non è vera, anche quando la licenza è scaduta, a prescindere dai
-controlli. Non descriviamo un dominio come protetto se non siamo più incaricati di proteggerlo.
+Il riquadro **Protezione** mostra **Attiva** quando la licenza è valida e i controlli di salute sono
+superati. Mostra **Non attiva** se una delle due condizioni non è vera, anche quando la licenza è
+scaduta, a prescindere dai controlli. Non descriviamo un dominio come protetto se non
+siamo più incaricati di proteggerlo.

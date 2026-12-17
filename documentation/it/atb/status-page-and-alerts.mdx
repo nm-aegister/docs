@@ -1,0 +1,96 @@
+---
+title: "Threat Blocker: pagina di stato, avvisi e report settimanale"
+sidebarTitle: "Pagina di stato e avvisi"
+description: "Cosa mostrano le pagine Threat Blocker della Cyber Console (riquadri, Host in elenco, Registro delle connessioni, Apparato e i suoi controlli), e gli avvisi e il report settimanale che Threat Blocker invia."
+---
+
+Apri **Protezione → Threat Blocker** per vedere i tuoi apparati. Ogni Visualizzatore, Responsabile
+sicurezza e Proprietario dell'organizzazione può aprire queste pagine.
+
+## L'elenco degli apparati
+
+I riquadri in alto mostrano le **Connessioni bloccate** negli ultimi 7 giorni, la **Media al
+giorno**, i tuoi **Apparati** e, in **Non comunica**, quelli che non comunicano. La tabella elenca ogni apparato con il
+suo **IP pubblico**, i **Servizi**, lo **Stato** e le connessioni **Bloccate in 7 giorni**. Lo stato
+può essere:
+
+- **Attivo:** l'apparato comunica e ogni controllo è superato.
+- **Attivo (degradato):** comunica, ma un controllo sull'apparato non è superato.
+- **Non comunica:** ha smesso di comunicare, o non ha mai comunicato.
+- **Non attivo:** la licenza è terminata. I dati storici restano disponibili.
+
+## La pagina di stato
+
+Fai clic su un apparato per aprirne la pagina di stato. Scegli il periodo in alto (**30 min**,
+**3h**, **12h**, **24h**, **7 giorni**, **30 giorni**). Il pulsante **Report** scarica un PDF degli
+**Ultimi 7 giorni** o degli **Ultimi 30 giorni**.
+
+In alto ci sono quattro riquadri, ciascuno porta alla sua scheda:
+
+- **Connessioni bloccate:** le connessioni rifiutate nel periodo. **Di cui dal Threat Blocker**
+  conta quelle rifiutate dalla regola del firewall che applica l'elenco del Threat Blocker (in
+  serie, ogni rifiuto: il Threat Blocker è il tuo firewall).
+- **Host in elenco:** gli indirizzi dell'elenco delle minacce che si sono collegati, con i loro
+  paesi e il più attivo.
+- **Connessioni ispezionate:** la quota consentita e bloccata. **Consentite con host in elenco**
+  conta le connessioni che il firewall ha lasciato passare con un indirizzo dell'elenco, e che
+  l'elenco avrebbe dovuto fermare; in parallelo, **Bloccate dal firewall** conta i rifiuti delle
+  altre regole del firewall.
+- **Apparato:** se l'apparato comunica, quando sono arrivati gli ultimi dati, e la sua modalità
+  (**In parallelo** o **In serie**).
+
+Le schede:
+
+- **Panoramica:** i paesi di provenienza delle connessioni, l'attività nel tempo (traffico o livello
+  di rischio), le fasce orarie e gli esiti delle connessioni.
+- **Host in elenco:** gli indirizzi in elenco che hanno raggiunto la tua rete, in classifica, con il
+  loro **Crime Score**, le **Porte raggiunte**, e i **Dispositivi che hanno contattato host in
+  elenco** dall'interno della tua rete.
+- **Registro delle connessioni:** ogni connessione registrata dall'apparato, con il suo **Esito**:
+  **Bloccata dal Threat Blocker**, **Bloccata dal firewall**, **Consentita con host in elenco** o
+  **Consentita**. Filtra per esito, **Porta di destinazione**, **Direzione**, **Livello di rischio**
+  o **Regola firewall**, ed **Esporta** ciò che vedi.
+- **Apparato:** i dati dell'apparato (servizi, tipo di configurazione, ultimi dati ricevuti, IP
+  pubblico e privato) e i suoi tre **Controlli dell'apparato**:
+  - **Elenco delle minacce:** **In regola** quando l'apparato tiene aggiornato l'elenco degli
+    indirizzi noti come minacce.
+  - **Invio degli eventi:** **Attivo** quando l'apparato invia il suo registro delle connessioni.
+  - **Accesso remoto:** **Raggiungibile** quando Aegister raggiunge l'apparato tramite la sua VPN per
+    gestirlo e aggiornarlo.
+
+In parallelo, gli esiti, gli host in elenco, gli avvisi sull'elenco IP e il report settimanale
+derivano dai log che il tuo firewall inoltra all'apparato (vedi
+[Come attivarlo](/documentation/it/atb/how-to-get-started)). Senza l'inoltro dei log queste pagine
+restano vuote.
+
+## Avvisi
+
+Gli avvisi di Threat Blocker sono **su adesione, per persona**. Ognuno li attiva in **Profilo →
+Notifiche** (riga **Threat Blocker**), e un Proprietario può attivarli per qualsiasi membro in
+**Organizzazioni → la tua organizzazione → Avvisi**. Vedi
+[Scegliere chi riceve gli avvisi](/documentation/it/cloud-defender/alerts-and-reports#scegliere-chi-riceve-gli-avvisi).
+
+Via email e nella campanella, l'interruttore porta:
+
+- **Apparato offline o controllo non superato, poi il ritorno alla normalità:** quando l'apparato
+  smette di comunicare o un suo controllo non è superato, e di nuovo quando torna alla normalità.
+- **Elenco IP non applicato o non aggiornato**, per gli apparati in parallelo con l'inoltro dei log:
+  - *non applicato*: nelle ultime 24 ore il firewall ha consentito connessioni con indirizzi in
+    elenco, e la regola che applica l'elenco non ne ha bloccata nessuna, in entrambe le direzioni o
+    solo in entrata. L'email indica le regole che hanno consentito il traffico e cosa verificare,
+    di solito che la regola dell'elenco venga prima delle regole che pubblicano i tuoi server.
+  - *non aggiornato*: l'apparato comunica, ma ha smesso di scaricare l'elenco IP dalla Cyber
+    Console.
+
+  Vieni avvisato di nuovo quando l'elenco torna applicato o aggiornato.
+
+Solo via email, lo stesso interruttore porta il **Report settimanale**.
+
+## Il report settimanale
+
+Ogni lunedì, un'email con la settimana precedente di ciascuno dei tuoi apparati, e un report PDF per
+apparato in allegato. Per ogni apparato riporta le **Connessioni bloccate**, **Di cui dal Threat
+Blocker**, le connessioni **Consentite con host in elenco** e gli **Host in elenco che si sono
+collegati**. Segue un elenco **Da controllare**: un apparato il cui firewall ha consentito
+connessioni con host in elenco, o i cui dispositivi interni hanno contattato host in elenco. Quando
+non c'è nulla, l'email dice **Nulla richiede la vostra attenzione**.

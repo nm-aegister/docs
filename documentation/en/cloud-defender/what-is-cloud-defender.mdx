@@ -1,7 +1,7 @@
 ---
 title: "Cloud Defender: introduction"
 sidebarTitle: "Introduction"
-description: "Aegister Cloud Defender protects websites and web applications: your site behind Cloudflare and Google Cloud, known attackers blocked by Threat Intelligence, your own lists of banned and allowed addresses, every block visible in the Cyber Console."
+description: "Aegister Cloud Defender protects websites and web applications: your site behind Cloudflare and Google Cloud, known attackers blocked by Threat Intelligence, your own lists of blocked and always allowed addresses, every block visible in the Cyber Console."
 ---
 
 **Aegister Cloud Defender** protects websites and web applications exposed on the internet. Your site
@@ -15,18 +15,18 @@ protection before it reaches your server.
   Cloud Defender, as the activation guide explains, closes the remaining direct path.
 - **Threat Intelligence:** requests from addresses on Aegister's threat-intelligence list, sources
   already seen attacking other targets, are refused before they reach your site.
-- **Attack URL rule** (**Known attacks** in the Cyber Console): judges only the address and the
+- **Attack URL rule** (**Known attack patterns** in the Cyber Console): judges only the address and the
   headers of a request: hunting for sensitive files such as `/.env` or `/.git`, path traversal,
   Log4Shell strings, malformed or abusive HTTP and scanning tools that declare themselves. It never
   reads form fields, JSON bodies or cookies, so what your users type is never judged by it. A source
   that keeps sending these requests is also banned from your site automatically for 24 hours.
-- **Your own lists:** you ban addresses, keep a whitelist of addresses that are always allowed,
-  open login and admin pages only to the addresses or countries you choose, and refuse visitors by
-  country. Changes apply within about two minutes.
-- **SQL injection and cross-site scripting:** every request is also checked against the OWASP Core
-  Rule Set (SQL injection, cross-site scripting and other attack patterns). By default these checks
-  detect and do not block: the matching requests are listed for you to review. An Owner or Security
-  Officer can switch on blocking for each site, and matching requests are then refused.
+- **Your own lists:** you block addresses, keep a list of IPs that are always allowed, open login
+  and admin pages only to the addresses or countries you choose, and refuse visitors by country.
+  Changes apply within about two minutes.
+- **Attack signatures:** every request is also checked against the OWASP Core Rule Set (SQL
+  injection, cross-site scripting, code execution and other attack patterns). By default these
+  checks detect and do not block: the matching requests are listed for you to review. An Owner or
+  Security Officer can switch on blocking for each site, and matching requests are then refused.
 - **Scanner detection:** request patterns typical of scanners are detected and listed for you to
   review; they are not blocked.
 - **Health checks:** Cloud Defender checks that your site responds and that its traffic really
@@ -34,34 +34,28 @@ protection before it reaches your server.
 
 Cloudflare in front of the site also provides DDoS mitigation and caching.
 
-## Distinctive Features
+## In the Cyber Console
 
-### Interactive Dashboard
+Open **Protection → Cloud Defender** to see every domain you protect, then a domain for its status
+page, over a window you choose:
 
-The **Aegister Cyber Console** gives you a complete view of what is happening to your domain.
-
-<img className="block dark:hidden" src="/images/console/cloud-defender-light.webp" alt="Cloud Defender status page" />
-<img className="hidden dark:block" src="/images/console/cloud-defender-dark.webp" alt="Cloud Defender status page" />
-
-- **Service state:** protection status and a check for the domain, the endpoint and the proxy.
-- **Figures for the period:** requests blocked, distinct sources and the volume of traffic handled,
-  over a window you choose.
-- **Where and when:** a map of the threats stopped before your site and a weekday-by-hour view of
-  when they arrive.
-- **Activity over time:** blocks and traffic volume day by day, with a zoomable range.
-
-**Attackers.** Every blocked address is enriched with Aegister Threat Intelligence:
-reputation, country of origin and the network it belongs to.
-
-![Attackers](/images/cloud-defender-attacker-insights.png)
-
+- **The four modules at the top:** requests blocked, blocked addresses, the traffic handled and the
+  protection status with its hourly checks.
+- **Overview:** blocks and traffic over time, a map of where the blocked requests came from and a
+  weekday-by-hour view of when they arrive.
+- **Addresses:** every blocked address, enriched with Aegister Threat Intelligence: reputation,
+  country of origin and the network it belongs to.
 - **Blocked requests:** every denied request with its time, source, request and the layer that
-  stopped it, filterable by layer and exportable.
+  stopped it, filterable by reason and exportable.
 - **Detections:** what Cloud Defender flagged without blocking it, for you to review: mark a source
-  **Legit** when its requests are expected, or **Ban** it.
-- **Protection:** what each layer did in the period, and your lists of banned addresses, always
-  allowed addresses, restricted pages and countries. A **Ban** button sits in every table.
-- **Notifications** in the Cyber Console and **email alerts** when a domain's protection goes down,
-  a daily notification when there are detections to review, and a **weekly PDF report** for the
-  people you choose (coming soon, see
-  [Alerts and reports](/documentation/en/cloud-defender/alerts-and-reports)).
+  **Legitimate** when its requests are expected, or **Block** it. **Block all N addresses** blocks
+  every source to review at once.
+- **Protection:** what each layer did in the period, and your lists of blocked IPs, IPs always
+  allowed, restricted pages and the country rule.
+- **Alerts and reports:** a bell and an email when a domain's protection goes down, a daily bell
+  when there are sources to review, and, for the people who ask, a daily summary and a weekly PDF
+  report by email. See
+  [Alerts and reports](/documentation/en/cloud-defender/alerts-and-reports).
+
+The page is explained tab by tab in
+[Reading your status page](/documentation/en/cloud-defender/reading-your-status-page).

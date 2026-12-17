@@ -1,0 +1,6 @@
+---
+title: "Annulla un blocco Cloud Defender dei rilevamenti da valutare"
+sidebarTitle: "Annulla blocca tutti da valutare"
+description: "Annulla un «Blocca tutti da valutare»: invia `{\"rules\": [...]}` con gli id restituiti da quella chiamata, come Annulla dopo Blocca N indirizzi. Ogni voce ancora in IP bloccati viene tolta con il suo verdetto di blocco, e Cloud Defender smette di applicarla entro circa due minuti; la risposta riporta il numero `removed`. Un `rules` mancante o non valido riceve 400. Proprietari e Responsabili della sicurezza con licenza attiva; chiunque altro riceve 404."
+openapi: delete /api/v1/cloud-defender/{id}/security-events/review-ban
+---

@@ -1,6 +1,6 @@
 ---
-title: "Recupera l'analisi degli attaccanti di Threat Blocker"
-sidebarTitle: "Analisi degli attaccanti"
-description: "Recupera i dati della sezione Analisi degli attaccanti della pagina Stato Threat Blocker: gli IP sorgente più bloccati dalla Threat Intelligence con reputazione, paese e rete, il riepilogo per paese, le porte più prese di mira e la ripartizione tra traffico bloccato in entrata e in uscita."
+title: "Recupera gli host in elenco del Threat Blocker"
+sidebarTitle: "Host in elenco"
+description: "Restituisce i dati della scheda Host in elenco della pagina di stato: quanti host in elenco hanno raggiunto la tua rete e i principali (connessioni consentite e rifiutate, giorni in cui sono stati visti, porte, Crime Score, paese e rete), i loro paesi e le porte raggiunte. `outbound` riporta i dispositivi interni che hanno contattato host in elenco. I campi `total_allowed`, `firewall_blocked`, `ti_*` e `by_direction` non vengono più restituiti. Può leggerli ogni ruolo che vede l'apparato."
 openapi: get /api/v1/atb/{atb_id}/insights
 ---

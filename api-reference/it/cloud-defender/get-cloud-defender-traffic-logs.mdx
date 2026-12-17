@@ -1,8 +1,6 @@
 ---
 title: "Recupera log di traffico Cloud Defender"
 sidebarTitle: "Elenco traffico"
-description: "Recupera i log di traffico Cloud Defender dalla Web Application.
-
-Puoi recuperare i log di traffico Cloud Defender solo per le organizzazioni che puoi gestire."
+description: "Elenca le richieste di un dominio protetto, dalla più recente, come nella scheda Richieste bloccate della pagina di stato, con filtri per indirizzo, porta, protocollo, azione e date. Aggiungi `perimeter=true` per tenere solo ciò che Cloud Defender ha rifiutato, senza le richieste rifiutate dal tuo sito; la risposta riporta anche i valori `actions`, `protocols` e `denied_by`. `export=csv` scarica l'elenco e richiede una licenza Cloud Defender attiva (403 senza). Può leggerlo ogni ruolo che vede il dominio."
 openapi: get /api/v1/cloud-defender/{id}/traffic
 ---
