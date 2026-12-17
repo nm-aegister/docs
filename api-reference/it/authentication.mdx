@@ -41,7 +41,7 @@ curl -H "X-Aegister-Token: $TOKEN" https://app.aegister.com/api/v1/organizations
 Un token mancante o non valido restituisce HTTP `401`:
 
 ```json
-{ "error": 1, "messages": [2168] }
+{ "error": 1, "messages": [2168], "data": {} }
 ```
 
 Un token valido il cui utente non ha il ruolo, la licenza o l'accesso all'organizzazione riceve
@@ -62,14 +62,14 @@ sempre per utente:
 |---|---|
 | Compilazione AI di un'attività (`POST …/tasks/{tid}/prefill`) | 20 all'ora |
 | Verifica di un'applicazione web Cloud Defender (precheck) | 30 al minuto |
-| Report di un workflow V-CISO (`GET …/workflows/{wid}/report`) | 30 al minuto |
-| Esportazioni PDF di Cloud Defender, Threat Blocker e threat intelligence | 10 al minuto |
+| Report di un workflow V-CISO (`GET …/workflows/{wid}/report`), file dei documenti V-CISO e attestati della Formazione | 30 al minuto, condiviso |
+| Esportazioni PDF di Cloud Defender, Threat Blocker e threat intelligence, file dei report di Vulnerability Assessment e Cyber Risk Investigation, registro della Formazione in PDF | 10 al minuto, condiviso |
 
 Aegister può inoltre impostare un limite giornaliero su un token, o su un endpoint per il tuo
 account. Oltre un limite la chiamata risponde HTTP `429` con un header `Retry-After`, in secondi:
 
 ```json
-{ "error": 1, "messages": [4290] }
+{ "error": 1, "messages": [4290], "data": {} }
 ```
 
 Attendi quei secondi e riprova. Dopo un limite giornaliero `Retry-After` conta fino alla mezzanotte
@@ -84,5 +84,4 @@ Un corpo della richiesta oltre i 32 MB viene rifiutato con HTTP `413`:
 ```
 
 Il server risponde senza leggere il resto del caricamento, quindi alcuni client segnalano una
-connessione interrotta o un `502`. Invia un file di log grande in forma grezza
-(`application/octet-stream`, fino a 100 MB): vedi «Crea analisi dei log».
+connessione interrotta o un `502`.

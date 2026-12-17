@@ -1,8 +1,6 @@
 ---
 title: "Crea organizzazione"
 sidebarTitle: "Crea organizzazione"
-description: "Crea una nuova organizzazione.
-
-L'utente attualmente autenticato diventa l'Owner dell'organizzazione."
+description: "Crea un'organizzazione, come **Crea organizzazione** alla fine della pagina di configurazione della Console; ne diventi Proprietario. Invia i campi al primo livello del corpo (un involucro `data` viene rifiutato con 400 `Malformed data structure`). Un 400 risponde anche a un `name` mancante, a un `ateco_code` che non è una classe ATECO 2025 (4 cifre) o più fine, a una partita IVA che non ha 11 cifre per un'azienda italiana, o a un punto di contatto CSIRT senza email e telefono. Chi fa parte di organizzazioni solo come Visualizzatore riceve 403 (errore `9153`); 503 indica che il servizio di accesso non è disponibile, riprova più tardi."
 openapi: post /api/v1/organizations
 ---

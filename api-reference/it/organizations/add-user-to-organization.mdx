@@ -1,10 +1,6 @@
 ---
 title: "Aggiungi utente all'organizzazione"
 sidebarTitle: "Aggiungi utente all'organizzazione"
-description: "Aggiunge un utente a un'organizzazione.
-
-L'utente autenticato deve appartenere all'organizzazione e disporre dei privilegi di Owner.
-
-Aegister invia al nuovo utente un'email di invito."
+description: "Aggiunge una persona a un'organizzazione con un ruolo (`viewer`, `security_officer` o `owner`); solo Proprietari, altrimenti 403. Usa `userid` `0` con `email`: un account esistente entra subito, un indirizzo nuovo riceve un'unica email da Aegister per configurare app di autenticazione, password e nome, e resta un invito fino ad allora. 409 se l'indirizzo è già invitato o non può avere quel ruolo; i partecipanti ai corsi si iscrivono invece da **Formazione → Gestione** (400); 503 indica che il servizio di accesso non è disponibile."
 openapi: post /api/v1/organizations/{organizationid}/users/{userid}
 ---

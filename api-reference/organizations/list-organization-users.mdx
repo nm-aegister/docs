@@ -1,6 +1,6 @@
 ---
 title: "List organization users"
 sidebarTitle: "List organization users"
-description: "List the users of an organization and their roles. You must belong to the organization with at least Security Officer privileges."
+description: "List an organization's members and pending invitations, as on the organization's **Members** tab; Owners and Security Officers. Each row has the role, `it` (tagged as the organization's IT contact), the member's alert and bell switches per area and, for Owners, `last_login`; invitations have `id: 0`. `licensed_alerts` lists the areas the organization's licences open."
 openapi: get /api/v1/organizations/{organizationid}/users
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Update organization user role"
 sidebarTitle: "Update organization user role"
-description: "Change the role a user holds in an organization (or the role on a pending invitation). The authenticated user must belong to the organization and hold Owner privileges."
+description: "Change a member's role or an invitation's role, a member's alert and bell switches (`alerts`, `bells`, merged with what is stored) or the IT contact tag (`it`, for Owners and Security Officers only); Owners only. `role` may be left out when you send only switches or `it`. An area the organization holds no licence for is refused with 400, and taking the role away from the last Owner gets 409 (`last_owner`)."
 openapi: put /api/v1/organizations/{organizationid}/users/{userid}
 ---

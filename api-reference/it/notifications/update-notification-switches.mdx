@@ -1,6 +1,6 @@
 ---
 title: "Aggiorna i tuoi interruttori delle notifiche"
 sidebarTitle: "Aggiorna interruttori notifiche"
-description: "Attiva o disattiva le tue email di avviso (`alerts`: `atb`, `cloud_defender`, `csirt_bulletins`) o le notifiche nella campanella (`bells`: `atb`, `cloud_defender`, `v_ciso`, `csirt_bulletins`) per un'organizzazione di cui fai parte. Ciò che invii si unisce a ciò che è salvato: i servizi che non indichi mantengono i loro interruttori. Un servizio senza licenza nell'organizzazione viene rifiutato con 400. Per impostare gli interruttori di un altro membro, un proprietario usa “Aggiorna ruolo utente dell'organizzazione”."
+description: "Attiva o disattiva le tue email di avviso (`alerts`) o le notifiche nella campanella (`bells`) per una `organization` di cui fai parte, per esempio `{\"organization\": 123, \"alerts\": {\"cloud_defender_report\": true}, \"bells\": {\"atb\": false}}`. Ciò che invii si unisce a ciò che è salvato, e la risposta riporta le aree di quell'organizzazione come le restituisce «Leggi i tuoi interruttori delle notifiche». Un 400 rifiuta un valore che non è true o false, una chiave `bells` per `cloud_defender_report` o `cloud_defender_daily` (solo email), un'area per cui l'organizzazione non ha licenza o una che il tuo ruolo non legge; 404 se non sei membro. Per impostare gli interruttori di un altro membro, un Proprietario usa «Aggiorna ruolo utente dell'organizzazione»."
 openapi: put /api/v1/settings/notifications
 ---

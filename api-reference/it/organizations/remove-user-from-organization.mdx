@@ -1,6 +1,6 @@
 ---
 title: "Rimuovi utente dall'organizzazione"
 sidebarTitle: "Rimuovi utente dall'organizzazione"
-description: "Rimuove un utente da un'organizzazione (eliminazione logica). L'utente autenticato deve appartenere all'organizzazione e disporre almeno dei privilegi di Security Officer."
+description: "Rimuove un membro da un'organizzazione, come l'azione di rimozione nella scheda **Membri**; solo Proprietari, altrimenti 403. Per ritirare un invito in sospeso usa `userid` `0` e invia la sua `email` nel corpo. Rimuovere l'ultimo Proprietario riceve 409 (`last_owner`); i partecipanti ai corsi si rimuovono da **Formazione → Gestione**."
 openapi: delete /api/v1/organizations/{organizationid}/users/{userid}
 ---

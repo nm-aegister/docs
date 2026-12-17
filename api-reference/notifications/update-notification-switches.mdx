@@ -1,6 +1,6 @@
 ---
 title: "Update your notification switches"
 sidebarTitle: "Update notification switches"
-description: "Switch your own alert emails (`alerts`: `atb`, `cloud_defender`, `csirt_bulletins`) or bell notifications (`bells`: `atb`, `cloud_defender`, `v_ciso`, `csirt_bulletins`) on or off for one organization you belong to. What you send is merged with what is stored: services you leave out keep their switches. A service the organization has no licence for is refused with 400. To set another member's switches, an Owner uses “Update organization user role”."
+description: "Switch your own alert emails (`alerts`) or bell notifications (`bells`) on or off for one `organization` you belong to, for example `{\"organization\": 123, \"alerts\": {\"cloud_defender_report\": true}, \"bells\": {\"atb\": false}}`. What you send is merged with what is stored, and the answer is that organization's areas as “Get your notification switches” returns them. A 400 refuses a value that is not true or false, a `bells` key for `cloud_defender_report` or `cloud_defender_daily` (email only), an area the organization holds no licence for, or one your role does not read; 404 if you are not a member. To set another member's switches, an Owner uses “Update organization user role”."
 openapi: put /api/v1/settings/notifications
 ---

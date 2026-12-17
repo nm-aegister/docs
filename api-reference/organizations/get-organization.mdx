@@ -1,6 +1,6 @@
 ---
 title: "Get organization"
 sidebarTitle: "Get organization"
-description: "Retrieve one organization. You can retrieve only an organization you belong to."
+description: "Read one organization you are a member of, with its profile, points of contact and compliance frameworks. `nis2` is the NIS 2 status recorded on the organization (entity type, sector, annex, justification and ACN registration date), `null` when NIS 2 is not declared; `nis2_assessment` is only the suggestion from ATECO code and size. 403 if you are not a member, 404 if it does not exist."
 openapi: get /api/v1/organizations/{id}
 ---

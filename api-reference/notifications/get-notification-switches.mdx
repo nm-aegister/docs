@@ -1,6 +1,6 @@
 ---
 title: "Get your notification switches"
 sidebarTitle: "Get notification switches"
-description: "List every organization you belong to, the services it is licensed for, and your two switches for each: `email` (alert emails; `null` for a service that sends none, such as Virtual CISO) and `bell` (notifications under the bell). Every switch starts off. Incident deadlines, licence expiry and the daily API limit have no switch. These are the switches on Profile → Notifications. Reading them closes the “Choose what you hear about” notification."
+description: "List, for every organization you belong to, the notification areas its licences open and your two switches for each, as on **Profile → Notifications**: `email` (alert emails) and `bell` (notifications under the bell), `null` where the area has no such channel. The ten areas are `atb`, `cloud_defender`, `cloud_defender_report` and `cloud_defender_daily` (the Cloud Defender weekly report and daily summary, email only), `v_ciso`, `incidents`, `csirt_bulletins`, `exposure` (Cyber Risk Investigation), `vulnerability_assessment` and `courses` (Training); incidents, Cyber Risk Investigation, Vulnerability Assessment and Training are listed only to Owners and Security Officers. Every switch starts off, and `others_on` counts the other members who have it on, without naming them. Licence expiry has no switch, and your API token alerts are in “Get your personal notification switches”; reading this closes the “Choose what you hear about” notification."
 openapi: get /api/v1/settings/notifications
 ---

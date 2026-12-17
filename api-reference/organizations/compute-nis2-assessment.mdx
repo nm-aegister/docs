@@ -1,6 +1,6 @@
 ---
 title: "Compute NIS 2 assessment"
 sidebarTitle: "Compute NIS 2 assessment"
-description: "Compute the NIS 2 applicability verdict for a given ATECO code and company size (employees, revenue) without persisting anything. Used to get a live verdict while creating or editing an organization."
+description: "Suggest whether NIS 2 applies from an ATECO code (`ateco`), headcount (`employees`) and revenue (`revenue`), as the organization form does while you type; nothing is saved. With no ATECO code, or one too generic to decide, `esito` is `Da valutare` and the sector, annex and category are empty. The organization's recorded status is `nis2` in Get organization."
 openapi: get /api/v1/organizations/nis2-assessment
 ---

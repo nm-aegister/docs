@@ -1,6 +1,6 @@
 ---
 title: 'Token'
-description: 'Procedura per creare un nuovo token di autenticazione per accedere alle API.'
+description: 'Procedura per creare, disattivare ed eliminare un token per le API di Aegister.'
 ---
 
 ## Come creare un token
@@ -11,19 +11,28 @@ Crea un token di autenticazione in quattro passaggi:
    Clicca sul tuo avatar in alto a destra nella Cyber Console e scegli **Profilo**, oppure vai direttamente alla [pagina del profilo](https://app.aegister.com/settings/profile/).
 
 2. **Crea un nuovo token**  
-   Apri la scheda **API** e, nel riquadro **Token API**, clicca su **Nuovo token**.
-   <img className="block dark:hidden" src="/images/console/api-tokens-it-light.webp" alt="Token API" />
-   <img className="hidden dark:block" src="/images/console/api-tokens-it-dark.webp" alt="Token API" />
+   Apri la scheda **API** e, nel riquadro **Token API**, clicca sul pulsante **+** (**Nuovo token**).
 
 3. **Assegna un nome al token**  
-   Inserisci un nome e clicca su **Genera**.
-   <img className="block dark:hidden" src="/images/console/new-token-it-light.webp" alt="Genera nuovo token" />
-   <img className="hidden dark:block" src="/images/console/new-token-it-dark.webp" alt="Genera nuovo token" />
+   Inserisci un nome che ti dica dove usi il token e clicca su **Genera**. Ogni tuo token deve avere
+   un nome diverso: un nome già usato viene rifiutato con **Nome già in uso**.
 
 4. **Copia il token**  
    Il token compare sopra l'elenco dei token. Clicca subito su **Copia**: viene mostrato una sola volta, e **Fatto** lo nasconde definitivamente.
-   <img className="block dark:hidden" src="/images/console/token-created-it-light.webp" alt="Token generato" />
-   <img className="hidden dark:block" src="/images/console/token-created-it-dark.webp" alt="Token generato" />
-
 
 Conserva il token in modo sicuro. Ogni richiesta API lo richiede, nell'header `X-Aegister-Token` (vedi [Autenticazione](/api-reference/it/authentication)).
+
+## Gestire i tuoi token
+
+Il riquadro **Token API** elenca i tuoi token con la data di creazione, l'**Ultimo uso** e le
+chiamate di oggi e degli ultimi 30 giorni. Un token non scade. Dalla sua riga puoi:
+
+- **Disabilita**: le chiamate con quel token vengono rifiutate finché non lo riattivi con **Abilita**.
+- **Elimina**: il token smette di funzionare per sempre. Usalo se un token potrebbe essere stato
+  diffuso, poi creane uno nuovo.
+
+Se Aegister imposta un limite giornaliero su uno dei tuoi token, ricevi una notifica nella
+campanella quando si avvicina al limite e un'email quando lo raggiunge. Puoi disattivarle in
+**Profilo → Notifiche**, sotto **Il vostro account**.
+
+I partecipanti ai corsi non hanno la scheda **API**: le API sono per i membri di un'organizzazione.

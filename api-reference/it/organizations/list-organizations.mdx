@@ -1,8 +1,6 @@
 ---
 title: "Elenca organizzazioni"
 sidebarTitle: "Elenca organizzazioni"
-description: "Recupera l'elenco delle organizzazioni.
-
-L'elenco contiene solo le organizzazioni di cui fa parte l'utente attualmente autenticato."
+description: "Elenca le organizzazioni di cui sei membro, come in **Amministrazione → Organizzazioni**: 50 per pagina come impostazione predefinita (`offset`, `limit`), filtrate per `name`, `editable`, `owned`, `industries[]`, `sectors[]` e `nis2_sectors[]`. `licensed` (chiavi di licenza separate da virgole) tiene solo le organizzazioni che ne hanno una attiva, o anche scaduta con `held=1`; `license` aggiunge a ogni riga le `subscriptions` attive di quella licenza senza filtrare; `view=names` o `view=cards` restituisce righe più leggere. Ogni riga riporta il profilo (partita IVA, sede legale, sedi operative, contatti), `nis2`, lo stato NIS 2 registrato, e `nis2_assessment`, il suggerimento da codice ATECO e dimensione; `revenue` manca per le organizzazioni che non puoi modificare."
 openapi: get /api/v1/organizations
 ---

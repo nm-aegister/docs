@@ -1,8 +1,6 @@
 ---
 title: "List organizations"
 sidebarTitle: "List organizations"
-description: "Retrieve Organization list.
-
-The list contains only Organizations the current authenticated user is part of."
+description: "List the organizations you are a member of, as in **Administration → Organizations**: 50 per page by default (`offset`, `limit`), filtered by `name`, `editable`, `owned`, `industries[]`, `sectors[]` and `nis2_sectors[]`. `licensed` (comma-separated licence keys) keeps only the organizations holding one of them live, or ever with `held=1`; `license` adds that licence's live `subscriptions` to each row without filtering; `view=names` or `view=cards` returns lighter rows. Each row carries the profile (VAT number, registered office, operating sites, contacts), `nis2`, the recorded NIS 2 status, and `nis2_assessment`, the suggestion from ATECO code and size; `revenue` is left out for organizations you cannot edit."
 openapi: get /api/v1/organizations
 ---

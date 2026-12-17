@@ -1,8 +1,6 @@
 ---
 title: "Create organization"
 sidebarTitle: "Create organization"
-description: "Create a new Organization.
-
-The current authenticated user becomes the Organization Owner."
+description: "Create an organization, like **Create organization** at the end of the Console's setup page; you become its Owner. Send the fields at the top level of the body (a `data` wrapper is refused with 400 `Malformed data structure`). A 400 also answers a missing `name`, an `ateco_code` that is not an ATECO 2025 class (4 digits) or finer, a VAT number that is not 11 digits for an Italian company, or a point of contact for CSIRT without email and phone. A person who belongs to organizations only as a Viewer gets 403 (error `9153`); 503 means the sign-in service is unavailable, try again later."
 openapi: post /api/v1/organizations
 ---

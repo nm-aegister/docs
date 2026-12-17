@@ -1,6 +1,6 @@
 ---
 title: "Aggiorna ruolo utente dell'organizzazione"
 sidebarTitle: "Aggiorna ruolo utente dell'organizzazione"
-description: "Cambia il ruolo di un utente in un'organizzazione (o il ruolo di un invito in sospeso). L'utente autenticato deve appartenere all'organizzazione e disporre dei privilegi di Owner."
+description: "Cambia il ruolo di un membro o di un invito, gli interruttori di email e campanella di un membro (`alerts`, `bells`, uniti a quelli salvati) o l'indicazione di referente IT (`it`, solo per Proprietari e Responsabili della sicurezza); solo Proprietari. `role` si può omettere quando invii solo interruttori o `it`. Un'area per cui l'organizzazione non ha licenza viene rifiutata con 400, e togliere il ruolo all'ultimo Proprietario riceve 409 (`last_owner`)."
 openapi: put /api/v1/organizations/{organizationid}/users/{userid}
 ---

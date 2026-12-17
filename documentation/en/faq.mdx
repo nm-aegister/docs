@@ -7,78 +7,118 @@ description: "Frequently asked questions about the Aegister Cyber Console."
 ## Account and sign-in
 
 ### How do I create an account?
-Go to [app.aegister.com](https://app.aegister.com/), click **Log in**, then **Register**. The full
+Go to [app.aegister.com](https://app.aegister.com/), click **Sign in**, then **Register**. The full
 steps are in [Cyber Console: getting started](/documentation/en/acc/how-get-account).
 
-### I signed up but only see "Welcome!". What now?
-Your account is not linked to an organization yet. Ask an Owner of your organization to invite you,
-or write to [info@aegister.com](mailto:info@aegister.com). If your email domain matches an
-organization already in the console, you join it as a Viewer when you sign in.
+### I signed in but only see "Welcome to Aegister". What now?
+Your account is not linked to an organization yet. To set up your own company, click **Start now**
+and create the organization: you become its Owner. To join a company that already uses the console,
+ask one of its Owners to invite you, or write to [info@aegister.com](mailto:info@aegister.com). If
+your email domain matches an organization already in the console, you join it as a Viewer when you
+sign in.
+
+### I was enrolled in a course. How do I get in?
+You received an email that names the organization that enrolled you. Click its link within 7 days
+and choose a password; then sign in at [app.aegister.com](https://app.aegister.com/) with your email
+address and that password. A course participant needs no authenticator app and sees only their own
+courses and profile. If the link has expired, ask whoever manages training in your organization to
+click **Send the invitation again**, or use **Forgot password?** on the sign-in page.
 
 ### Which sign-in methods are available?
 Email and password, or your **GitHub**, **Microsoft** or **Google** account. Signing in with a
-password requires an authenticator app: you set it up at your first login and enter a one-time code
-each time. With GitHub, Microsoft or Google, your provider's own sign-in security applies instead. To reset your password, click **Forgot password?** on the sign-in page.
+password requires an authenticator app: you set it up at your first sign-in and enter a one-time
+code each time. With GitHub, Microsoft or Google, your provider's own sign-in security applies
+instead. Course participants sign in with a password only. To reset your password, click **Forgot
+password?** on the sign-in page. Once signed in, **Profile → Security** shows your sign-in methods
+and open sessions, and lets you **Change password** or **Replace the code**.
 
 ### How do I change the language?
-Use the **EN / IT** selector in the top bar. The choice is saved in your browser, not in your
-account.
+Click your avatar at the top right and choose **Language** (EN or IT), or set it in **Profile →
+Account → Preferences**. Before you sign in, the **EN / IT** selector is in the top bar. The choice is
+saved in your browser, not in your account.
+
+### Why am I asked to accept the terms of use again?
+When the general terms of use of the Cyber Console change version, every user accepts the current
+terms at their next visit: the console opens the terms page, and you tick the box and click
+**Accept** to go on. Calls made with an API token are not affected. To read the terms in force later,
+click the copyright line at the foot of the side menu and choose **Terms of use**; **Profile →
+Account → Preferences** shows the version you accepted and when.
 
 ### How do I find a page, a task or a control quickly?
 Press **Cmd+K** (Mac) or **Ctrl+K** (Windows, Linux), or click **Search or jump to…** in the top bar.
-The search finds pages, actions and organizations; the selected organization's tasks, controls,
-documents and task FAQ; the training videos, down to the chapter; and these guides, down to the
-heading. **Enter** opens the result.
+The search finds pages, actions and organizations, with an organization's **Licenses**, **Members**
+and **Alerts** tabs; the selected organization's tasks, controls, documents and task FAQ; the video
+guides, down to the chapter; and these guides and the API reference, down to the heading. **Recent**
+lists your last picks. **Enter** opens the result.
 
 ### Can I use the console on a phone?
 Yes. On a narrow screen a bar at the bottom opens **Dashboard**, **Cyber Posture**, **Incidents**,
 **Cloud Defender** and **More**, for the menu; each item shows only with the licence and role it
-needs. Tap the organization name under the header to switch organization. Tables become lists with
-**Filter and sort** and **Show more**, and detail windows open full screen.
+needs, and course participants get **My courses**. Tap the organization name under the header to
+switch organization. Tables become lists with **Filter and sort** and **Show more**, and detail
+windows open full screen.
 
 ## Organizations, roles and licences
 
 ### What can each role do?
-- **Viewer**: read only. Dashboards, Cyber Posture and evaluations, no changes. Incidents are for
-  Security Officers and Owners.
-- **Security Officer**: everything a Viewer can do, plus answer controls and add frameworks, handle
-  incident notifications, edit the organization profile and remove users.
-- **Owner**: everything a Security Officer can do, plus add users and change their roles, manage VPN
-  profiles and request licences.
+- **Viewer**: read only. Dashboard, Cyber Posture, CSIRT bulletins, the protection services and the
+  training register, with no changes. Incident notifications and the Cyber Tools (Vulnerability
+  Assessment, Cyber Risk Investigation) are not shown to Viewers.
+- **Security Officer**: everything a Viewer can do, plus answer controls and manage frameworks,
+  handle incident notifications, use the Cyber Tools, enrol people in training, edit the
+  organization profile and request services.
+- **Owner**: everything a Security Officer can do, plus add and remove users and change their roles,
+  manage VPN profiles, see the organization's licences and delete the organization.
+- **Trainee**: a course participant who is not otherwise a member. Sees only their own courses and
+  profile.
 
 ### How do I get a licence, or more VPN seats?
-Licences are activated by Aegister. An Owner opens **Organizations**, clicks the organization and,
-on the **Licenses** tab, clicks **Acquire licenses**; on a page your organization has no licence
-for, the button is **Acquire license**. Pick the products and click **Request licenses**: this opens
-an email to [info@aegister.com](mailto:info@aegister.com).
+Licences are activated by Aegister. An Owner or a Security Officer opens the **Dashboard**, goes to the
+**Services** tab, clicks the service and clicks **Request**. Aegister receives the request and you get
+a copy by email; the service shows "Requested on" with the date until Aegister activates it. An Owner
+also reaches this from the organization's **Licenses** tab with the **+** (**Request licenses**).
+Other roles see "Ask the organization's owner".
+
+NIS 2 and ISO 27001 are separate licences: each opens its own framework in Cyber Posture. The other
+licences are Incident notification, CSIRT bulletins (with NIS 2), Training (by seats), Cloud
+Defender, Threat Blocker, Threat Intelligence, Secure VPN, External Vulnerability Assessment and Cyber
+Risk Investigation.
+
+### What does the Dashboard show?
+One organization at a time; switch with the organization selector at the top. Each service you hold
+has a card with its figures. Below them are three tabs: **Getting started**, the setup steps of a new
+organization with who does each one, shown until the setup is done or you hide it; **Actions
+required**, what needs doing, most urgent first, with who acts and the deadline, including what you
+are waiting for from Aegister; and **Services**, every service with its status, including the ones
+you can request.
 
 ### Where can I see the statistics of all my organizations?
-The **Dashboard** shows one organization at a time: a status tile per service, **Needs your
-attention** (the most urgent items first), the V-CISO compliance per framework and a card for each
-service with its own **Open** link. If you belong to more than one organization, switch between them
-with the organization selector at the top.
+Open **Administration → Organizations**. With more than one organization, cards at the top count
+your organizations, licences and those without an assessment, and the list shows each organization's
+NIS 2 class, services, next licence expiry and compliance. The chips above it filter, for example,
+expired licences or organizations without users.
 
-## Virtual CISO
+## Compliance
 
 ### How do I answer a compliance framework's controls?
-Open **vCISO → Cyber Posture**, open the framework's tab and click a control. In its panel click
-**Answer** (or **Update answer**), choose its level, write a justification, add evidence files and
-click **Submit**. Each control is answered on its own.
+Open **Compliance → Cyber Posture**, open the framework's tab and click a control. Its panel opens on
+the **Answer** tab: choose the level, write a justification, add evidence files and click **Save**.
+Each control is answered on its own; the **History** tab lists the earlier answers.
 
 ### How do I add a compliance framework to my organization?
-Open the organization from **Organizations** and go to its **Compliance** tab (an organization
-with no framework yet also has **Manage frameworks** on **Cyber Posture**). Switch on the frameworks
-it follows, for example NIS 2 or ISO 27001, and click **Save**: each one gets its tab in Cyber
-Posture. The
-list shows the frameworks Aegister offers. Switching a framework off removes it from vCISO with its
-evaluations, and switching it on again brings them back. Owners and Security Officers manage the frameworks.
+Open the organization from **Administration → Organizations** and go to its **Compliance** tab (an organization with no framework yet also has **Manage frameworks** on
+**Cyber Posture**). Switch on the frameworks it follows, NIS 2 or ISO 27001, and click **Save**: each
+one gets its tab in Cyber Posture. Each framework needs its own licence; without it the tab says the
+licence is needed, and the tab itself appears only once the organization holds NIS 2 or ISO 27001.
+Switching a framework off removes it from Cyber Posture with its answers, and switching it on again
+brings them back. Owners and Security Officers manage the frameworks.
 
-### Why don't I see the Answer button?
-It needs the organization's vCISO licence and the Security Officer or Owner role. Viewers see the
-control and its answer without it.
+### Why can't I change a control's answer?
+Changing it needs the framework's licence (NIS 2 or ISO 27001) and the Security Officer or Owner
+role. Viewers see the control and its answer on the **Answer** tab, read only.
 
 ### Does the console send incident notifications to CSIRT Italia for me?
-No. In **vCISO → Incident Notifications** click **New incident** and go through three steps:
+No. In **Compliance → Incident notifications** click **New incident** and go through three steps:
 **What happened** (optionally starting from a template), **Is it significant?** and **Notification**.
 Aegister then drafts each NIS 2 filing with its deadline: the pre-notification within 24 hours, the
 notification within 72 hours and the final report within a month. On the incident page,
@@ -87,16 +127,16 @@ it never presses the portal's buttons. You press **Invia** on the portal yoursel
 filing as filed in the console. **How it works**, on the incident list, sums up the process. This
 needs the NIS 2 Incident Notification licence and the Security Officer or Owner role.
 
-## Perimeter protection
+## Protection
 
 ### How can I check an IP, URL, domain or file?
-Open **Perimeter Protection → Threat Intelligence**. Paste an IPv4 address, a URL (with `http://`
+Open **Protection → Threat Intelligence**. Paste an IPv4 address, a URL (with `http://`
 or `https://`), a domain or a file digest (MD5, SHA-1 or SHA-256) and click **Check**, or drop a
 file on the page. A file is not uploaded: your browser computes its SHA-256 fingerprint and only that
 is checked. Each kind of lookup needs its own Threat Intelligence licence.
 
 ### How do I check the status of my web application?
-Open **Perimeter Protection → Cloud Defender** and click your application's row. The **Cloud
+Open **Protection → Cloud Defender** and click your application's row. The **Cloud
 Defender Status** page opens with five tabs: **Overview**, **Attackers**, **Blocked requests**,
 **Detections** (what was flagged but not blocked, for you to review) and **Protection** (your
 banned and allowed addresses, restricted pages and country rule). **Export** at the top saves the
@@ -108,31 +148,48 @@ page covers the last 7 days by default; choose
 **24h**, **30 days** or **12 months** at the top.
 
 ### Which devices does Aegister VPN support?
-The app runs on iOS and Android. On Windows, macOS and Linux, import the profile's `.ovpn`
-certificate into an OpenVPN client. An Owner creates a profile in **Secure VPN → Manage VPNs → New VPN profile** with the
-user's email address. The user receives an email with the app links and installs the profile from
-**My VPNs → Install certificate**. Each profile uses one seat of the VPN licence; deleting it frees
-the seat.
+The app runs on iOS and Android. On Windows, macOS and Linux, import the profile's `.ovpn` file into
+an OpenVPN client. An Owner opens **Protection → Secure VPN**, goes to the **Manage** tab and clicks
+**New VPN profile** with the user's email address. The user receives an email with the app links and
+downloads the profile from the **My profiles** tab (**Download profile**). Each profile uses one seat
+of the VPN licence; deleting it frees the seat.
+
+## Training and Cyber Tools
+
+### Who sees Vulnerability Assessment and Cyber Risk Investigation?
+Owners and Security Officers of an organization that holds the licence. Viewers do not see the
+**Cyber Tools** pages, their alerts or their reports. See
+[Vulnerability Assessment](/documentation/en/vulnerability-assessment/what-is-vulnerability-assessment)
+and [Cyber Risk Investigation](/documentation/en/cyber-risk-investigation/what-is-cyber-risk-investigation).
+
+### Who manages training?
+Owners and Security Officers enrol people, assign courses and set deadlines in **Training →
+Management**; Viewers read the register. Each participant takes their courses in **Training → My
+courses**. See [Training](/documentation/en/training/what-is-training).
 
 ## API
 
 ### How do I create an API token?
-Click your avatar at the top right and choose **Profile**. In the **API tokens** card click **New
-token**, enter a name and click **Generate**. The token appears above the list: click **Copy**
-straight away, it is shown only once.
-Tokens do not expire. See [Token](/api-reference/token) for details.
+Click your avatar at the top right and choose **Profile**, then open the **API** tab. In the **API
+tokens** card click the **+** (**New token**), enter a name and click **Generate**. The token appears
+above the list: click **Copy** straight away, it is shown only once. Each of your tokens needs its own
+name, and you can disable, enable or delete it from its row. Tokens do not expire. Course participants
+have no API tab. See [Token](/api-reference/token) for details.
 
 ### Where can I find the API documentation?
-In the [API Reference](/api-reference/authentication) tab of this site.
+In the [API Reference](/api-reference/authentication) tab of this site, also opened by **API
+documentation** in the console's **?** menu.
 
 ## Support
 
-### Where are the guides and the training videos?
-Click the **?** icon in the top bar to open **Help and support**. The **Help** tab links to the
-guides for each service and to common tasks; the **Training** tab has short narrated videos on the
-console, the Virtual CISO and the other services. The box at the top of **Help** filters the common
-tasks; when nothing matches, **Search the whole console** looks for the same words everywhere.
+### Where are the guides and the video guides?
+Click the **?** icon in the top bar. Its menu opens **Help and support**, **Video guides**, this
+**Documentation** and the **API documentation**. The **Help and support** page has two tabs: **Help**,
+with the common tasks for the services you hold and your contacts, including your Virtual CISO; and
+**Video guides**, with short narrated videos on the console and each service. The box at the top
+searches the guides, videos and pages; **Search the whole console** looks for the same words
+everywhere. Many pages also have a play button next to their title with the videos about that page.
 
 ### How do I contact Aegister?
-Write to [info@aegister.com](mailto:info@aegister.com). Licence requests go to the same address
-through **Acquire license**.
+Write to [info@aegister.com](mailto:info@aegister.com), or use the contacts on **Help and support**.
+To request a licence, use the Dashboard's **Services** tab (see above).

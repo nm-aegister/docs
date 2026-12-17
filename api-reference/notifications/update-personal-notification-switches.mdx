@@ -1,0 +1,6 @@
+---
+title: "Update your personal notification switches"
+sidebarTitle: "Update personal switches"
+description: "Switch your API token alerts on or off, like the **A token near or at its daily limit** row on **Profile → Notifications**: send `{\"api_limit\": {\"email\": false}}` with `email`, `bell` or both. What you send is merged with what is stored, and the answer is the full `api_limit` object. A body that is not a non-empty object of true or false values under those keys gets 400."
+openapi: put /api/v1/settings/notifications/personal
+---

@@ -1,6 +1,6 @@
 ---
 title: "Delete organization"
 sidebarTitle: "Delete organization"
-description: "Delete an organization (soft delete). You can delete only an organization you belong to, with Owner privileges."
+description: "Delete an organization; Owners only. Its memberships, invitations, VPN profiles, licences, framework associations and notifications end with it. While it still has a protected Cloud Defender domain or a Threat Blocker, the call answers 409: they keep running until they are decommissioned."
 openapi: delete /api/v1/organizations/{id}
 ---

@@ -1,6 +1,6 @@
 ---
 title: 'Token'
-description: 'Steps to create a new authentication token for accessing the API.'
+description: 'Steps to create, disable and delete an API token for the Aegister API.'
 ---
 
 ## How to Create a Token
@@ -11,19 +11,27 @@ Create an authentication token in four steps:
    Click your avatar at the top right of the Cyber Console and choose **Profile**, or go directly to the [profile page](https://app.aegister.com/settings/profile/).
 
 2. **Create a new token**  
-   Open the **API** tab and, in the **API tokens** card, click **New token**.
-   <img className="block dark:hidden" src="/images/console/api-tokens-light.webp" alt="API tokens" />
-   <img className="hidden dark:block" src="/images/console/api-tokens-dark.webp" alt="API tokens" />
+   Open the **API** tab and, in the **API tokens** card, click the **+** button (**New token**).
 
 3. **Name the token**  
-   Enter a name and click **Generate**.
-   <img className="block dark:hidden" src="/images/console/new-token-light.webp" alt="Generate new token" />
-   <img className="hidden dark:block" src="/images/console/new-token-dark.webp" alt="Generate new token" />
+   Enter a name that tells you where the token is used and click **Generate**. Each of your tokens
+   needs its own name: a name you already use is refused with **This name is already in use**.
 
 4. **Copy the token**  
    The token appears above the token list. Click **Copy** now: it is shown only once, and **Done** hides it for good.
-   <img className="block dark:hidden" src="/images/console/token-created-light.webp" alt="Token generated" />
-   <img className="hidden dark:block" src="/images/console/token-created-dark.webp" alt="Token generated" />
-
 
 Store the token securely. Every API request requires it, sent in the `X-Aegister-Token` header (see [Authentication](/api-reference/authentication)).
+
+## Managing Your Tokens
+
+The **API tokens** card lists your tokens with when each was created, when it was **Last used**, and
+its calls **Today** and in the **Last 30 days**. A token does not expire. From its row you can:
+
+- **Disable** it: calls with it are refused until you **Enable** it again.
+- **Delete** it: it stops working for good. Use this if a token may have leaked, then create a new one.
+
+If Aegister sets a daily limit on one of your tokens, you get a bell notification as it nears the
+limit and an email when it reaches it. Switch them off in **Profile → Notifications**, under **Your
+account**.
+
+Course participants have no **API** tab: the API is for members of an organization.

@@ -41,7 +41,7 @@ curl -H "X-Aegister-Token: $TOKEN" https://app.aegister.com/api/v1/organizations
 A missing or invalid token returns HTTP `401`:
 
 ```json
-{ "error": 1, "messages": [2168] }
+{ "error": 1, "messages": [2168], "data": {} }
 ```
 
 A valid token whose user lacks the role, the licence or access to the organization gets HTTP `403`.
@@ -61,14 +61,14 @@ tokens and your console session. Some costly calls have their own limit, also pe
 |---|---|
 | AI task fill (`POST …/tasks/{tid}/prefill`) | 20 an hour |
 | Cloud Defender web app check (precheck) | 30 a minute |
-| V-CISO workflow report (`GET …/workflows/{wid}/report`) | 30 a minute |
-| Cloud Defender, Threat Blocker and threat-intelligence PDF exports | 10 a minute |
+| V-CISO workflow report (`GET …/workflows/{wid}/report`), V-CISO document files and Training completion records | 30 a minute, shared |
+| Cloud Defender, Threat Blocker and threat-intelligence PDF exports, Vulnerability Assessment and Cyber Risk Investigation report files, the Training register as PDF | 10 a minute, shared |
 
 Aegister can also set a daily cap on a token, or on one endpoint for your account. Over a limit the
 call answers HTTP `429` with a `Retry-After` header, in seconds:
 
 ```json
-{ "error": 1, "messages": [4290] }
+{ "error": 1, "messages": [4290], "data": {} }
 ```
 
 Wait that many seconds and try again. After a daily cap, `Retry-After` counts to midnight UTC, and the
@@ -83,5 +83,4 @@ A request body over 32 MB is refused with HTTP `413`:
 ```
 
 The server answers without reading the rest of the upload, so some clients report a dropped
-connection or a `502` instead. Send a large log file raw (`application/octet-stream`, up to 100 MB):
-see “Create log analysis”.
+connection or a `502` instead.

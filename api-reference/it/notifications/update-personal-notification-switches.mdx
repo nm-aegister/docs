@@ -1,0 +1,6 @@
+---
+title: "Aggiorna i tuoi interruttori personali delle notifiche"
+sidebarTitle: "Aggiorna interruttori personali"
+description: "Attiva o disattiva gli avvisi dei tuoi token API, come la riga **Un token vicino al limite giornaliero o che lo ha raggiunto** in **Profilo → Notifiche**: invia `{\"api_limit\": {\"email\": false}}` con `email`, `bell` o entrambi. Ciò che invii si unisce a ciò che è salvato, e la risposta riporta l'intero oggetto `api_limit`. Un corpo che non è un oggetto non vuoto di valori true o false sotto quelle chiavi riceve 400."
+openapi: put /api/v1/settings/notifications/personal
+---
