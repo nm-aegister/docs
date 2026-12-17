@@ -146,7 +146,6 @@
                     "pages": [
                       "api-reference/it/v-ciso-•-workflows/submit-workflow-evaluation",
                       "api-reference/it/v-ciso/list-workflow-evaluations",
-                      "api-reference/it/v-ciso/update-workflow-evaluation",
                       "api-reference/it/v-ciso/delete-workflow-evaluations"
                     ]
                   },
@@ -291,16 +290,6 @@
                     ]
                   },
                   {
-                    "group": "Analisi dei log",
-                    "pages": [
-                      "api-reference/it/log-analysis/list-log-analyses",
-                      "api-reference/it/log-analysis/get-log-analysis",
-                      "api-reference/it/log-analysis/create-log-analysis",
-                      "api-reference/it/log-analysis/rename-log-analysis",
-                      "api-reference/it/log-analysis/delete-log-analysis"
-                    ]
-                  },
-                  {
                     "group": "Threat Intelligence",
                     "pages": [
                       "api-reference/it/perimeter-protection/get-threat-intelligence-ip-list",
@@ -365,11 +354,7 @@
                   {
                     "group": "Abbonamenti",
                     "pages": [
-                      "api-reference/it/organizations/list-licenses",
-                      "api-reference/it/organizations/list-organization-subscriptions",
-                      "api-reference/it/organizations/create-organization-subscription",
-                      "api-reference/it/organizations/update-organization-subscription",
-                      "api-reference/it/organizations/delete-organization-subscription"
+                      "api-reference/it/organizations/list-organization-subscriptions"
                     ]
                   }
                 ]
@@ -540,7 +525,6 @@
                     "pages": [
                       "api-reference/v-ciso-•-workflows/submit-workflow-evaluation",
                       "api-reference/v-ciso/list-workflow-evaluations",
-                      "api-reference/v-ciso/update-workflow-evaluation",
                       "api-reference/v-ciso/delete-workflow-evaluations"
                     ]
                   },
@@ -685,16 +669,6 @@
                     ]
                   },
                   {
-                    "group": "Log Analysis",
-                    "pages": [
-                      "api-reference/log-analysis/list-log-analyses",
-                      "api-reference/log-analysis/get-log-analysis",
-                      "api-reference/log-analysis/create-log-analysis",
-                      "api-reference/log-analysis/rename-log-analysis",
-                      "api-reference/log-analysis/delete-log-analysis"
-                    ]
-                  },
-                  {
                     "group": "Threat Intelligence",
                     "pages": [
                       "api-reference/perimeter-protection/get-threat-intelligence-ip-list",
@@ -759,11 +733,7 @@
                   {
                     "group": "Subscriptions",
                     "pages": [
-                      "api-reference/organizations/list-licenses",
-                      "api-reference/organizations/list-organization-subscriptions",
-                      "api-reference/organizations/create-organization-subscription",
-                      "api-reference/organizations/update-organization-subscription",
-                      "api-reference/organizations/delete-organization-subscription"
+                      "api-reference/organizations/list-organization-subscriptions"
                     ]
                   }
                 ]
@@ -993,6 +963,106 @@
     {
       "source": "/api-reference/it/cloud-defender/upload-cloud-defender-traffic-logs",
       "destination": "/api-reference/it/cloud-defender/get-cloud-defender-traffic-logs",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/log-analysis/create-log-analysis",
+      "destination": "/api-reference/authentication",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/log-analysis/create-log-analysis",
+      "destination": "/api-reference/it/authentication",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/log-analysis/delete-log-analysis",
+      "destination": "/api-reference/authentication",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/log-analysis/delete-log-analysis",
+      "destination": "/api-reference/it/authentication",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/log-analysis/get-log-analysis",
+      "destination": "/api-reference/authentication",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/log-analysis/get-log-analysis",
+      "destination": "/api-reference/it/authentication",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/log-analysis/list-log-analyses",
+      "destination": "/api-reference/authentication",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/log-analysis/list-log-analyses",
+      "destination": "/api-reference/it/authentication",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/log-analysis/rename-log-analysis",
+      "destination": "/api-reference/authentication",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/log-analysis/rename-log-analysis",
+      "destination": "/api-reference/it/authentication",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/organizations/create-organization-subscription",
+      "destination": "/api-reference/organizations/list-organization-subscriptions",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/organizations/create-organization-subscription",
+      "destination": "/api-reference/it/organizations/list-organization-subscriptions",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/organizations/delete-organization-subscription",
+      "destination": "/api-reference/organizations/list-organization-subscriptions",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/organizations/delete-organization-subscription",
+      "destination": "/api-reference/it/organizations/list-organization-subscriptions",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/organizations/list-licenses",
+      "destination": "/api-reference/organizations/list-organization-subscriptions",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/organizations/list-licenses",
+      "destination": "/api-reference/it/organizations/list-organization-subscriptions",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/organizations/update-organization-subscription",
+      "destination": "/api-reference/organizations/list-organization-subscriptions",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/organizations/update-organization-subscription",
+      "destination": "/api-reference/it/organizations/list-organization-subscriptions",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/v-ciso/update-workflow-evaluation",
+      "destination": "/api-reference/v-ciso/list-workflow-evaluations",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/v-ciso/update-workflow-evaluation",
+      "destination": "/api-reference/it/v-ciso/list-workflow-evaluations",
       "permanent": true
     }
   ]
