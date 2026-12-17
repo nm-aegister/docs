@@ -1,6 +1,6 @@
 ---
 title: "Leggi un bollettino CSIRT"
 sidebarTitle: "Leggi bollettino"
-description: "Leggi un bollettino come lo mostra il pannello laterale della pagina Bollettini CSIRT: in breve, se riguarda i vostri sistemi, cosa fare e i dettagli. Leggerlo con questa chiamata non registra che qualcuno l'ha aperto: vedi “Registra l'apertura di un bollettino”. Risponde 404 se all'organizzazione manca la licenza Bollettini CSIRT o V-CISO. Ogni membro può leggerlo."
+description: "Leggi un bollettino come lo mostra il pannello laterale della pagina Bollettini CSIRT: in breve, se riguarda i vostri sistemi, cosa fare e i dettagli. Leggerlo con questa chiamata non registra che qualcuno l'ha letto: vedi “Registra l'apertura di un bollettino CSIRT”. Possono leggerlo Visualizzatori, Responsabili della sicurezza e Proprietari dell'organizzazione; 404 se il bollettino non esiste o se all'organizzazione manca la licenza Bollettini CSIRT o NIS 2."
 openapi: get /api/v1/v-ciso/organizations/{organizationid}/csirt-bulletins/{bulletinid}
 ---

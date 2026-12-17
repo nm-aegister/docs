@@ -1,6 +1,6 @@
 ---
 title: "Invia una valutazione del workflow"
 sidebarTitle: "Invia valutazione"
-description: "Invia le risposte di controlli o attività di un framework (workflow) e ottienine il punteggio: ciò che la Cyber Console invia quando salvi la risposta a un controllo dal suo pannello in Postura Cyber. Aegister ricodifica e salva il risultato lato server come nuova valutazione."
+description: "Invia le risposte a uno o più controlli di un framework, `{responses: [{id, response, evidence, text_box_note}]}` (una scelta con il suo valore, più scelte come valori separati da virgola, testi e date come scritti): Aegister le valuta e salva il risultato come ultima valutazione del workflow. È ciò che la Console invia quando fai **Salva** sulla risposta a un controllo in Postura Cyber. Responsabile della sicurezza o Proprietario dell'organizzazione con la licenza del framework (NIS 2 o ISO 27001; per i flussi di documenti, task e report basta una delle due); altrimenti 403, 400 per un corpo non valido, 413 se è troppo grande."
 openapi: post /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/evaluate
 ---

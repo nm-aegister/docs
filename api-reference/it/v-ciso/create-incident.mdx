@@ -1,6 +1,6 @@
 ---
 title: "Crea incidente"
 sidebarTitle: "Crea incidente"
-description: "Crea una nuova notifica di incidente per un'organizzazione. Richiede la licenza di notifica incidenti NIS 2 dell'organizzazione e il ruolo di Security Officer o Owner."
+description: "Apre un incidente, come fa **Nuovo incidente** in **Conformità → Notifiche incidenti**: crea il caso e la sua prima segnalazione, la pre-notifica di un caso obbligatorio o la notifica di uno volontario (`notification_type`: `MANDATORY` di default, `VOLUNTARY` con `enisa_type`, oppure `NONE` per registrarlo soltanto). Invia `description`, `detected_at` e `timezone` (Europe/Rome di default), e se vuoi `event_at`, `significance`, `indicators` e `facts`, i dettagli facoltativi (ancora in corso, servizio interrotto, persone, dati, accesso, rilevamento, contenimento) che preimpostano le risposte di significatività e compilano i campi corrispondenti della segnalazione; una chiave di `facts` sconosciuta risponde 400. La risposta aggiunge `undecided` (un caso obbligatorio senza criteri con risposta sì e con uno ancora non noto) e `facts`. Responsabile della sicurezza o Proprietario dell'organizzazione con la licenza Notifica degli incidenti NIS2, altrimenti 403."
 openapi: post /api/v1/v-ciso/incidents/{organizationid}
 ---

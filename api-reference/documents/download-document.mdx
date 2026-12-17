@@ -1,8 +1,6 @@
 ---
 title: "Download document"
 sidebarTitle: "Download document"
-description: "Retrieve Document.
-
-This API serves documents for Security Framework self evaluations."
+description: "Download a file the Console stores for an organization by its path, as it appears in the API answers (for example the evidence of a control, or the organization's logo). Members of the organization can read its branding (logo, favicon); its other files need the Viewer, Security Officer or Owner role, and control evidence also needs a framework licence (NIS 2 or ISO 27001). 403 for a path outside your organizations or without the licence, 404 when the file does not exist."
 openapi: get /api/v1/documents/{file}
 ---

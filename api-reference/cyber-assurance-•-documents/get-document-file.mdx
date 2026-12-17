@@ -1,0 +1,6 @@
+---
+title: "Get a V-CISO document as a file"
+sidebarTitle: "Get document file"
+description: "Get a document of the Cyber Posture Documents tab as a file, as the Console's download and preview do: generated now from the current answers (`source=current`, the default), the latest approved file (`source=approved`) or one stored version (`version`), as PDF or Word (`format=pdf|docx`) in English or Italian (`lan`). With `download=1`, a Security Officer or Owner also stores the generated copy among the document's versions (its id in the `X-Document-Version` header). The answer carries an ETag, so an unchanged document comes back as 304; at most 30 generations a minute (429). Viewers, Security Officers and Owners of the organization with a framework licence (NIS 2 or ISO 27001), else 403; 404 with `code` `not_found`, `no_data` (the tasks it is built from are still empty, listed in `missing_tasks`), `no_file` or `no_approved`; 502 or 504 when the generator does not answer."
+openapi: get /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/documents/{artifactid}/file
+---

@@ -1,6 +1,6 @@
 ---
 title: "Get organization workflow associations"
 sidebarTitle: "Org associations"
-description: "List the compliance frameworks (workflows) enabled for a single organization, such as NIS 2 or ISO 27001:2023, with their evaluation statistics. These are the frameworks shown in that organization's Cyber Posture (V-CISO) tab."
+description: "List the compliance frameworks (workflows) switched on for an organization, such as NIS 2 or ISO 27001:2023, with their evaluation statistics: the framework tabs of its Cyber Posture page. Viewers, Security Officers and Owners of the organization; 403 when it holds neither the NIS 2 nor the ISO 27001 licence, 404 when it does not exist."
 openapi: get /api/v1/v-ciso/organizations/{organizationid}/workflows
 ---

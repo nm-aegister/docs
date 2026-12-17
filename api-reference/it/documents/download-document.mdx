@@ -1,8 +1,6 @@
 ---
 title: "Scarica documento"
 sidebarTitle: "Scarica documento"
-description: "Recupera un documento.
-
-Questa API serve i documenti per le autovalutazioni del Security Framework."
+description: "Scarica un file che la Console conserva per un'organizzazione tramite il suo percorso, come compare nelle risposte dell'API (ad esempio l'evidenza di un controllo, o il logo dell'organizzazione). I membri dell'organizzazione possono leggerne il branding (logo, favicon); gli altri file richiedono il ruolo di Visualizzatore, Responsabile della sicurezza o Proprietario, e le evidenze dei controlli anche una licenza di framework (NIS 2 o ISO 27001). 403 per un percorso fuori dalle tue organizzazioni o senza la licenza, 404 se il file non esiste."
 openapi: get /api/v1/documents/{file}
 ---

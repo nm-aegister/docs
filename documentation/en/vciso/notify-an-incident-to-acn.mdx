@@ -6,48 +6,60 @@ description: "How to handle a NIS 2 incident in the Cyber Console: describe it, 
 
 When something happens, the Cyber Console helps you decide whether it must be notified to CSIRT Italia,
 counts the legal deadlines and prepares each filing for the ACN portal. The filing itself is always
-yours: you send it from the ACN portal, the console never sends anything on your behalf.
+yours: you send it from the ACN portal, the Console never sends anything on your behalf.
 
-**What you need:** the **NIS 2 incident notification** licence on your organization, and the
+**What you need:** the **NIS2 Incident Notification** licence on your organization, and the
 **Security Officer** or **Owner** role. The entity class (essential or important) comes from the NIS 2
 section of your organization's profile: it decides which significance criteria apply.
 
 ## Where it is
 
-Open **vCISO → Incident Notifications** in the side menu
-([app.aegister.com/V-Ciso/incidents/](https://app.aegister.com/V-Ciso/incidents/)). Each incident is a
-card with its legal basis, its reference code (for example `ACN-20261012-42`), the next deadline and how
-ready the filing in progress is. **How it works** sums up the whole process; **New incident** opens a new
-one.
+Open **Compliance → Incident notifications** in the side menu
+([app.aegister.com/V-Ciso/incidents/](https://app.aegister.com/V-Ciso/incidents/)). The list shows each
+incident with its reference code (for example `ACN-20261012-42`), its legal basis (**Mandatory · art. 25**,
+**Voluntary · art. 26** or **Recorded, not notified**), its **Status**, the **Next deadline**, when it was
+detected and the **Last filing**, with the next step to take. Filter by **All**, **Open**, **Closed**,
+**Overdue**, **Deadline running** or **To complete**, or search a title or code. **How it works** sums up
+the whole process; **New incident** opens a new one.
 
 ## Create a new incident
 
-A new incident takes three steps. **Next** stays disabled until the step is complete; the reason is shown
-beside it.
+A new incident takes three steps: **Facts**, **Significance** and **Notification**. **Next** stays
+disabled until the step is complete; the reason is shown beside it.
 
 If you leave before saving, this browser keeps the new incident for a week, except its files. When you
-come back the console says "Your unsaved incident was restored." and lists the files to attach again.
+come back the Console says "Your unsaved incident was restored." and lists the files to attach again.
 The draft stays in this browser only and is cleared when you sign out.
 
-### Step 1: What happened
+### Step 1: Facts
 
-- **Start from a template** (optional): pick a common case from Aegister's catalogue (the templates are
-  in Italian, like the portal). The template writes the description for you and highlights the parts you fill in: click
-  one, or press Tab, and type. Delete the parts that do not apply.
-- **What happened**: describe what you saw, when, and what is affected, in a few sentences. Aegister drafts
+Under **What happened**:
+- **Template** (optional): pick a common case from Aegister's catalogue (the templates are in Italian,
+  like the portal). The template writes the description for you and highlights the parts you fill in:
+  click one, or press Tab, and type. Delete the parts that do not apply.
+- **Description**: describe what you saw, when, and what is affected, in a few sentences. Aegister drafts
   the ACN form from this text.
 - **Detected at**: when you became aware of the incident, with its **Time zone** (Europe/Rome by default).
-  The legal clock starts here.
-- **When it happened (if known)**: leave it empty when it is not known yet.
-- **Evidence and indicators**: add files (email headers, EDR reports, logs: PDF, Office documents or
-  images, up to 10 MB each) and type the indicators you have, such as a domain, an IP address, a URL, a hash
-  or an email address, then press Enter. Domains, addresses, URLs and hashes are checked against
-  [Threat Intelligence](/documentation/en/threat-intelligence/check-an-ip-domain-or-url) and show their
-  risk level.
+  The notification deadlines run from here.
+- **Occurred at (if known)**: leave it empty when it is not known yet.
 
-### Step 2: Is it significant?
+**Details** (optional) records what you already know, each answered **Yes**, **No** or **Unknown**:
+**Still ongoing**, **Service interrupted** (with the service, **Interrupted at** and **Restored at**,
+empty while it is still down), **People affected**, **Data involved** (None, Internal, Personal,
+Exfiltrated or Unknown), **Unauthorised access to accounts or data**, **Detected through** (Security
+tool alert, Staff report, Report from outside, Authority or CSIRT, Other) and **Containment done**.
+These answers preset the significance criteria in step 2 and fill the matching fields of the filing.
 
-The console shows the significance criteria of ACN determination 379907/2025 for your entity class:
+**Evidence and indicators**: **Add files** (original email as .eml or .msg, EDR reports, logs, PDF,
+Office documents, text, CSV, JSON, images or .zip, up to 10 MB each) and type the indicators you have,
+such as a domain, an IP address, a URL, a hash or an email address, pressing Enter after each one. Free
+mail domains and shared relays are left out. Domains, addresses, URLs and hashes are checked against
+[Threat Intelligence](/documentation/en/threat-intelligence/check-an-ip-domain-or-url) and show their
+risk level.
+
+### Step 2: Significance
+
+The Console shows the significance criteria of ACN determination 379907/2025 for your entity class:
 
 | Code | What it means |
 |---|---|
@@ -56,30 +68,34 @@ The console shows the significance criteria of ACN determination 379907/2025 for
 | **IS-3** | Expected service levels breached (DE.CM-01) |
 | **IS-4** | Unauthorised access to data (essential entities only) |
 
-Answer what you already know with **Yes**, **No** or **Not sure**. The AI reads your description and
-suggests an answer for each criterion with its reason; your answer always wins. If you change the
-description, **Read it again** asks the AI to read the new text.
+Answer each with **Yes**, **No** or **Unknown**. An answer set by your **Details** is tagged **From the
+facts**. The AI reads your description and suggests the open answers with their reason; your answer
+always wins. If you change the description, **Read again** asks the AI to read the new text.
 
 ### Step 3: Notification
 
-The verdict follows from the answers:
+What you can do follows from the answers:
 
 - **At least one criterion is Yes**: it is a significant incident and the notification is mandatory
-  (art. 25 d.lgs. 138/2024). The console shows the dates of the pre-notification, the notification and the
-  final report for this incident. Click **Start the pre-notification**.
-- **No criterion is Yes**: notifying is not mandatory. Choose **Voluntary notification (art. 26)**, with
-  its **ENISA type** (Minaccia Cyber, Quasi incidente or Incidente), then **Open the voluntary
-  notification**; or choose **No notification: keep a record of the incident**, then **Record the
-  incident**.
+  (art. 25 d.lgs. 138/2024). The Console shows the dates of the pre-notification, the notification and
+  the final report. Click **Start**: the incident opens with the pre-notification as a draft. Nothing is
+  sent to ACN.
+- **No Yes, but some answers are Unknown**: the incident is **Not decided yet**, and the 24 hours run from
+  detection, not from the classification. Choose one way on:
+  - **Answer the open criterion now** takes you back to step 2;
+  - **Open the incident and decide later**, then **Open**: the deadline stays on the incident page and
+    the reminders run until every answer is given;
+  - **It is not significant** turns the open answers into **No**.
+- **Every criterion is No**: notifying is not mandatory. Choose **Voluntary notification (art. 26)**,
+  with its **ENISA type** (Minaccia Cyber, Quasi incidente or Incidente), then **Open**; or choose
+  **No notification: keep a record of the incident**, then **Save**.
 
-If a criterion is still **Not sure**, the console warns you: if the answer turns out to be yes, the
-notification becomes mandatory with the 24-hour clock running from detection.
-
-The incident opens and, unless you only recorded it, the AI starts drafting the first filing at once.
+**What happens next** shows the road: the incident opens, and unless you only recorded it, the AI drafts
+the first filing in about ten seconds for you to review and complete.
 
 ## The deadlines
 
-For a mandatory notification the console counts the deadlines of art. 25 from the detection time you
+For a mandatory notification the Console counts the deadlines of art. 25 from the detection time you
 entered:
 
 | Filing | Deadline |
@@ -92,6 +108,15 @@ entered:
 The incident page shows the time left for the next filing, and says when it is overdue. A voluntary
 notification has no legal deadline.
 
+## An incident not decided yet
+
+An incident opened to decide later shows its criteria to clarify at the top of its page, each with
+**Yes**, **No** and **Unknown**. **Transfer to ACN** stays disabled until they are answered ("Answer the
+significance criteria first"). If one turns **Yes**, the incident is significant and the
+pre-notification goes ahead; if all turn **No**,
+the page offers **Not a significant incident**, where you confirm it, choose the voluntary notification
+or keep a record only.
+
 ## The filings and their order
 
 Each filing follows the ACN portal's order:
@@ -103,7 +128,7 @@ Each filing follows the ACN portal's order:
 
 A voluntary case opens directly with the notification. Only one filing is in progress at a time: file it
 before starting the next. Each new filing starts from the last one you sent, so you only add what
-changed. The left column of the incident page lists the filings: the ones sent with their date and
+changed. The **Filings** column of the incident page lists them: the ones sent with their date and
 protocol number, the next ones with **Start the notification**, **Start an interim report** or **Start the
 final report** when they can start.
 
@@ -111,30 +136,31 @@ final report** when they can start.
 
 The filing is shown field by field, section by section, as on the ACN portal (from **C · Descrizione
 dell'incidente** to **N · Relazione finale**, which appears in the final report only). The labels are the
-portal's own Italian ones; with the console in English, an English line under each label explains it.
+portal's own Italian ones; with the Console in English, an English line under each label explains it.
 Values save as you type.
 
-Each field carries a tag:
+Each answered field carries a tag that says where its value comes from:
 
-- **AI draft**: drafted by the AI. Check it.
+- **AI proposal**: drafted by the AI. Check it.
 - **From the incident**: comes from the incident itself, such as the reference code and the detection
   time. Change these in **Incident details**.
-- **You**: your answer.
-- **Needs you**: a required answer only you can give.
+- **Manual**: typed by a person.
+
+A required field still empty is tagged **To complete**.
 
 ### AI drafting
 
 When a filing starts, the AI drafts every field it can know from the incident, in parts: **Facts**
 (services, impact, evidence, indicators), **Classification** (ACN taxonomy, IS codes, MITRE ATT&CK),
-**Containment** (actions taken and planned), **Form text** (sections C and E in Italian) and, for the
-final report, the final report's texts. It runs in the background: you can keep working, and a value you
-type is never overwritten. When the description says nothing about a field, the AI leaves it empty
-rather than guess. **Draft again with AI** runs it again.
+**Containment** (actions taken and planned), **Form text** (the description and the impact, in Italian)
+and, for the final report, the **Final report** texts. It runs in the background: you can keep working,
+and a value you type is never overwritten. When the description says nothing about a field, the AI
+leaves it empty rather than guess. **Draft with AI**, or **Draft again with AI** once it has run,
+runs it on demand.
 
 ### Readiness checks
 
-The **Before you transfer** panel, on the right, lists what the filing still needs, and a click takes you
-to the field:
+The **Before you transfer** panel lists what the filing still needs, and a click takes you to the field:
 
 - the required answers still empty;
 - the rules of the ACN taxonomy for this filing (for example at least one value, or one value for each
@@ -147,16 +173,16 @@ When nothing is missing, the panel says **Ready for the portal**.
 
 ## Transfer the filing to the ACN portal
 
-Click **Transfer to ACN**. The window explains each step with a short animation:
+Click **Transfer to ACN**. The window has three steps: **Bookmark**, **Copy and paste** and **Mark as
+filed**. **Show how it works** plays a short animation of each.
 
-1. **Install once:** drag the **Aegister → ACN** button to your browser's bookmarks bar. If you
-   cannot see the bar, **Can’t see your bookmarks bar?** shows how to open it in your browser.
-2. **Copy the filing:** click **Copy for ACN**. The whole filing goes to the clipboard as one block of
-   text.
-3. **Open the portal and click the bookmark:** click **Open the ACN portal**, sign in, and open the NIS
-   report form (Apri segnalazione CSIRT → NIS → Nuova segnalazione; for a later filing, integrate the
-   report already sent). Click **Aegister → ACN** in the bookmarks bar: a small panel opens on the portal.
-   Press ⌘V or Ctrl+V there.
+1. **Bookmark** (once per browser): drag the **Aegister → ACN** button to your browser's bookmarks bar,
+   then click **Done**. If you cannot see the bar, **The bookmarks bar is not visible?** shows how to
+   open it in your browser. The portal and the bookmark work in a computer browser.
+2. **Copy and paste**: click **Copy**. The whole filing goes to the clipboard as one block of text. Click
+   **Open portal**, sign in, and open Segnalazione CSIRT → NIS → Nuova segnalazione (for a later filing,
+   integrate the report already sent). Click **Aegister → ACN** in the bookmarks bar: a small panel opens
+   on the portal. Paste there with ⌘V or Ctrl+V, then click **Next** in the Console.
 
 The bookmark types the filing into the portal's fields. The fields it filled are outlined in blue, and
 the panel lists anything left for you to complete by hand.
@@ -168,38 +194,44 @@ Check the form on the portal, then press **Invia segnalazione** yourself.
 
 ## Mark the filing as sent
 
-Back in the console, click **Mark as filed…** (in the transfer window). Enter when you sent it on the ACN
-portal and the **CSIRT protocol number** the portal showed after sending: it ties the next filings to this
-one. Click **Mark as filed**.
+The third step of the window, **Mark as filed**, asks when you sent the filing (**Sent on the ACN portal
+at**) and the **CSIRT protocol number** the portal showed after sending: it ties the next filings to this
+one. Click **Mark filed**.
 
 The filing then locks and becomes read only. Corrections go into the next filing, as on the portal. Once
-a filing has been sent, the detection time can no longer be changed.
+a filing has been sent, the detection time, the time zone and the kind of notification can no longer be
+changed.
 
 ## Close the incident
 
 When the incident is handled, click **Close incident** at the top of its page and enter when it was
-handled (between detection and now). A closed incident shows **Closed on** with the date, takes no new
-filings and its deadline reminders stop. **Reopen** brings back its deadlines and filings.
+handled (**Incident handled on**, between detection and now). Reminders and new filings stop. **Reopen**
+brings back its deadlines and filings. An incident that is only recorded shows **Close the case** as its
+next step in the list.
 
 ## Exports and other views
 
-- **Export → PDF report** or **JSON**: the filing on screen, in the portal's order with the portal's
-  labels, to keep on file or share internally.
-- **Incident details**: the description, the times and the significance answers.
+- **Export → PDF report** or **JSON export**: the filing on screen, in the portal's order with the
+  portal's labels, to keep on file or share internally.
+- **Details**: the description, the times, the facts and the significance answers.
 - **Evidence**: the files attached to the incident; **Add file** adds more.
-- **History**: when the incident was recorded and detected, when each filing started and was sent.
+- **History**: everything that happened to the incident, newest day first: when it was recorded, its
+  details changed, each filing started, its answers changed, the AI drafted, each filing was sent,
+  evidence added or removed, and when it was closed or reopened, with who did it.
 
-An incident that was never sent to ACN can be removed with **Delete incident**; its drafts and evidence
-are deleted too.
+While nothing has been sent to ACN, **More actions → Delete incident** removes the incident; its drafts and
+evidence are deleted too.
 
 ## Through the API
 
-The filings are also available through the API, under **ACN Filings** in the API Reference tab:
+Incidents, their history and their filings are also available through the API, in the API Reference
+tab: [list the incidents](/api-reference/v-ciso/list-incidents), open one with its facts, read its
+[history](/api-reference/v-ciso/get-incident-history), and under **ACN Filings**
 [list the filings of an incident](/api-reference/v-ciso/list-incident-filings), start one, read and
 update it, mark it as sent and export it. AI drafting and the transfer to the ACN portal are done
-in the console.
+in the Console.
 
 <Note>
-The console counts the deadlines as described above and drafts the texts; it does not replace your
+The Console counts the deadlines as described above and drafts the texts; it does not replace your
 assessment. The ACN guide to incident notification is linked from **How it works**.
 </Note>

@@ -1,6 +1,6 @@
 ---
 title: "Elenca versioni dei documenti per un artefatto"
 sidebarTitle: "Elenca versioni"
-description: "Restituisce tutte le versioni archiviate dei documenti caricati per uno specifico artefatto (controllo/domanda) all'interno di un workflow."
+description: "Elenca le versioni archiviate dei file caricati per un artefatto (un controllo, una domanda o un documento) di un workflow, con `total`: le evidenze di un controllo, oppure le versioni caricate e generate di un documento. Visualizzatori, Responsabili della sicurezza e Proprietari dell'organizzazione con la licenza del framework (NIS 2 o ISO 27001; per i flussi di documenti, task e report basta una delle due); altrimenti 403."
 openapi: get /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/documents/{artifactid}/versions
 ---

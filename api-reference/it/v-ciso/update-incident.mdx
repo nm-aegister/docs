@@ -1,6 +1,6 @@
 ---
 title: "Aggiorna incidente"
 sidebarTitle: "Aggiorna incidente"
-description: "Aggiorna parzialmente una notifica di incidente."
+description: "Modifica una parte di un incidente: descrizione, orari, risposte di significatività, indicatori, `facts`, oppure `closed_at` per chiuderlo (`null` lo riapre), come fanno **Chiudi incidente** e **Riapri**. Ora di rilevamento, riferimenti e base giuridica passano nella segnalazione in corso, e i nuovi `facts` ne compilano i campi corrispondenti. Dopo l'invio di una segnalazione ad ACN, modificare `detected_at`, `timezone` o `notification_type` risponde 400. Responsabile della sicurezza o Proprietario dell'organizzazione con la licenza Notifica degli incidenti NIS2, altrimenti 403."
 openapi: patch /api/v1/v-ciso/incidents/{organizationid}/{incidentid}
 ---

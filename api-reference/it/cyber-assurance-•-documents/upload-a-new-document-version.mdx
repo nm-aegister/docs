@@ -1,6 +1,6 @@
 ---
 title: "Carica una nuova versione del documento"
 sidebarTitle: "Carica versione"
-description: "Carica un file di evidenza come JSON in base64: PDF, Word, Excel, immagine o video, al massimo 10 MB. Il path restituito è quello da allegare come evidence nella risposta a un controllo o a un'attività. Effettua la deduplicazione tramite checksum SHA256: se lo stesso contenuto esiste già per questo artefatto, restituisce la versione esistente (200) invece di crearne una nuova (201). Rimuove le versioni più vecchie oltre le 10 per artefatto."
+description: "Carica un file di evidenza come JSON in base64: PDF, Word, Excel, immagine o video, al massimo 10 MB (un altro tipo risponde 400, un file più grande 413). Il path restituito è quello da allegare come evidence nella risposta a un controllo o a un task. Effettua la deduplicazione tramite checksum SHA256: se lo stesso contenuto esiste già per questo artefatto, restituisce la versione esistente (200) invece di crearne una nuova (201). Conserva le ultime 10 versioni per artefatto. Responsabile della sicurezza o Proprietario dell'organizzazione con la licenza del framework (NIS 2 o ISO 27001; per i flussi di documenti, task e report basta una delle due); altrimenti 403."
 openapi: post /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/documents/{artifactid}/versions
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Dissocia un workflow da un'organizzazione"
 sidebarTitle: "Dissocia workflow"
-description: "Termina un framework (workflow) per un'organizzazione, l'operazione inversa dell'associazione, come disattivarlo nella scheda Conformità dell'organizzazione. Le sue valutazioni e le evidenze vengono nascoste, non eliminate: associando di nuovo il framework tornano. Per eliminare le valutazioni definitivamente usa «Elimina le valutazioni del workflow»."
+description: "Disattiva un framework (workflow) per un'organizzazione, l'operazione inversa dell'associazione, come disattivarlo nella scheda Conformità dell'organizzazione. Le sue valutazioni e le evidenze vengono nascoste, non eliminate: associando di nuovo il framework tornano. Per eliminare le valutazioni definitivamente usa «Elimina le valutazioni del workflow». Responsabile della sicurezza o Proprietario dell'organizzazione con la licenza del framework; altrimenti 403, 404 se non è associato."
 openapi: delete /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}
 ---

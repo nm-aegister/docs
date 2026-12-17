@@ -1,6 +1,6 @@
 ---
 title: "Get one CSIRT bulletin"
 sidebarTitle: "Get bulletin"
-description: "Read one bulletin as the side panel of the CSIRT bulletins page shows it: in short, whether it affects your systems, what to do, and the details. Reading it with this call does not record that anyone opened it: see “Record that a bulletin was opened”. Answers 404 when the organization lacks the CSIRT bulletins or V-CISO licence. Every member can read it."
+description: "Read one bulletin as the side panel of the CSIRT bulletins page shows it: in short, whether it affects your systems, what to do, and the details. Reading it with this call does not record that anyone read it: see “Record that a CSIRT bulletin was opened”. Viewers, Security Officers and Owners of the organization can read it; 404 when the bulletin does not exist or the organization lacks the CSIRT bulletins or NIS 2 licence."
 openapi: get /api/v1/v-ciso/organizations/{organizationid}/csirt-bulletins/{bulletinid}
 ---

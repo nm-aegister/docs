@@ -1,6 +1,6 @@
 ---
 title: "List workflow evaluations"
 sidebarTitle: "List evaluations"
-description: "List the saved evaluation results for a framework (workflow) on an organization, the scored snapshots behind the Cyber Posture dashboard. Use ?latest=N for the N most recent."
+description: "List the saved evaluations of a framework (workflow) on an organization: the scored snapshots behind Cyber Posture, one for each time an answer was saved. Narrow it with `latest=N` (the N most recent), `id` (that evaluation only), `step` (one task or step, repeatable), `question` (one control's answer in every evaluation, as its History shows), `summary` (scores without the per-question answers) or `metadata` (only each evaluation's step and who saved it). Viewers, Security Officers and Owners of the organization; 403 when the organization lacks the framework's licence (NIS 2 or ISO 27001), 404 when it does not exist."
 openapi: get /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/evaluations
 ---

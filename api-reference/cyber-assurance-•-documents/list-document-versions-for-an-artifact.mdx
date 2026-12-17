@@ -1,6 +1,6 @@
 ---
 title: "List document versions for an artifact"
 sidebarTitle: "List versions"
-description: "Returns all stored versions of documents uploaded for a specific artifact (control/question) within a workflow."
+description: "List the stored versions of the files uploaded for one artifact (a control, a question or a document) of a workflow, with `total`: the evidence of a control, or the uploaded and generated versions of a document. Viewers, Security Officers and Owners of the organization with the framework's licence (NIS 2 or ISO 27001; for the documents, tasks and report flows any one of them); 403 otherwise."
 openapi: get /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/documents/{artifactid}/versions
 ---

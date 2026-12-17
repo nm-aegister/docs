@@ -1,6 +1,6 @@
 ---
 title: "Disassociate workflow from organization"
 sidebarTitle: "Disassociate workflow"
-description: "End a framework (workflow) for an organization, the reverse of associating it, like switching it off in the organization's Compliance tab. Its evaluations and evidence are hidden, not deleted: associating the framework again brings them back. To delete the evaluations for good, use “Delete workflow evaluations”."
+description: "Switch a framework (workflow) off for an organization, the reverse of associating it, like switching it off in the organization's Compliance tab. Its evaluations and evidence are hidden, not deleted: associating the framework again brings them back. To delete the evaluations for good, use “Delete workflow evaluations”. Security Officer or Owner of the organization with the framework's licence; 403 otherwise, 404 when it is not associated."
 openapi: delete /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}
 ---

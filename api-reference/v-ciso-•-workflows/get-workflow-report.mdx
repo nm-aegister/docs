@@ -1,6 +1,6 @@
 ---
 title: "Get workflow report"
 sidebarTitle: "Workflow report"
-description: "Get the compliance report for a framework (workflow) on an organization: the assessment summary you can download from the Cyber Posture (V-CISO) module."
+description: "Generate a report from a workflow: the Cyber Posture report that the **Report** icon of the Cyber Posture page downloads, or a document of the Documents tab (`artifactId`, `format`). `lan` sets the language (en or it). Viewers, Security Officers and Owners of the organization with the framework's licence (NIS 2 or ISO 27001; for the documents, tasks and report flows any one of them); 403 otherwise, 404 when the workflow is not switched on for the organization."
 openapi: get /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/report
 ---

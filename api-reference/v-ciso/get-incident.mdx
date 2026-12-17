@@ -1,6 +1,6 @@
 ---
 title: "Get incident"
 sidebarTitle: "Get incident"
-description: "Retrieve a single incident notification by ID."
+description: "Read one incident with its filings, deadlines, significance answers, `facts` and `undecided` (a mandatory case still waiting for a significance answer). Security Officer or Owner of the organization with the NIS2 Incident Notification licence, else 403; 404 when the incident is not in that organization."
 openapi: get /api/v1/v-ciso/incidents/{organizationid}/{incidentid}
 ---

@@ -1,26 +1,30 @@
 ---
 title: "CSIRT bulletins: vulnerability alerts checked against your systems"
 sidebarTitle: "CSIRT bulletins"
-description: "How the Cyber Console checks every CSIRT Italia vulnerability bulletin against your V-CISO hardware and software inventories, what the CSIRT bulletins page shows, and who is told."
+description: "How the Cyber Console checks every CSIRT Italia vulnerability bulletin against your NIS 2 hardware and software inventories three times a day, what the CSIRT bulletins page shows, and who is told."
 ---
 
 CSIRT Italia, ACN's national CSIRT, publishes a few vulnerability bulletins every day. NIS 2 asks you
-to receive and analyse them (measure I-2.2.4). **CSIRT bulletins** does that work for you: every
-morning it checks each new bulletin against the hardware and software inventories you keep in
-V-CISO, so you see first the bulletins that concern your systems, with what to do. There is no agent
-to install.
+to receive and analyse them (measure 2.2.4). **CSIRT bulletins** does that work for you: three times a
+day it checks each new bulletin against the hardware and software inventories you keep in V-CISO, so
+you see first the bulletins about your systems, with what to do. There is no agent to install.
 
-**What you need:** the **CSIRT bulletins** licence and the **V-CISO** licence on your organization.
-CSIRT bulletins reads the inventories kept in V-CISO, so it needs both. Every member of the
-organization can open the page.
+**What you need:** the **CSIRT bulletins** licence and the **NIS 2** licence on your organization.
+CSIRT bulletins reads the inventories kept in the NIS 2 framework, so it needs both. Without them the
+page reads "A license is missing", and Owners and Security Officers see **See the service**. Every
+member of the organization can open the page.
+
+While the licence is live, CSIRT bulletins answers NIS 2 control 2.2.4 (1) as implemented in
+**Cyber Posture**, credited to the service.
 
 ## How it works
 
 1. **CSIRT Italia publishes** its alerts on new vulnerabilities.
-2. **We check every morning** against your two NIS 2 inventories: the **hardware inventory** and the
-   **software inventory** tasks on **vCISO → Cyber Posture → Tasks**.
-3. **Matches come first.** A bulletin that names a product you listed is marked, with the systems it
-   hits.
+2. **Three checks a day**, at 08:00, 12:00 and 17:00 (Italian time), against your two NIS 2
+   inventories: the **hardware inventory** and the **software inventory** tasks on
+   **Compliance → Cyber Posture → Tasks**.
+3. **Your systems come first.** A bulletin that names a product you listed is marked, with the
+   systems it concerns.
 4. **You open it and act.** Read what to do and apply the fix. Opening it is your record of reading
    it.
 
@@ -32,31 +36,38 @@ The check sends no details that could identify you. Each inventory row is compar
 text alone (name, kind, supplier and notes), without your organization, asset ids, locations or
 criticality. Addresses, links and internal host names are removed from the notes.
 
-The first check runs the morning after the licence starts and covers the bulletins of the year
-before it. After that, a change to an inventory checks the whole year again.
+The first check runs at the next of 08:00, 12:00 and 17:00 after the licence starts, and covers the
+bulletins published since 12 months before the licence. After that, a change to an inventory checks
+them all again.
 
 ## The page
 
-Open **vCISO → CSIRT bulletins**, and pick the organization if you belong to more than one.
+Open **Compliance → CSIRT bulletins**, and pick the organization if you belong to more than one.
+**How it works**, in the page header, shows the steps above.
 
-- **Next step first.** The top of the page names the bulletins about your systems that nobody has
-  opened yet, and suggests one to start with, saying how many of your systems it names and whether
-  it is already exploited. **How it works** shows the steps above.
-- **Your inventories.** Each inventory shows how many devices or products it lists and when it last
-  changed. One older than 6 months is marked: **Update it** opens the task, so the check sees what
-  you run now. With both inventories empty, nothing can match.
-- **Bulletins and your systems.** Either **Every system**, with the systems a bulletin names lit,
-  or **Bulletin to system**, which links each bulletin to the systems it hits. Pick a lit system to
-  list only its bulletins. The page remembers your choice.
-- **Every bulletin.** Every bulletin since a year before your licence started, newest first. Each row
-  shows when it was published, its title, severity, whether it is exploited, the systems it names
-  (or **Not in your inventory**), whether it was opened, and **Open on ACN**. Search a product,
-  vendor or title, filter by vendor, kind of product, **About your systems** or **Exploited**, and
-  sort by **Newest first**, **Your systems first** or **Most severe first**. The filters, sort and
-  page stay in the address, so a link opens the same view.
+- **Next step first.** The first card names the next bulletin about your systems that nobody has
+  read (**Unread**), with **Open the bulletin** and the date to read it by. When every one is read
+  it says **All read**, with the last and the next check.
+- **Targets.** The NIS 2 targets, each measured: **Bulletins opened** (every bulletin about your
+  systems), **Opened on time** (within 2 working days, 24 hours if the vulnerability is exploited),
+  **Inventory** (changed in the last 6 months; it opens the inventory task) and **Alert recipients**
+  (at least one person told). Together they are your evidence for NIS 2 control 2.2.4 (1).
+- **Bulletins checked.** How many bulletins were checked, how many systems your inventories list,
+  how many of them a bulletin names, how many bulletins are about your systems, still being checked
+  or exploited. **Show systems and bulletins** jumps to the map below.
+- **Your systems.** **By system** shows each system with its bulletins, **By bulletin** links each
+  bulletin to the systems it concerns. The colours say whether a bulletin is **Not opened** or
+  **Opened**, **Possibly affected** (the match is not certain) or **Fixed by the vendor**.
+  Select a system to list only its bulletins; **Show all** brings the rest back.
+- **All bulletins.** Every bulletin since 12 months before your licence started, newest first. The
+  columns are **Bulletin**, **Severity**, **Published**, **Your systems** (or **No match**),
+  **Opened** and **ACN page**, with **Open on ACN** on each row. Show **All**, those **About your
+  systems** or those **Exploited**; search a product, vendor or title; filter each column (published
+  dates, **Kind of product**, severity, your systems, opened or not) and click a column header to
+  sort by it.
 
-A bulletin with no match can still concern you: if you use the product it names, follow its steps
-and add the product to your software inventory.
+A bulletin outside the inventory can concern a system not yet registered: if you use the product it
+names, follow its steps and add the product to your software inventory.
 
 ## One bulletin
 
@@ -69,7 +80,7 @@ Click a bulletin to open it in a side panel:
 - **What to do:** the steps, as the bulletin gives them. **Open the bulletin on ACN** opens the
   original.
 - **Details:** the vulnerabilities (CVEs, and which are exploited), the kinds of vulnerability, the
-  affected and fixed versions, whether a patch is available, and who opened it.
+  affected and fixed versions, whether a patch is available, and **Opened by**.
 
 **Opening the panel, or the ACN page, records that you read it**, with your name and the time. The
 first time anyone in the organization opens a bulletin is when the organization received it. That
@@ -77,15 +88,16 @@ record is your NIS 2 evidence.
 
 ## Who is told
 
-Emails and bell notifications are off until each person switches them on:
+Emails and bell notifications are off until they are switched on for a person:
 
-- **Email:** a bulletin that concerns one of your systems, with what to do. It covers the bulletins
-  of the last 30 days that match your inventories and were not emailed to your organization before.
-  It is written in the organization's communication language.
-- **Bell:** how many bulletins about your systems nobody has opened yet, until someone opens them.
+- **Email:** bulletins about your systems, with what to do. It covers the bulletins of the last 30
+  days that match your inventories and were not emailed to your organization before. It is written
+  in the organization's communication language.
+- **Bell:** the bulletins about your systems, until someone reads them.
 
 Each person switches these on for themselves in **Profile → Notifications**. An Owner sets them for
-every member in **Organizations → your organization → Members**. See
+the other members on the organization's **Alerts** tab (**Administration → Organizations →** your
+organization **→ Alerts**). See
 [choosing who receives alerts](/documentation/en/cloud-defender/alerts-and-reports#choosing-who-receives-alerts).
 
 ## From the API

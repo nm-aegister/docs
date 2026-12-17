@@ -1,6 +1,6 @@
 ---
 title: "Recupera il report del workflow"
 sidebarTitle: "Report del workflow"
-description: "Recupera il report di conformità per un framework (workflow) di un'organizzazione: il riepilogo della valutazione scaricabile dal modulo Cyber Posture (V-CISO)."
+description: "Genera un report da un workflow: il report di Postura Cyber che scarica l'icona **Report** della pagina Postura Cyber, oppure un documento della scheda Documenti (`artifactId`, `format`). `lan` sceglie la lingua (en o it). Visualizzatori, Responsabili della sicurezza e Proprietari dell'organizzazione con la licenza del framework (NIS 2 o ISO 27001; per i flussi di documenti, task e report basta una delle due); altrimenti 403, 404 se il workflow non è attivo per l'organizzazione."
 openapi: get /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/report
 ---

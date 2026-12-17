@@ -1,6 +1,6 @@
 ---
 title: "Scarica una versione del documento"
 sidebarTitle: "Scarica una versione del documento"
-description: "Restituisce il contenuto del file come risposta JSON codificata in base64."
+description: "Scarica una versione archiviata del file di un artefatto, come `content` in base64 con il nome del file e il tipo di contenuto. Visualizzatori, Responsabili della sicurezza e Proprietari dell'organizzazione con la licenza del framework (NIS 2 o ISO 27001; per i flussi di documenti, task e report basta una delle due); altrimenti 403, 404 se la versione non esiste."
 openapi: get /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/documents/{artifactid}/versions/{versionid}/download
 ---

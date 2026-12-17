@@ -1,6 +1,6 @@
 ---
 title: "Download incident attachment"
 sidebarTitle: "Download incident attachment"
-description: "Download an incident attachment as base64-encoded content."
+description: "Download a file attached to an incident, as base64 `content` with its name and `content_type`. Security Officer or Owner of the organization with the NIS2 Incident Notification licence, else 403; 404 when the file is missing."
 openapi: get /api/v1/v-ciso/incidents/{organizationid}/{incidentid}/attachments/{attachmentid}/download
 ---

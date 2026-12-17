@@ -1,0 +1,6 @@
+---
+title: "Get the history of an incident"
+sidebarTitle: "Incident history"
+description: "Read what happened on an incident, as its **History** shows it: the latest 200 events, newest day first and oldest first within a day, plus `total`. Each event has its `type` (opened, details_changed, closed, reopened, filing_started, fields_changed, ai_draft, filed, evidence_added, evidence_removed), when it happened in the incident's time zone, who did it (Aegister staff read as “Aegister”), the filing it concerns and a short detail; saves of one filing by one person within 30 minutes count as one change. Security Officer or Owner of the organization with the NIS2 Incident Notification licence, else 403; 404 when the incident is not in that organization."
+openapi: get /api/v1/v-ciso/incidents/{organizationid}/{incidentid}/history
+---

@@ -1,6 +1,6 @@
 ---
 title: "Elenca le valutazioni del workflow"
 sidebarTitle: "Elenca valutazioni"
-description: "Elenca i risultati delle valutazioni salvate per un framework (workflow) di un'organizzazione, gli snapshot con punteggio alla base della dashboard Cyber Posture. Usa ?latest=N per le N più recenti."
+description: "Elenca le valutazioni salvate di un framework (workflow) di un'organizzazione: gli snapshot con punteggio alla base di Postura Cyber, uno per ogni salvataggio di una risposta. Restringi con `latest=N` (le N più recenti), `id` (solo quella valutazione), `step` (un task o passo, ripetibile), `question` (la risposta di un controllo in ogni valutazione, come la mostra la sua Cronologia), `summary` (i punteggi senza le singole risposte) o `metadata` (solo il passo di ogni valutazione e chi l'ha salvata). Visualizzatori, Responsabili della sicurezza e Proprietari dell'organizzazione; 403 se all'organizzazione manca la licenza del framework (NIS 2 o ISO 27001), 404 se non esiste."
 openapi: get /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/evaluations
 ---

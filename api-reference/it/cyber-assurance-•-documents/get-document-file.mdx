@@ -1,0 +1,6 @@
+---
+title: "Leggi un documento V-CISO come file"
+sidebarTitle: "Documento come file"
+description: "Ottieni un documento della scheda Documenti di Postura Cyber come file, come fanno il download e l'anteprima della Console: generato ora dalle risposte attuali (`source=current`, il default), l'ultimo file approvato (`source=approved`) o una versione archiviata (`version`), in PDF o Word (`format=pdf|docx`), in italiano o inglese (`lan`). Con `download=1`, un Responsabile della sicurezza o un Proprietario salva anche la copia generata tra le versioni del documento (il suo id nell'header `X-Document-Version`). La risposta ha un ETag, così un documento invariato torna come 304; al massimo 30 generazioni al minuto (429). Visualizzatori, Responsabili della sicurezza e Proprietari dell'organizzazione con una licenza di framework (NIS 2 o ISO 27001), altrimenti 403; 404 con `code` `not_found`, `no_data` (i task da cui nasce sono ancora vuoti, elencati in `missing_tasks`), `no_file` o `no_approved`; 502 o 504 quando il generatore non risponde."
+openapi: get /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/documents/{artifactid}/file
+---

@@ -1,6 +1,6 @@
 ---
 title: "Recupera incidente"
 sidebarTitle: "Recupera incidente"
-description: "Recupera una singola notifica di incidente tramite ID."
+description: "Legge un incidente con le sue segnalazioni, scadenze, risposte di significatività, `facts` e `undecided` (un caso obbligatorio che attende ancora una risposta di significatività). Responsabile della sicurezza o Proprietario dell'organizzazione con la licenza Notifica degli incidenti NIS2, altrimenti 403; 404 se l'incidente non è di quell'organizzazione."
 openapi: get /api/v1/v-ciso/incidents/{organizationid}/{incidentid}
 ---

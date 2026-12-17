@@ -1,6 +1,6 @@
 ---
 title: "Scarica allegato dell'incidente"
 sidebarTitle: "Scarica allegato dell'incidente"
-description: "Scarica un allegato dell'incidente come contenuto codificato in base64."
+description: "Scarica un file allegato a un incidente, come `content` in base64 con il nome e il `content_type`. Responsabile della sicurezza o Proprietario dell'organizzazione con la licenza Notifica degli incidenti NIS2, altrimenti 403; 404 se il file manca."
 openapi: get /api/v1/v-ciso/incidents/{organizationid}/{incidentid}/attachments/{attachmentid}/download
 ---

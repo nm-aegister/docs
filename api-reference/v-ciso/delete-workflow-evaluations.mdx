@@ -1,6 +1,6 @@
 ---
 title: "Delete workflow evaluations"
 sidebarTitle: "Delete evaluations"
-description: "Delete all saved evaluation results for a framework (workflow) on an organization. Hard delete: removes the scored history shown in the Cyber Posture dashboard."
+description: "Permanently delete every saved evaluation of a framework (workflow) on an organization and reset its Cyber Posture scores. This cannot be undone; to stop following a framework while keeping its evaluations, switch it off on the organization's Compliance tab instead. Security Officer or Owner of the organization; 403 without the framework's licence (NIS 2 or ISO 27001) or edit access, 404 when the organization does not exist."
 openapi: delete /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/evaluations
 ---

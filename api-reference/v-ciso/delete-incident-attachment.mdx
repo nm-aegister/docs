@@ -1,6 +1,6 @@
 ---
 title: "Delete incident attachment"
 sidebarTitle: "Delete incident attachment"
-description: "Permanently delete a file attached to an incident. Requires the edit role."
+description: "Permanently delete a file attached to an incident; the incident's history records it. Security Officer or Owner of the organization with the NIS2 Incident Notification licence, else 403; 404 when the file is not on that incident."
 openapi: delete /api/v1/v-ciso/incidents/{organizationid}/{incidentid}/attachments/{attachmentid}
 ---

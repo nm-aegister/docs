@@ -1,6 +1,6 @@
 ---
 title: "Download a document version"
 sidebarTitle: "Download a document version"
-description: "Returns the file content as a base64-encoded JSON response."
+description: "Download one stored version of an artifact's file, as base64 `content` with its file name and content type. Viewers, Security Officers and Owners of the organization with the framework's licence (NIS 2 or ISO 27001; for the documents, tasks and report flows any one of them); 403 otherwise, 404 when the version does not exist."
 openapi: get /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/documents/{artifactid}/versions/{versionid}/download
 ---

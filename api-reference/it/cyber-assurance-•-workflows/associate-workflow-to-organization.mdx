@@ -1,6 +1,6 @@
 ---
 title: "Associa un workflow a un'organizzazione"
 sidebarTitle: "Associa workflow"
-description: "Abilita un framework di conformità (workflow) per un'organizzazione, per esempio NIS 2 o ISO 27001:2023: dopo l'associazione i suoi controlli, attività e documenti sono disponibili per la valutazione. Equivale ad attivare il framework nella scheda Conformità dell'organizzazione, o a dichiararlo in `data.compliance_frameworks` con «Aggiorna organizzazione». Un framework associato in passato torna con le sue valutazioni. Ottieni l'id del workflow dall'elenco dei workflow disponibili."
+description: "Attiva un framework di conformità (workflow) per un'organizzazione, per esempio NIS 2 o ISO 27001:2023: dopo l'associazione i suoi controlli, task e documenti compaiono in Postura Cyber. Equivale ad attivare il framework nella scheda Conformità dell'organizzazione, o a dichiararlo in `compliance_frameworks` con «Aggiorna organizzazione». Un framework associato in passato torna con le sue valutazioni. Responsabile della sicurezza o Proprietario dell'organizzazione, che deve avere la licenza del framework (NIS 2 o ISO 27001): altrimenti 403, 409 se è già associato. Ottieni l'id del workflow dall'elenco dei workflow disponibili."
 openapi: post /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}
 ---

@@ -1,0 +1,6 @@
+---
+title: "Leggi la cronologia di un incidente"
+sidebarTitle: "Cronologia incidente"
+description: "Legge cosa è successo a un incidente, come lo mostra la sua **Cronologia**: gli ultimi 200 eventi, dal giorno più recente e dal più vecchio all'interno di un giorno, più `total`. Ogni evento ha il suo `type` (opened, details_changed, closed, reopened, filing_started, fields_changed, ai_draft, filed, evidence_added, evidence_removed), quando è successo nel fuso orario dell'incidente, chi l'ha fatto (il personale Aegister compare come “Aegister”), la segnalazione a cui si riferisce e un breve dettaglio; i salvataggi di una segnalazione da parte di una persona entro 30 minuti contano come una sola modifica. Responsabile della sicurezza o Proprietario dell'organizzazione con la licenza Notifica degli incidenti NIS2, altrimenti 403; 404 se l'incidente non è di quell'organizzazione."
+openapi: get /api/v1/v-ciso/incidents/{organizationid}/{incidentid}/history
+---

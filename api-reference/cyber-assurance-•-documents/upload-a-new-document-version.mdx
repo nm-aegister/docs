@@ -1,6 +1,6 @@
 ---
 title: "Upload a new document version"
 sidebarTitle: "Upload version"
-description: "Upload an evidence file as base64 JSON: PDF, Word, Excel, image or video, at most 10 MB. The returned path is what you attach as a control or task answer's evidence. Deduplicates by SHA256 checksum: if the same content already exists for this artifact, returns the existing version (200) instead of creating a new one (201). Trims old versions beyond 10 per artifact."
+description: "Upload an evidence file as base64 JSON: PDF, Word, Excel, image or video, at most 10 MB (another type answers 400, a larger file 413). The returned path is what you attach as a control or task answer's evidence. Deduplicates by SHA256 checksum: if the same content already exists for this artifact, returns the existing version (200) instead of creating a new one (201). Keeps the latest 10 versions per artifact. Security Officer or Owner of the organization with the framework's licence (NIS 2 or ISO 27001; for the documents, tasks and report flows any one of them); 403 otherwise."
 openapi: post /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/documents/{artifactid}/versions
 ---

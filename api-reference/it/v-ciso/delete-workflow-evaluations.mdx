@@ -1,6 +1,6 @@
 ---
 title: "Elimina le valutazioni del workflow"
 sidebarTitle: "Elimina valutazioni"
-description: "Elimina tutti i risultati delle valutazioni salvate per un framework (workflow) di un'organizzazione. Eliminazione definitiva: rimuove lo storico con punteggio mostrato nella dashboard Cyber Posture."
+description: "Elimina definitivamente tutte le valutazioni salvate di un framework (workflow) di un'organizzazione e azzera i suoi punteggi in Postura Cyber. Non si può annullare; per smettere di seguire un framework conservando le valutazioni, disattivalo invece nella scheda Conformità dell'organizzazione. Responsabile della sicurezza o Proprietario dell'organizzazione; 403 senza la licenza del framework (NIS 2 o ISO 27001) o senza accesso in modifica, 404 se l'organizzazione non esiste."
 openapi: delete /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/evaluations
 ---

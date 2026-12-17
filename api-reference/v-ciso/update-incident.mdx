@@ -1,6 +1,6 @@
 ---
 title: "Update incident"
 sidebarTitle: "Update incident"
-description: "Partially update an incident notification."
+description: "Change part of an incident: the description, times, significance answers, indicators, `facts`, or `closed_at` to close it (`null` reopens it), as **Close incident** and **Reopen** do. The detection time, references and legal basis flow into the filing in progress, and new `facts` fill its matching fields. Once a filing has been sent to ACN, changing `detected_at`, `timezone` or `notification_type` answers 400. Security Officer or Owner of the organization with the NIS2 Incident Notification licence, else 403."
 openapi: patch /api/v1/v-ciso/incidents/{organizationid}/{incidentid}
 ---

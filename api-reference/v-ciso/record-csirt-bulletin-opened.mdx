@@ -1,6 +1,6 @@
 ---
 title: "Record that a CSIRT bulletin was opened"
 sidebarTitle: "Record bulletin opened"
-description: "Record, in your name, that you opened a bulletin: on your own page (`via: page`, the default) or on ACN's site (`via: source_link`). The console records this when a member opens a bulletin, and the first record is when the organization received it, kept as NIS 2 evidence. Call it only when a person has actually read the bulletin. Every member can call it."
+description: "Record, in your name, that you read a bulletin: on the CSIRT bulletins page (`via: page`, the default) or on ACN's site (`via: source_link`); another `via` answers 400. The Console records this when someone opens a bulletin, and the first record is when the organization received it, kept as NIS 2 evidence and counted in the page's targets. Call it only when a person has actually read the bulletin. Viewers, Security Officers and Owners of the organization; 404 when the organization lacks the CSIRT bulletins or NIS 2 licence."
 openapi: post /api/v1/v-ciso/organizations/{organizationid}/csirt-bulletins/{bulletinid}/open
 ---

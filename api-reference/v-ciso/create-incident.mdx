@@ -1,6 +1,6 @@
 ---
 title: "Create incident"
 sidebarTitle: "Create incident"
-description: "Create a new incident notification for an organization. Requires the organization's NIS 2 incident notification licence and the Security Officer or Owner role."
+description: "Open an incident, as **New incident** does in **Compliance → Incident notifications**: it creates the case and its first filing, the pre-notification of a mandatory case or the notification of a voluntary one (`notification_type`: `MANDATORY` by default, `VOLUNTARY` with `enisa_type`, or `NONE` to keep a record only). Send the `description`, `detected_at` and `timezone` (Europe/Rome by default), optionally `event_at`, `significance`, `indicators` and `facts`, the optional details (ongoing, service interrupted, people, data, access, detection, containment) that preset the significance answers and fill the matching filing fields; an unknown `facts` key answers 400. The response adds `undecided` (a mandatory case with no criterion answered yes and one still unknown) and `facts`. Security Officer or Owner of the organization with the NIS2 Incident Notification licence, else 403."
 openapi: post /api/v1/v-ciso/incidents/{organizationid}
 ---

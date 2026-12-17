@@ -1,6 +1,6 @@
 ---
 title: "Submit a workflow evaluation"
 sidebarTitle: "Submit evaluation"
-description: "Submit control or task answers for a framework (workflow) and get them scored: what the Cyber Console sends when you submit a control's answer from its panel in Cyber Posture. Aegister re-encodes and persists the result server-side as a new evaluation."
+description: "Send answers to one or more controls of a framework, `{responses: [{id, response, evidence, text_box_note}]}` (a choice as its value, several as comma-joined values, text and dates as typed): Aegister scores them and stores the result as the workflow's latest evaluation. It is what the Console sends when you **Save** a control's answer in Cyber Posture. Security Officer or Owner of the organization with the framework's licence (NIS 2 or ISO 27001; for the documents, tasks and report flows any one of them); 403 otherwise, 400 for a malformed body, 413 when it is too large."
 openapi: post /api/v1/v-ciso/organizations/{organizationid}/workflows/{workflowid}/evaluate
 ---
