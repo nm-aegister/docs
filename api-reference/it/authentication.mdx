@@ -7,9 +7,9 @@ description: 'Metodi di autenticazione supportati dalle nostre API.'
 
 Le API autenticano le richieste con un token API inviato come `X-Aegister-Token`. Per crearne uno, vedi [Token](/api-reference/it/token).
 
-### 1. Autenticazione tramite header
+### Autenticazione tramite header
 
-Includi `X-Aegister-Token` negli header della richiesta. È il metodo supportato: mantiene il token fuori dall'URL e dai log del server.
+Includi `X-Aegister-Token` negli header della richiesta. È l'unico modo di inviare il token: un token nella query string dell'URL non viene accettato, perché finirebbe nei log di proxy e server e nella cronologia del browser.
 
 **Esempio di richiesta:**
 
@@ -44,11 +44,13 @@ Un token mancante o non valido restituisce HTTP `401`:
 { "error": 1, "messages": [2168] }
 ```
 
-### 2. Autenticazione tramite parametro di query (deprecata)
+Un token valido il cui utente non ha il ruolo, la licenza o l'accesso all'organizzazione riceve
+HTTP `403`. Riprovare con lo stesso token non serve: chiedi il ruolo a un Proprietario
+dell'organizzazione, o la licenza ad Aegister.
 
-<Warning>
-Passare il token nell'URL, come parametro di query `X-Aegister-Token`, è deprecato e verrà rimosso. Un token nell'URL finisce nei log di proxy e server e nella cronologia del browser. Invia invece l'header `X-Aegister-Token`, come mostrato sopra.
-</Warning>
+```json
+{ "error": 1, "messages": [9153] }
+```
 
 ## Limiti di frequenza
 
