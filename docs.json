@@ -37,7 +37,7 @@
                 ]
               },
               {
-                "group": "Virtual CISO",
+                "group": "Conformità",
                 "pages": [
                   "documentation/it/vciso/what-is-vciso",
                   "documentation/it/vciso/how-to-get-started",
@@ -46,11 +46,20 @@
                 ]
               },
               {
+                "group": "Formazione",
+                "pages": [
+                  "documentation/it/training/what-is-training",
+                  "documentation/it/training/manage-training",
+                  "documentation/it/training/take-a-course"
+                ]
+              },
+              {
                 "group": "Threat Blocker",
                 "pages": [
                   "documentation/it/atb/what-is-atb",
                   "documentation/it/atb/how-atb-works",
                   "documentation/it/atb/how-to-get-started",
+                  "documentation/it/atb/status-page-and-alerts",
                   "documentation/it/atb/faq"
                 ]
               },
@@ -78,6 +87,31 @@
                   "documentation/it/vpn/what-is-vpn",
                   "documentation/it/vpn/how-to-get-started"
                 ]
+              },
+              {
+                "group": "Cyber Tools",
+                "pages": [
+                  {
+                    "group": "Vulnerability Assessment",
+                    "pages": [
+                      "documentation/it/vulnerability-assessment/what-is-vulnerability-assessment",
+                      "documentation/it/vulnerability-assessment/request-a-scan",
+                      "documentation/it/vulnerability-assessment/authorization",
+                      "documentation/it/vulnerability-assessment/follow-a-scan",
+                      "documentation/it/vulnerability-assessment/report-and-retests",
+                      "documentation/it/vulnerability-assessment/notifications"
+                    ]
+                  },
+                  {
+                    "group": "Cyber Risk Investigation",
+                    "pages": [
+                      "documentation/it/cyber-risk-investigation/what-is-cyber-risk-investigation",
+                      "documentation/it/cyber-risk-investigation/setup",
+                      "documentation/it/cyber-risk-investigation/exposed-credentials",
+                      "documentation/it/cyber-risk-investigation/notices-and-reports"
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -92,7 +126,7 @@
                 ]
               },
               {
-                "group": "Virtual CISO",
+                "group": "Conformità",
                 "pages": [
                   {
                     "group": "Cyber Posture",
@@ -136,6 +170,7 @@
                           "api-reference/it/cyber-assurance-•-documents/list-document-versions-for-an-artifact",
                           "api-reference/it/cyber-assurance-•-documents/upload-a-new-document-version",
                           "api-reference/it/cyber-assurance-•-documents/download-a-document-version",
+                          "api-reference/it/cyber-assurance-•-documents/get-document-file",
                           "api-reference/it/v-ciso-•-workflows/get-workflow-report"
                         ]
                       }
@@ -157,6 +192,7 @@
                         "pages": [
                           "api-reference/it/v-ciso/list-incidents",
                           "api-reference/it/v-ciso/get-incident",
+                          "api-reference/it/v-ciso/get-incident-history",
                           "api-reference/it/v-ciso/create-incident",
                           "api-reference/it/v-ciso/update-incident",
                           "api-reference/it/v-ciso/delete-incident"
@@ -196,13 +232,73 @@
                 ]
               },
               {
-                "group": "Protezione perimetrale",
+                "group": "Formazione",
+                "pages": [
+                  {
+                    "group": "Organizzazione",
+                    "pages": [
+                      "api-reference/it/training/list-training-organizations",
+                      "api-reference/it/training/get-organization-training"
+                    ]
+                  },
+                  {
+                    "group": "Persone",
+                    "pages": [
+                      "api-reference/it/training/list-training-people",
+                      "api-reference/it/training/list-people-from-nis2-tasks",
+                      "api-reference/it/training/enrol-people",
+                      "api-reference/it/training/correct-participant-address",
+                      "api-reference/it/training/resend-sign-in-mail",
+                      "api-reference/it/training/remove-person"
+                    ]
+                  },
+                  {
+                    "group": "Assegnazioni",
+                    "pages": [
+                      "api-reference/it/training/assign-courses",
+                      "api-reference/it/training/change-course-deadline",
+                      "api-reference/it/training/remove-assigned-course"
+                    ]
+                  },
+                  {
+                    "group": "Promemoria",
+                    "pages": [
+                      "api-reference/it/training/remind-late-person",
+                      "api-reference/it/training/remind-late-people"
+                    ]
+                  },
+                  {
+                    "group": "Registro",
+                    "pages": [
+                      "api-reference/it/training/get-training-register",
+                      "api-reference/it/training/get-quiz-question-totals",
+                      "api-reference/it/training/download-completion-record"
+                    ]
+                  },
+                  {
+                    "group": "Corsi",
+                    "pages": [
+                      "api-reference/it/training/list-offered-courses"
+                    ]
+                  },
+                  {
+                    "group": "I miei corsi",
+                    "pages": [
+                      "api-reference/it/training/list-my-courses",
+                      "api-reference/it/training/get-my-course",
+                      "api-reference/it/training/download-my-completion-record"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Protezione",
                 "pages": [
                   {
                     "group": "Threat Blocker",
                     "pages": [
                       {
-                        "group": "Dispositivi ATB",
+                        "group": "Apparati",
                         "pages": [
                           "api-reference/it/atb/list-threat-blocker-configurations",
                           "api-reference/it/atb/get-threat-blocker-configuration",
@@ -234,7 +330,7 @@
                     "group": "Cloud Defender",
                     "pages": [
                       {
-                        "group": "Dispositivi",
+                        "group": "Domini",
                         "pages": [
                           "api-reference/it/cloud-defender/list-cloud-defender-configurations",
                           "api-reference/it/cloud-defender/get-cloud-defender-configuration",
@@ -256,6 +352,7 @@
                         "group": "Traffico",
                         "pages": [
                           "api-reference/it/cloud-defender/get-cloud-defender-traffic-logs",
+                          "api-reference/it/cloud-defender/get-cloud-defender-traffic-entry",
                           "api-reference/it/cloud-defender/get-cloud-defender-traffic-summary",
                           "api-reference/it/cloud-defender/get-cloud-defender-activity-week"
                         ]
@@ -264,8 +361,11 @@
                         "group": "Rilevamenti",
                         "pages": [
                           "api-reference/it/cloud-defender/get-cloud-defender-security-events",
+                          "api-reference/it/cloud-defender/get-cloud-defender-detection",
                           "api-reference/it/cloud-defender/set-cloud-defender-detection-verdict",
                           "api-reference/it/cloud-defender/withdraw-cloud-defender-detection-verdict",
+                          "api-reference/it/cloud-defender/block-cloud-defender-detections-to-review",
+                          "api-reference/it/cloud-defender/undo-cloud-defender-block-to-review",
                           "api-reference/it/cloud-defender/set-cloud-defender-signature-blocking"
                         ]
                       },
@@ -313,6 +413,71 @@
                 ]
               },
               {
+                "group": "Cyber Tools",
+                "pages": [
+                  {
+                    "group": "Vulnerability Assessment",
+                    "pages": [
+                      "api-reference/it/vulnerability-assessment/list-scans",
+                      "api-reference/it/vulnerability-assessment/get-request-context",
+                      "api-reference/it/vulnerability-assessment/request-scan",
+                      "api-reference/it/vulnerability-assessment/edit-scan-request",
+                      "api-reference/it/vulnerability-assessment/set-target-provider",
+                      "api-reference/it/vulnerability-assessment/get-scan",
+                      "api-reference/it/vulnerability-assessment/ask-for-scan-change",
+                      "api-reference/it/vulnerability-assessment/stop-scan",
+                      "api-reference/it/vulnerability-assessment/download-authorization-document",
+                      "api-reference/it/vulnerability-assessment/download-authorization-document-word",
+                      "api-reference/it/vulnerability-assessment/download-service-guidelines",
+                      "api-reference/it/vulnerability-assessment/upload-signed-authorization",
+                      "api-reference/it/vulnerability-assessment/get-provider-request",
+                      "api-reference/it/vulnerability-assessment/upload-provider-reply",
+                      "api-reference/it/vulnerability-assessment/download-signed-authorization",
+                      "api-reference/it/vulnerability-assessment/download-scan-report",
+                      "api-reference/it/vulnerability-assessment/download-findings-csv",
+                      "api-reference/it/vulnerability-assessment/download-partner-report",
+                      "api-reference/it/vulnerability-assessment/get-finding",
+                      "api-reference/it/vulnerability-assessment/get-scan-rules",
+                      "api-reference/it/vulnerability-assessment/update-scan-rules"
+                    ]
+                  },
+                  {
+                    "group": "Cyber Risk Investigation",
+                    "pages": [
+                      "api-reference/it/cyber-risk-investigation/list-organizations",
+                      "api-reference/it/cyber-risk-investigation/get-exposure-page",
+                      {
+                        "group": "Credenziali e menzioni",
+                        "pages": [
+                          "api-reference/it/cyber-risk-investigation/mark-credentials-handled",
+                          "api-reference/it/cyber-risk-investigation/reopen-credentials",
+                          "api-reference/it/cyber-risk-investigation/set-former-employee",
+                          "api-reference/it/cyber-risk-investigation/mark-mentions-handled",
+                          "api-reference/it/cyber-risk-investigation/reopen-mentions"
+                        ]
+                      },
+                      {
+                        "group": "Configurazione",
+                        "pages": [
+                          "api-reference/it/cyber-risk-investigation/get-setup",
+                          "api-reference/it/cyber-risk-investigation/save-setup",
+                          "api-reference/it/cyber-risk-investigation/confirm-setup",
+                          "api-reference/it/cyber-risk-investigation/set-external-addresses",
+                          "api-reference/it/cyber-risk-investigation/set-domain-notes"
+                        ]
+                      },
+                      {
+                        "group": "Avvisi e report",
+                        "pages": [
+                          "api-reference/it/cyber-risk-investigation/download-leak-notice",
+                          "api-reference/it/cyber-risk-investigation/download-monthly-report"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "group": "Organizzazioni",
                 "pages": [
                   {
@@ -331,10 +496,7 @@
                     "pages": [
                       "api-reference/it/organizations/get-organization-branding",
                       "api-reference/it/organizations/download-organization-logo",
-                      "api-reference/it/organizations/upload-organization-logo",
-                      "api-reference/it/organizations/refresh-organization-logo",
-                      "api-reference/it/organizations/update-organization-branding",
-                      "api-reference/it/organizations/delete-organization-logo"
+                      "api-reference/it/organizations/refresh-organization-logo"
                     ]
                   }
                 ]
@@ -372,7 +534,9 @@
                       "api-reference/it/notifications/dismiss-all-notifications",
                       "api-reference/it/notifications/restore-notifications",
                       "api-reference/it/notifications/get-notification-switches",
-                      "api-reference/it/notifications/update-notification-switches"
+                      "api-reference/it/notifications/update-notification-switches",
+                      "api-reference/it/notifications/get-personal-notification-switches",
+                      "api-reference/it/notifications/update-personal-notification-switches"
                     ]
                   },
                   {
@@ -416,7 +580,7 @@
                 ]
               },
               {
-                "group": "Virtual CISO",
+                "group": "Compliance",
                 "pages": [
                   "documentation/en/vciso/what-is-vciso",
                   "documentation/en/vciso/how-to-get-started",
@@ -425,11 +589,20 @@
                 ]
               },
               {
+                "group": "Training",
+                "pages": [
+                  "documentation/en/training/what-is-training",
+                  "documentation/en/training/manage-training",
+                  "documentation/en/training/take-a-course"
+                ]
+              },
+              {
                 "group": "Threat Blocker",
                 "pages": [
                   "documentation/en/atb/what-is-atb",
                   "documentation/en/atb/how-atb-works",
                   "documentation/en/atb/how-to-get-started",
+                  "documentation/en/atb/status-page-and-alerts",
                   "documentation/en/atb/faq"
                 ]
               },
@@ -457,6 +630,31 @@
                   "documentation/en/vpn/what-is-vpn",
                   "documentation/en/vpn/how-to-get-started"
                 ]
+              },
+              {
+                "group": "Cyber Tools",
+                "pages": [
+                  {
+                    "group": "Vulnerability Assessment",
+                    "pages": [
+                      "documentation/en/vulnerability-assessment/what-is-vulnerability-assessment",
+                      "documentation/en/vulnerability-assessment/request-a-scan",
+                      "documentation/en/vulnerability-assessment/authorization",
+                      "documentation/en/vulnerability-assessment/follow-a-scan",
+                      "documentation/en/vulnerability-assessment/report-and-retests",
+                      "documentation/en/vulnerability-assessment/notifications"
+                    ]
+                  },
+                  {
+                    "group": "Cyber Risk Investigation",
+                    "pages": [
+                      "documentation/en/cyber-risk-investigation/what-is-cyber-risk-investigation",
+                      "documentation/en/cyber-risk-investigation/setup",
+                      "documentation/en/cyber-risk-investigation/exposed-credentials",
+                      "documentation/en/cyber-risk-investigation/notices-and-reports"
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -471,7 +669,7 @@
                 ]
               },
               {
-                "group": "V-CISO",
+                "group": "Compliance",
                 "pages": [
                   {
                     "group": "Cyber Posture",
@@ -515,6 +713,7 @@
                           "api-reference/cyber-assurance-•-documents/list-document-versions-for-an-artifact",
                           "api-reference/cyber-assurance-•-documents/upload-a-new-document-version",
                           "api-reference/cyber-assurance-•-documents/download-a-document-version",
+                          "api-reference/cyber-assurance-•-documents/get-document-file",
                           "api-reference/v-ciso-•-workflows/get-workflow-report"
                         ]
                       }
@@ -536,6 +735,7 @@
                         "pages": [
                           "api-reference/v-ciso/list-incidents",
                           "api-reference/v-ciso/get-incident",
+                          "api-reference/v-ciso/get-incident-history",
                           "api-reference/v-ciso/create-incident",
                           "api-reference/v-ciso/update-incident",
                           "api-reference/v-ciso/delete-incident"
@@ -575,13 +775,73 @@
                 ]
               },
               {
-                "group": "Perimeter Protection",
+                "group": "Training",
+                "pages": [
+                  {
+                    "group": "Organization",
+                    "pages": [
+                      "api-reference/training/list-training-organizations",
+                      "api-reference/training/get-organization-training"
+                    ]
+                  },
+                  {
+                    "group": "People",
+                    "pages": [
+                      "api-reference/training/list-training-people",
+                      "api-reference/training/list-people-from-nis2-tasks",
+                      "api-reference/training/enrol-people",
+                      "api-reference/training/correct-participant-address",
+                      "api-reference/training/resend-sign-in-mail",
+                      "api-reference/training/remove-person"
+                    ]
+                  },
+                  {
+                    "group": "Assignments",
+                    "pages": [
+                      "api-reference/training/assign-courses",
+                      "api-reference/training/change-course-deadline",
+                      "api-reference/training/remove-assigned-course"
+                    ]
+                  },
+                  {
+                    "group": "Reminders",
+                    "pages": [
+                      "api-reference/training/remind-late-person",
+                      "api-reference/training/remind-late-people"
+                    ]
+                  },
+                  {
+                    "group": "Register",
+                    "pages": [
+                      "api-reference/training/get-training-register",
+                      "api-reference/training/get-quiz-question-totals",
+                      "api-reference/training/download-completion-record"
+                    ]
+                  },
+                  {
+                    "group": "Courses",
+                    "pages": [
+                      "api-reference/training/list-offered-courses"
+                    ]
+                  },
+                  {
+                    "group": "My courses",
+                    "pages": [
+                      "api-reference/training/list-my-courses",
+                      "api-reference/training/get-my-course",
+                      "api-reference/training/download-my-completion-record"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Protection",
                 "pages": [
                   {
                     "group": "Threat Blocker",
                     "pages": [
                       {
-                        "group": "ATB Devices",
+                        "group": "Appliances",
                         "pages": [
                           "api-reference/atb/list-threat-blocker-configurations",
                           "api-reference/atb/get-threat-blocker-configuration",
@@ -613,7 +873,7 @@
                     "group": "Cloud Defender",
                     "pages": [
                       {
-                        "group": "Devices",
+                        "group": "Domains",
                         "pages": [
                           "api-reference/cloud-defender/list-cloud-defender-configurations",
                           "api-reference/cloud-defender/get-cloud-defender-configuration",
@@ -635,6 +895,7 @@
                         "group": "Traffic",
                         "pages": [
                           "api-reference/cloud-defender/get-cloud-defender-traffic-logs",
+                          "api-reference/cloud-defender/get-cloud-defender-traffic-entry",
                           "api-reference/cloud-defender/get-cloud-defender-traffic-summary",
                           "api-reference/cloud-defender/get-cloud-defender-activity-week"
                         ]
@@ -643,8 +904,11 @@
                         "group": "Detections",
                         "pages": [
                           "api-reference/cloud-defender/get-cloud-defender-security-events",
+                          "api-reference/cloud-defender/get-cloud-defender-detection",
                           "api-reference/cloud-defender/set-cloud-defender-detection-verdict",
                           "api-reference/cloud-defender/withdraw-cloud-defender-detection-verdict",
+                          "api-reference/cloud-defender/block-cloud-defender-detections-to-review",
+                          "api-reference/cloud-defender/undo-cloud-defender-block-to-review",
                           "api-reference/cloud-defender/set-cloud-defender-signature-blocking"
                         ]
                       },
@@ -692,6 +956,71 @@
                 ]
               },
               {
+                "group": "Cyber Tools",
+                "pages": [
+                  {
+                    "group": "Vulnerability Assessment",
+                    "pages": [
+                      "api-reference/vulnerability-assessment/list-scans",
+                      "api-reference/vulnerability-assessment/get-request-context",
+                      "api-reference/vulnerability-assessment/request-scan",
+                      "api-reference/vulnerability-assessment/edit-scan-request",
+                      "api-reference/vulnerability-assessment/set-target-provider",
+                      "api-reference/vulnerability-assessment/get-scan",
+                      "api-reference/vulnerability-assessment/ask-for-scan-change",
+                      "api-reference/vulnerability-assessment/stop-scan",
+                      "api-reference/vulnerability-assessment/download-authorization-document",
+                      "api-reference/vulnerability-assessment/download-authorization-document-word",
+                      "api-reference/vulnerability-assessment/download-service-guidelines",
+                      "api-reference/vulnerability-assessment/upload-signed-authorization",
+                      "api-reference/vulnerability-assessment/get-provider-request",
+                      "api-reference/vulnerability-assessment/upload-provider-reply",
+                      "api-reference/vulnerability-assessment/download-signed-authorization",
+                      "api-reference/vulnerability-assessment/download-scan-report",
+                      "api-reference/vulnerability-assessment/download-findings-csv",
+                      "api-reference/vulnerability-assessment/download-partner-report",
+                      "api-reference/vulnerability-assessment/get-finding",
+                      "api-reference/vulnerability-assessment/get-scan-rules",
+                      "api-reference/vulnerability-assessment/update-scan-rules"
+                    ]
+                  },
+                  {
+                    "group": "Cyber Risk Investigation",
+                    "pages": [
+                      "api-reference/cyber-risk-investigation/list-organizations",
+                      "api-reference/cyber-risk-investigation/get-exposure-page",
+                      {
+                        "group": "Credentials and mentions",
+                        "pages": [
+                          "api-reference/cyber-risk-investigation/mark-credentials-handled",
+                          "api-reference/cyber-risk-investigation/reopen-credentials",
+                          "api-reference/cyber-risk-investigation/set-former-employee",
+                          "api-reference/cyber-risk-investigation/mark-mentions-handled",
+                          "api-reference/cyber-risk-investigation/reopen-mentions"
+                        ]
+                      },
+                      {
+                        "group": "Setup",
+                        "pages": [
+                          "api-reference/cyber-risk-investigation/get-setup",
+                          "api-reference/cyber-risk-investigation/save-setup",
+                          "api-reference/cyber-risk-investigation/confirm-setup",
+                          "api-reference/cyber-risk-investigation/set-external-addresses",
+                          "api-reference/cyber-risk-investigation/set-domain-notes"
+                        ]
+                      },
+                      {
+                        "group": "Notices and reports",
+                        "pages": [
+                          "api-reference/cyber-risk-investigation/download-leak-notice",
+                          "api-reference/cyber-risk-investigation/download-monthly-report"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "group": "Organizations",
                 "pages": [
                   {
@@ -710,10 +1039,7 @@
                     "pages": [
                       "api-reference/organizations/get-organization-branding",
                       "api-reference/organizations/download-organization-logo",
-                      "api-reference/organizations/upload-organization-logo",
-                      "api-reference/organizations/refresh-organization-logo",
-                      "api-reference/organizations/update-organization-branding",
-                      "api-reference/organizations/delete-organization-logo"
+                      "api-reference/organizations/refresh-organization-logo"
                     ]
                   }
                 ]
@@ -751,7 +1077,9 @@
                       "api-reference/notifications/dismiss-all-notifications",
                       "api-reference/notifications/restore-notifications",
                       "api-reference/notifications/get-notification-switches",
-                      "api-reference/notifications/update-notification-switches"
+                      "api-reference/notifications/update-notification-switches",
+                      "api-reference/notifications/get-personal-notification-switches",
+                      "api-reference/notifications/update-personal-notification-switches"
                     ]
                   },
                   {
@@ -1063,6 +1391,36 @@
     {
       "source": "/api-reference/it/v-ciso/update-workflow-evaluation",
       "destination": "/api-reference/it/v-ciso/list-workflow-evaluations",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/organizations/delete-organization-logo",
+      "destination": "/api-reference/organizations/get-organization-branding",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/organizations/delete-organization-logo",
+      "destination": "/api-reference/it/organizations/get-organization-branding",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/organizations/update-organization-branding",
+      "destination": "/api-reference/organizations/get-organization-branding",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/organizations/update-organization-branding",
+      "destination": "/api-reference/it/organizations/get-organization-branding",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/organizations/upload-organization-logo",
+      "destination": "/api-reference/organizations/get-organization-branding",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/it/organizations/upload-organization-logo",
+      "destination": "/api-reference/it/organizations/get-organization-branding",
       "permanent": true
     }
   ]
