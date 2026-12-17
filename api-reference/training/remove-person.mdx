@@ -1,0 +1,6 @@
+---
+title: "Remove a person from an organization's training"
+sidebarTitle: "Remove a person"
+description: "The Remove the person action: ends the person's training. A Trainee loses access, a member keeps their role, and the courses not started are taken back. Their row, attempts and completion records stay in the register. Removed before starting any course, the person frees their seat; after, the seat stays in use until the licence period ends. Owners and Security Officers. Leave out the `seat` parameter: it is for Aegister only."
+openapi: delete /api/v1/courses/organizations/{organization_id}/learners/{learner_id}
+---

@@ -1,0 +1,6 @@
+---
+title: "Assign Training courses to people"
+sidebarTitle: "Assign a course"
+description: "The Assign a course button: gives one offered course (`course`) or several (`courses`) to people already enrolled, with a required deadline `due_on` between today and the licence's last day. Each person gets a Course assigned email and a bell notification. With `course`, 409 `assigned` if someone already has it; with `courses`, those people are skipped and listed in `skipped`. Owners and Security Officers, while the licence is live. Take the course ids from List offered courses."
+openapi: post /api/v1/courses/organizations/{organization_id}/assignments
+---

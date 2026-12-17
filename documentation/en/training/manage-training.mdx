@@ -1,0 +1,207 @@
+---
+title: "Training: add people, assign courses and keep the register"
+sidebarTitle: "Manage the training"
+description: "How Owners and Security Officers run Training in the Cyber Console: add people (also from the NIS 2 tasks), assign courses with a deadline, send reminders, read the register and completion records, and how it all feeds NIS 2 and ISO 27001."
+---
+
+This page is for the people who run the training: the organization's **Owners** and **Security
+Officers**. **Viewers** can read everything described here but change nothing. What Training is,
+and how seats work, is in [What is Training](/documentation/en/training/what-is-training).
+
+## Open the page
+
+Open **Training → Management**. If you read more than one organization with Training, you first get
+the list of them, with seats, people who completed, people to chase, people late, the next deadline
+and when the licence ends. Pick one.
+
+The head of the page shows the seats in use and these actions:
+
+- **Download:** **Register CSV**, **Register PDF** and, with NIS 2, **Open the training plan in Cyber
+  Posture**.
+- **Assign a course** and **Add people**.
+- **Request more seats**, when few or no seats are left.
+
+Below it, **Training at a glance** has three cards:
+
+- **Training completed:** a square per person, filled when all their courses are done.
+- **To chase:** the people late, the people who never signed in three days after their access mail,
+  and the people with a quiz to retake. It also counts the people with a course due within 14 days.
+- **Register:** how many courses were completed and, with NIS 2, when the register was last sent to
+  Cyber Posture.
+
+Then three tabs: **People**, **Courses** and **Register**.
+
+## Add people
+
+**Add people** enrols people and gives them their first courses in one step. Choose the courses and
+a deadline, then the people, in one of three ways:
+
+- **Single:** first name, last name and email.
+- **List:** one person per line as `First Last <email>`, or rows copied from a spreadsheet.
+- **From tasks:** the people already listed in your NIS 2 tasks (roles and responsibilities for
+  security, users and access privileges, system administrators). Each comes with a **Suggested
+  training** that follows their role: the governing bodies' track, the NIS 2 roles' track, the
+  system administrators' track, or all staff. Tick **Suggested training for each person** to give
+  each one their own courses.
+
+What happens next depends on who the person is:
+
+- **A member of your organization** follows the courses from their own Console account, under
+  **Training → My courses**. They get no access mail.
+- **Anyone else** gets a **Trainee** account and an email to set a password. The link in it is valid
+  for 7 days. A Trainee sees only their courses and their Profile.
+
+Every person then gets a "Course assigned" email with the deadline.
+
+Enrolment is all or nothing: if one address is refused, nobody is added. An address shows **Not
+enrollable** when it cannot become a Trainee here, for example because it already has a Console
+account or a pending invitation, or is in training with another organization. Each person uses a
+seat: when the list needs more seats than are free, nobody is added and the dialog offers **Request
+more seats**.
+
+A training suggested by the tasks may use courses your licence does not include yet: the dialog
+names them, with **Ask Aegister** to request them.
+
+## Assign a course
+
+**Assign a course** gives an offered course to several people at once, with a **deadline**. The
+deadline is required: from today to the last day of the licence ("The license ends on ...: choose
+that day or an earlier one"). A person who already has the course is skipped. Each person gets a
+"Course assigned" email and a bell notification.
+
+The **Courses** tab lists the courses your organization can assign. Aegister enables them for your
+licence: to add one, use **Ask Aegister**.
+
+## Follow up: the People tab
+
+The People tab puts the most urgent first. Each person has a state, explained when you point at it:
+
+| State | Meaning |
+|---|---|
+| **Completed** | All their courses are done. |
+| **In progress** | They have started. |
+| **Not started** | They have signed in but have not opened a course yet. |
+| **Never signed in** | They have never signed in: the access email may be unread or its link unused. |
+| **Late** | A course is past its deadline. |
+| **To retake** | They failed a quiz and must retake it. |
+| **No longer in training, seat in use** | Removed after starting a course: their results stay and the seat stays used until the period ends. |
+
+Click a person to open their panel:
+
+- **Courses:** each course's state, **Time watched** (for example "8/15 min · 53%"), the last
+  activity and the deadline.
+- **Attempts:** their quiz attempts.
+- **Emails:** every email about their courses, with **Sent**, **Planned** or **Not sent**.
+- **Access:** the account state, the last sign-in and the last invitation.
+
+And these actions:
+
+- **Send a reminder:** sends the "Course overdue" email again, now, for every course past its
+  deadline. Once a day per person, and only to someone who is late.
+- **Send the invitation again:** a new email to set the password, for a Trainee who has not set one
+  yet (for example after the 7 days).
+- **Correct the address:** for a Trainee enrolled at a wrong address who never signed in. Their
+  courses, deadlines and seat stay; the old address loses access and the new one gets the access
+  email.
+- **Change the deadline:** a new date for one course, within the licence period. The person's bell
+  shows the new deadline.
+- **Remove the course:** takes back a course the person has not started. A started course is part of
+  the register and stays.
+- **Remove the person:** ends their training. A Trainee loses access; a member keeps their role.
+  Courses not started are taken back, and results and completion records stay.
+
+To remind many people at once, filter **To chase** or **Late**, select them and use **Send a reminder
+to N people**. People already reminded today are skipped.
+
+You rarely need to chase by hand: every learner gets automatic reminders **14 and 3 days before each
+deadline and the day after**.
+
+## The Courses tab
+
+Each course shows its audience, how many people it is assigned to and completed by, the next
+deadline and its length. Open a course to see **Quiz submissions**, **Average score** and
+**Questions**: the questions most often answered wrong, shown once 5 people have submitted the quiz.
+These are totals only, never one person's answers.
+
+## The register and the completion records
+
+The **Register** tab is "Evidence of the training done, for NIS 2": one row per person and course
+completed, with the date, score, attempts, time recorded, email and completion record. People
+removed after starting stay in it. It never shows a person's answers.
+
+- **Download → Register CSV** gives the rows as a spreadsheet; **Register PDF** gives the register
+  document on the Aegister letterhead (summary, courses, people).
+- A **completion record** is the PDF issued when a person passes a course that gives one (pills give
+  none). It names the person, the organization, the course and its version, the lessons, the time
+  recorded on them, the quiz score and date, and carries a number. Download it from the register row
+  or the person's panel.
+
+## NIS 2 and ISO 27001
+
+With the **NIS 2** licence, the register goes into Cyber Posture by itself:
+
+- After each completion (and once a day), every course completed is written to the NIS 2 training
+  register task in **Cyber Posture → Tasks**: one row per person and course, with the course, the
+  site (Cyber Console), the granting body (Aegister), the verification (final quiz) and the date.
+  Rows you added yourself stay.
+- If that task waits for another task to be completed first, the Register card shows **Waiting**
+  with the tasks to complete. The register is written as soon as they are done.
+- Without NIS 2, the card says **Without NIS 2** and nothing is sent.
+
+The controls are answered on the same evidence:
+
+- NIS 2 **3.2.1 (3)** and **3.2.2 (2)** (the registers of the staff trained and of the specialised
+  roles' training) are set to **Implemented**, with the register PDF attached.
+- ISO 27001 **A.6.3** (information security awareness, education and training) is set to
+  **Applicable**, with the same PDF.
+- 3.2.1 (1), 3.2.1 (2) and 3.2.2 (1), the training plan and its approval, are never set for you.
+
+The **Staff training plan** document is in **Cyber Posture → Documents** while you have NIS 2 and a
+live Training licence (**Download → Open the training plan in Cyber Posture** opens it). It is
+written from the courses you offer and assign: audiences, courses, how learning is verified, the
+calendar of deadlines and responsibilities, with a blank approval block for the governing bodies.
+It holds counts only, never names or scores. Download it as PDF or Word, have it approved, and
+upload the signed copy in Documents: the Console never marks it approved.
+
+## Emails and alerts
+
+**To learners**, whatever any switch says, in the organization's language (with NIS 2 they cite
+D.Lgs. 138/2024):
+
+| When | Email |
+|---|---|
+| A course is assigned | Course assigned |
+| 14 and 3 days before the deadline | Course due soon |
+| The day after the deadline (once), or when you send a reminder | Course overdue |
+| The course is passed | Completion record ready, with the PDF attached |
+
+Their bell also shows a new course, a deadline coming, a course overdue, a completion record and a
+changed deadline.
+
+**To Owners and Security Officers**, only if they switch on **Training** in **Profile →
+Notifications** (Viewers and Trainees cannot):
+
+- **Email:** a monthly summary in the first days of the month (courses completed, started and
+  overdue, seats in use), a warning when the seats are nearly all in use, and a warning when the
+  register is on hold in Cyber Posture.
+- **Bell:** people overdue, seats nearly all in use, a course completed, and the register on hold.
+
+## The Dashboard
+
+The **Dashboard** has a **Training** card with how many people have completed, and lists the people late under
+the things that need attention. A click opens the People tab filtered on **To chase**.
+
+## When the licence ends
+
+The page stays readable: people, register, results and completion records. Adding people, assigning
+courses and changing deadlines are refused, and learners can no longer follow lessons or take a
+quiz.
+
+## From the API
+
+Everything on this page is also available with an API token, in the
+[Training API](/api-reference/training/list-training-organizations): enrol people with
+[Add people](/api-reference/training/enrol-people), assign courses with
+[Assign courses](/api-reference/training/assign-courses), chase with
+[Remind late people](/api-reference/training/remind-late-people), and read the
+[register](/api-reference/training/get-training-register).

@@ -1,0 +1,6 @@
+---
+title: "Iscrivi persone alla formazione di un'organizzazione"
+sidebarTitle: "Aggiungi persone"
+description: "Il pulsante Aggiungi persone: iscrive una o più persone, tutte o nessuna, e con `courses` e `due_on` assegna loro i corsi nella stessa chiamata. Un membro dell'organizzazione segue i corsi dal proprio account; chiunque altro riceve un account Partecipante e una mail per impostare la password (valida 7 giorni), poi una mail Corso assegnato. Proprietari e Responsabili della sicurezza, con la licenza attiva. Rifiuti: `seats_full` (con i posti liberi e quelli necessari), `role_conflict` per indirizzi che non possono essere Partecipanti, `enrolled`, `not_offered`, `deadline_required`, `deadline_past`, `deadline_after_licence`."
+openapi: post /api/v1/courses/organizations/{organization_id}/learners
+---

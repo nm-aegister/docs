@@ -1,0 +1,6 @@
+---
+title: "Sollecita tutti i partecipanti in ritardo"
+sidebarTitle: "Sollecita le persone in ritardo"
+description: "Il pulsante Invia un promemoria a N persone: la mail Corso in ritardo, subito, a ogni persona iscritta con un corso oltre la scadenza, o solo agli id in `learners` (al massimo 1000; gli id non in ritardo vengono ignorati). Chi ha già ricevuto un promemoria oggi viene saltato. Una chiamata invia al massimo 20 mail: invia di nuovo gli id in `left` per continuare. Risponde quante mail sono state inviate, saltate e non riuscite. Il sollecito viene scritto nel registro eventi. Proprietari e Responsabili della sicurezza."
+openapi: post /api/v1/courses/organizations/{organization_id}/reminders
+---

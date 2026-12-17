@@ -1,0 +1,215 @@
+---
+title: "Formazione: aggiungere persone, assegnare corsi e tenere il registro"
+sidebarTitle: "Gestire la formazione"
+description: "Come Proprietari e Responsabili della sicurezza gestiscono Formazione nella Cyber Console: aggiungere persone (anche dai task NIS 2), assegnare corsi con una scadenza, inviare promemoria, leggere il registro e gli attestati, e come tutto questo alimenta NIS 2 e ISO 27001."
+---
+
+Questa pagina è per chi gestisce la formazione: i **Proprietari** e i **Responsabili della
+sicurezza** dell'organizzazione. I **Visualizzatori** possono leggere tutto ciò che è descritto qui
+ma non cambiano nulla. Cos'è Formazione, e come funzionano i posti, è in
+[Cos'è Formazione](/documentation/it/training/what-is-training).
+
+## Aprire la pagina
+
+Apri **Formazione → Gestione**. Se leggi più di un'organizzazione con Formazione, vedi prima il loro
+elenco, con i posti, le persone che hanno completato, quelle da sollecitare, quelle in ritardo, la
+prossima scadenza e la fine della licenza. Scegline una.
+
+L'intestazione della pagina mostra i posti in uso e queste azioni:
+
+- **Scarica:** **Registro CSV**, **Registro PDF** e, con NIS 2, **Apri il piano di formazione in
+  Postura Cyber**.
+- **Assegna un corso** e **Aggiungi persone**.
+- **Richiedi altri posti**, quando ne restano pochi o nessuno.
+
+Sotto, **Formazione in sintesi** ha tre riquadri:
+
+- **Formazione completata:** un quadratino per persona, pieno quando tutti i suoi corsi sono
+  completati.
+- **Da sollecitare:** le persone in ritardo, quelle che non hanno mai effettuato l'accesso tre
+  giorni dopo la mail di accesso, e quelle con un questionario da ripetere. Conta anche le persone
+  con corsi in scadenza entro 14 giorni.
+- **Registro:** quanti corsi sono stati completati e, con NIS 2, quando il registro è stato inviato
+  l'ultima volta a Postura Cyber.
+
+Poi tre schede: **Persone**, **Corsi** e **Registro**.
+
+## Aggiungere persone
+
+**Aggiungi persone** iscrive le persone e dà loro i primi corsi in un solo passo. Scegli i corsi e una
+scadenza, poi le persone, in uno di tre modi:
+
+- **Singola:** nome, cognome ed email.
+- **Elenco:** una persona per riga come `Nome Cognome <email>`, o righe copiate da un foglio di
+  calcolo.
+- **Dai task:** le persone già elencate nei tuoi task NIS 2 (ruoli e responsabilità per la
+  sicurezza, elenco utenze e privilegi di accesso, registro degli amministratori di sistema).
+  Ciascuna ha una **Formazione indicata** in base al ruolo: il percorso degli organi di
+  amministrazione, quello dei ruoli NIS 2, quello degli amministratori di sistema, o tutto il
+  personale. Spunta **Formazione indicata per ciascuna persona** per dare a ognuna i suoi corsi.
+
+Cosa succede dopo dipende da chi è la persona:
+
+- **Un membro della tua organizzazione** segue i corsi dal suo account della Console, in
+  **Formazione → I miei corsi**. Non riceve la mail di accesso.
+- **Chiunque altro** riceve un account **Partecipante** e una mail per impostare la password. Il
+  link vale 7 giorni. Un Partecipante vede solo i suoi corsi e il suo Profilo.
+
+Poi ogni persona riceve una mail "Corso assegnato" con la scadenza.
+
+L'iscrizione è tutto o niente: se un indirizzo viene rifiutato, non si aggiunge nessuno. Un
+indirizzo è **Non iscrivibile** quando qui non può diventare Partecipante, per esempio perché ha già
+un account della Console o un invito in sospeso, o è in formazione con un'altra organizzazione. Ogni
+persona usa un posto: se l'elenco richiede più posti di quelli liberi, non si aggiunge nessuno e la
+finestra propone **Richiedi altri posti**.
+
+Una formazione indicata dai task può usare corsi che la tua licenza non comprende ancora: la
+finestra li nomina, con **Richiedi ad Aegister** per chiederli.
+
+## Assegnare un corso
+
+**Assegna un corso** dà un corso offerto a più persone insieme, con una **scadenza**. La scadenza è
+obbligatoria: da oggi all'ultimo giorno della licenza. Chi ha già il corso viene saltato. Ogni
+persona riceve una mail "Corso assegnato" e una notifica nella campanella.
+
+La scheda **Corsi** elenca i corsi che la tua organizzazione può assegnare. Li abilita Aegister per
+la tua licenza: per aggiungerne uno, usa **Richiedi ad Aegister**.
+
+## Seguire le persone: la scheda Persone
+
+La scheda Persone mette prima le più urgenti. Ogni persona ha uno stato, spiegato quando ci passi
+sopra:
+
+| Stato | Significato |
+|---|---|
+| **Completato** | Tutti i suoi corsi sono completati. |
+| **In corso** | Ha iniziato. |
+| **Non iniziato** | Ha effettuato l'accesso ma non ha ancora aperto un corso. |
+| **Nessun accesso effettuato** | Non ha mai effettuato l'accesso: la mail di accesso può essere non letta o il suo link non usato. |
+| **In ritardo** | Un corso ha superato la scadenza. |
+| **Da ripetere** | Non ha superato un questionario e deve ripeterlo. |
+| **Non più in formazione, posto in uso** | Rimossa dopo aver iniziato un corso: i risultati restano e il posto resta in uso fino alla fine del periodo. |
+
+Fai clic su una persona per aprire il suo pannello:
+
+- **Corsi:** lo stato di ogni corso, il **Tempo di visione** (per esempio "8/15 min · 53%"),
+  l'ultima attività e la scadenza.
+- **Tentativi:** i suoi tentativi del questionario.
+- **Email:** ogni mail sui suoi corsi, con **Inviata**, **Prevista** o **Non inviata**.
+- **Accesso:** lo stato dell'account, l'ultimo accesso e l'ultimo invito.
+
+E queste azioni:
+
+- **Invia un promemoria:** invia di nuovo, subito, la mail "Corso in ritardo" per ogni corso oltre
+  la scadenza. Una volta al giorno per persona, e solo a chi è in ritardo.
+- **Invia di nuovo l’invito:** una nuova mail per impostare la password, per un Partecipante che non
+  l'ha ancora impostata (per esempio dopo i 7 giorni).
+- **Correggi l’indirizzo:** per un Partecipante iscritto con un indirizzo sbagliato che non ha mai
+  effettuato l'accesso. Corsi, scadenze e posto restano; il vecchio indirizzo perde l'accesso e il
+  nuovo riceve la mail di accesso.
+- **Cambia la scadenza:** una nuova data per un corso, entro il periodo di licenza. La campanella
+  della persona mostra la nuova scadenza.
+- **Ritira il corso:** toglie un corso che la persona non ha iniziato. Un corso iniziato fa parte
+  del registro e resta.
+- **Rimuovi la persona:** chiude la sua formazione. Un Partecipante perde l'accesso; un membro
+  mantiene il suo ruolo. I corsi non iniziati vengono ritirati, risultati e attestati restano.
+
+Per sollecitare più persone insieme, filtra **Da sollecitare** o **In ritardo**, selezionale e usa
+**Invia un promemoria a N persone**. Chi ha già ricevuto un promemoria oggi viene saltato.
+
+Raramente serve sollecitare a mano: ogni partecipante riceve promemoria automatici **14 e 3 giorni
+prima di ogni scadenza e il giorno dopo**.
+
+## La scheda Corsi
+
+Ogni corso mostra i destinatari, a quante persone è assegnato e da quante è stato completato, la
+prossima scadenza e la durata. Apri un corso per vedere **Consegne del questionario**, **Punteggio
+medio** e **Domande**: le domande sbagliate più spesso, mostrate quando almeno 5 persone hanno
+consegnato il questionario. Sono solo totali, mai le risposte di una persona.
+
+## Il registro e gli attestati
+
+La scheda **Registro** riporta le "Evidenze della formazione svolta ai fini della NIS 2": una riga
+per persona e corso completato, con data, punteggio, tentativi, tempo registrato, email e attestato.
+Le persone rimosse dopo aver iniziato restano. Non mostra mai le risposte di una persona.
+
+- **Scarica → Registro CSV** dà le righe come foglio di calcolo; **Registro PDF** dà il documento del
+  registro su carta intestata Aegister (sintesi, corsi, persone).
+- Un **attestato** è il PDF rilasciato quando una persona supera un corso che lo prevede (le pillole
+  non lo danno). Riporta la persona, l'organizzazione, il corso e la sua versione, le lezioni, il
+  tempo registrato su di esse, il punteggio e la data del questionario, con un numero. Scaricalo dalla
+  riga del registro o dal pannello della persona.
+
+## NIS 2 e ISO 27001
+
+Con la licenza **NIS 2**, il registro arriva da solo in Postura Cyber:
+
+- Dopo ogni completamento (e una volta al giorno), ogni corso completato viene scritto nel task del
+  registro della formazione NIS 2 in **Postura Cyber → Task**: una riga per persona e corso, con il
+  corso, la sede (Cyber Console), l'ente erogatore (Aegister), la verifica (questionario finale) e
+  la data. Le righe aggiunte da te restano.
+- Se quel task attende il completamento di un altro task, il riquadro Registro mostra **In attesa**
+  con i task da completare. Il registro viene scritto appena sono completati.
+- Senza NIS 2, il riquadro dice **Senza NIS 2** e non si invia nulla.
+
+I controlli ricevono risposta sulla stessa evidenza:
+
+- I controlli NIS 2 **3.2.1 (3)** e **3.2.2 (2)** (i registri del personale formato e della
+  formazione dei ruoli specialistici) passano a **Implementato**, con il PDF del registro allegato.
+- Il controllo ISO 27001 **A.6.3** (consapevolezza, istruzione e formazione sulla sicurezza delle
+  informazioni) passa ad **Applicabile**, con lo stesso PDF.
+- 3.2.1 (1), 3.2.1 (2) e 3.2.2 (1), il piano di formazione e la sua approvazione, non vengono mai
+  impostati per te.
+
+Il documento **Piano di formazione del personale** si trova in **Postura Cyber → Documenti** finché
+hai NIS 2 e una licenza Formazione attiva (**Scarica → Apri il piano di formazione in Postura
+Cyber** lo apre). È scritto a partire dai corsi che offri e assegni: destinatari, corsi, come si
+verifica l'apprendimento, il calendario delle scadenze e le responsabilità, con un riquadro di
+approvazione vuoto per gli organi di amministrazione. Contiene solo conteggi, mai nomi o punteggi.
+Scaricalo in PDF o Word, fallo approvare e carica la copia firmata in Documenti: la Console non lo
+segna mai come approvato.
+
+## Email e avvisi
+
+**Ai partecipanti**, qualunque sia lo stato degli interruttori, nella lingua dell'organizzazione
+(con NIS 2 citano il D.Lgs. 138/2024):
+
+| Quando | Email |
+|---|---|
+| Viene assegnato un corso | Corso assegnato |
+| 14 e 3 giorni prima della scadenza | Corso in scadenza |
+| Il giorno dopo la scadenza (una volta), o quando invii un promemoria | Corso in ritardo |
+| Il corso è superato | Attestato disponibile, con il PDF allegato |
+
+Anche la loro campanella mostra un nuovo corso, una scadenza vicina, un corso in ritardo, un
+attestato e una scadenza cambiata.
+
+**Ai Proprietari e ai Responsabili della sicurezza**, solo se attivano **Formazione** in **Profilo →
+Notifiche** (Visualizzatori e Partecipanti non possono):
+
+- **Email:** un riepilogo mensile nei primi giorni del mese (corsi completati, iniziati e in
+  ritardo, posti in uso), un avviso quando i posti sono quasi esauriti, e un avviso quando il
+  registro è in attesa in Postura Cyber.
+- **Campanella:** persone in ritardo, posti quasi esauriti, un corso completato e il registro in
+  attesa.
+
+## La Dashboard
+
+La **Dashboard** ha un riquadro **Formazione** con quante persone hanno completato, ed elenca le
+persone in ritardo tra le cose che richiedono attenzione. Un clic apre la scheda Persone filtrata su
+**Da sollecitare**.
+
+## Quando la licenza finisce
+
+La pagina resta leggibile: persone, registro, risultati e attestati. Aggiungere persone, assegnare
+corsi e cambiare scadenze non è più possibile, e i partecipanti non possono più seguire le lezioni
+o fare il questionario.
+
+## Dall'API
+
+Tutto ciò che è descritto qui è disponibile anche con un token API, nell'
+[API di Formazione](/api-reference/it/training/list-training-organizations): iscrivi le persone con
+[Aggiungi persone](/api-reference/it/training/enrol-people), assegna i corsi con
+[Assegna corsi](/api-reference/it/training/assign-courses), sollecita con
+[Sollecita le persone in ritardo](/api-reference/it/training/remind-late-people), e leggi il
+[registro](/api-reference/it/training/get-training-register).

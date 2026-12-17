@@ -1,0 +1,6 @@
+---
+title: "Assegna corsi di Formazione alle persone"
+sidebarTitle: "Assegna un corso"
+description: "Il pulsante Assegna un corso: dà un corso offerto (`course`) o più corsi (`courses`) a persone già iscritte, con una scadenza obbligatoria `due_on` tra oggi e l'ultimo giorno della licenza. Ogni persona riceve una mail Corso assegnato e una notifica nella campanella. Con `course`, 409 `assigned` se qualcuno lo ha già; con `courses`, quelle persone vengono saltate ed elencate in `skipped`. Proprietari e Responsabili della sicurezza, con la licenza attiva. Prendi gli id dei corsi da Elenca i corsi offerti."
+openapi: post /api/v1/courses/organizations/{organization_id}/assignments
+---

@@ -1,0 +1,6 @@
+---
+title: "Remind a late Training participant"
+sidebarTitle: "Remind one person"
+description: "The Send a reminder action in a person's panel: sends the Course overdue email again, now, for every course of theirs past its deadline, and rings their bell. Once a day per person. Owners and Security Officers. Refusals: 409 `reminded_today`, 409 `not_late` when no course is past its deadline, 502 `mail_failed`."
+openapi: post /api/v1/courses/organizations/{organization_id}/learners/{learner_id}/reminder
+---

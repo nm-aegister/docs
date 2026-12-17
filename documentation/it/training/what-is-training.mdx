@@ -1,0 +1,90 @@
+---
+title: "Formazione: corsi di sicurezza per il personale e i ruoli NIS 2"
+sidebarTitle: "Cos'è Formazione"
+description: "Cos'è il servizio Formazione della Cyber Console: brevi corsi di sicurezza con questionario finale e attestato, venduti a posti, con un registro che vale come evidenza per NIS 2 e ISO 27001."
+---
+
+**Formazione** offre corsi di sicurezza al personale, agli organi di amministrazione e alle persone
+che hanno un ruolo NIS 2. Ogni corso ha lezioni video e un questionario finale. Un corso superato dà
+un attestato, e ogni corso completato entra nel registro della formazione dell'organizzazione:
+l'evidenza che la NIS 2 chiede. Aegister abilita i corsi della tua licenza; tu scegli chi li segue
+ed entro quando.
+
+Ogni persona accede con il proprio account e vede solo i propri corsi. Chi non è membro della tua
+organizzazione riceve un account che apre soltanto i suoi corsi.
+
+## Cosa ti serve
+
+La licenza **Formazione** sulla tua organizzazione. È venduta **a posti**: un posto è una persona,
+con nome e cognome, per il periodo di licenza. La pagina mostra "N di M posti in uso".
+
+- Una persona rimossa **prima** di iniziare un corso libera il suo posto.
+- Una persona rimossa **dopo** averne iniziato uno tiene il posto fino alla fine del periodo, perché
+  i suoi risultati restano nel registro. La scheda Persone la mostra come "Non più in formazione,
+  posto in uso".
+
+Quando i posti stanno per finire, **Richiedi altri posti** nella pagina Formazione invia la richiesta
+ad Aegister, e una copia arriva a te per email. I corsi che la tua licenza non comprende ancora si
+chiedono allo stesso modo, con **Richiedi ad Aegister**.
+
+Un'organizzazione che non ha mai avuto la licenza vede "Questa organizzazione non ha Formazione" e
+**Vedi il servizio**.
+
+## I corsi
+
+I corsi sono raggruppati in percorsi, uno per destinatari: gli organi di amministrazione, le persone
+con un ruolo NIS 2, gli amministratori di sistema e tutto il personale. Ci sono due tipi:
+
+- **Modulo base:** il corso principale di un percorso. Blocca i corsi successivi del suo percorso
+  finché la persona non lo supera. Superarlo dà un attestato.
+- **Pillola:** un corso breve su un solo tema. Non blocca nulla e non dà attestato.
+
+Ogni corso è fatto di alcune lezioni (video, slide e sintesi) e di un questionario finale con una
+soglia e senza limite di tempo.
+
+## Chi fa cosa
+
+Il gruppo di menu **Formazione** ha due voci:
+
+- **I miei corsi:** i corsi della persona collegata, per chiunque sia iscritto come partecipante.
+- **Gestione:** la pagina dell'organizzazione, per i suoi Proprietari, Responsabili della sicurezza e
+  Visualizzatori.
+
+| Ruolo | Cosa può fare in Formazione |
+|---|---|
+| **Proprietario**, **Responsabile della sicurezza** | Tutto nella pagina Gestione: aggiungere e rimuovere persone, assegnare corsi, fissare scadenze, inviare promemoria, scaricare il registro e gli attestati, chiedere posti e corsi. Solo loro possono attivare gli avvisi di Formazione. |
+| **Visualizzatore** | Leggere tutta la pagina Gestione, compresi gli indirizzi email delle persone, l'ultimo accesso, il registro, gli attestati e i totali dei questionari. Non cambia nulla. |
+| **Partecipante** | Una persona iscritta che non è membro dell'organizzazione. Vede solo la Dashboard (i suoi corsi), **I miei corsi** e il suo Profilo. Vedi [Seguire un corso](/documentation/it/training/take-a-course). |
+
+Anche un membro (Proprietario, Responsabile della sicurezza o Visualizzatore) può essere iscritto
+come partecipante. Segue i corsi dal suo solito account, in **Formazione → I miei corsi**.
+
+## Formazione e NIS 2
+
+Formazione risponde per te alle misure NIS 2 sulla formazione:
+
+- **Il registro.** Con la licenza NIS 2, ogni corso completato viene scritto nel task del registro
+  della formazione NIS 2 in **Postura Cyber**, una riga per persona e corso.
+- **I controlli.** I controlli NIS 2 **3.2.1 (3)** e **3.2.2 (2)** passano a Implementato, con il
+  PDF del registro come evidenza. Con ISO 27001, il controllo **A.6.3** passa ad Applicabile sulla
+  stessa evidenza.
+- **Il piano di formazione.** Il documento **Piano di formazione del personale** compare in Postura
+  Cyber → Documenti, pronto per l'approvazione degli organi di amministrazione.
+
+Il piano e la sua approvazione (3.2.1 (1), 3.2.1 (2) e 3.2.2 (1)) restano a te. I dettagli sono in
+[Gestire la formazione](/documentation/it/training/manage-training#nis-2-e-iso-27001).
+
+## Quando la licenza finisce
+
+Tutto resta leggibile: le persone, il registro, i risultati e gli attestati. Non può iniziare nulla
+di nuovo: niente nuove persone, corsi o scadenze, e i partecipanti non possono più aprire le lezioni
+o fare il questionario.
+
+## Prossimi passi
+
+- [Gestire la formazione](/documentation/it/training/manage-training): aggiungere persone, assegnare
+  corsi, seguirle e tenere il registro.
+- [Seguire un corso](/documentation/it/training/take-a-course): cosa vedono le tue persone, da
+  condividere con loro.
+- L'[API di Formazione](/api-reference/it/training/list-training-organizations) fa lo stesso con un
+  token API.

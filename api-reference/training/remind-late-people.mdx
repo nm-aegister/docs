@@ -1,0 +1,6 @@
+---
+title: "Remind every late Training participant"
+sidebarTitle: "Remind late people"
+description: "The Send a reminder to N people button: the Course overdue email, now, to each enrolled person with a course past its deadline, or only to the ids in `learners` (at most 1000; ids that are not late are ignored). People already reminded today are skipped. One call sends at most 20 emails: send the ids in `left` again to continue. Answers how many were sent, skipped and failed. The reminder is written to the Events Log. Owners and Security Officers."
+openapi: post /api/v1/courses/organizations/{organization_id}/reminders
+---

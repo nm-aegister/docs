@@ -1,0 +1,6 @@
+---
+title: "Get an organization's Training overview"
+sidebarTitle: "Organization overview"
+description: "The head of the Training page for one organization: the licence period, the seats (`used`, `free`, the seats kept by people removed after starting, and `nearly` when 10 % or fewer are free), the courses it offers with how many people have them, started and completed them, the counts, and whether the register was written to the NIS 2 task in Cyber Posture (`sent`, `held` with the tasks to complete first, or nothing yet). Every reader of the organization may call it; 403 `not_licensed` if it never held the licence."
+openapi: get /api/v1/courses/organizations/{organization_id}
+---

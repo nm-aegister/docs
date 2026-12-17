@@ -1,0 +1,6 @@
+---
+title: "Enrol people in an organization's training"
+sidebarTitle: "Add people"
+description: "The Add people button: enrols one or more people, all or none, and with `courses` and `due_on` assigns them their courses in the same call. A member of the organization follows the courses from their own account; anyone else gets a Trainee account and an email to set the password (valid 7 days), then a Course assigned email. Owners and Security Officers, while the licence is live. Refusals: `seats_full` (with the seats free and needed), `role_conflict` for addresses that cannot be Trainees, `enrolled`, `not_offered`, `deadline_required`, `deadline_past`, `deadline_after_licence`."
+openapi: post /api/v1/courses/organizations/{organization_id}/learners
+---
