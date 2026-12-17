@@ -1,0 +1,6 @@
+---
+title: "Set notes on Cyber Risk Investigation domains"
+sidebarTitle: "Set domain notes"
+description: "The 'Add a note' of the setup's domains: send the whole map `notes`, domain to note (for example `{\"example.com\": \"Mail only\"}`), shown beside the domain in the setup and on the page. Each domain must be one the setup lists; each note is one line of plain text, at most 200 characters, and an empty note removes it. Saved at once: nothing searched changes. 400 `unknown` or `invalid` for a bad entry. Owners and Security Officers, while the licence is live (403 `licence_ended`)."
+openapi: put /api/v1/cyber-tools/exposure/{organization_id}/setup/domain-notes
+---

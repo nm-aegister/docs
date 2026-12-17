@@ -1,0 +1,6 @@
+---
+title: "Segna una casella come di un ex dipendente"
+sidebarTitle: "Ex dipendente"
+description: "La risposta «Ex dipendente, account disattivato» delle schede Credenziali e Persone. Invia `finding_key` (una credenziale della casella, o il `finding_key` della riga in Persone) con `former: true` per confermarla, o `former: false` per ritirare la risposta. Finché vale, ogni credenziale di quella casella, trovata ora o in seguito, conta come gestita e non genera avvisi, e i report la elencano a parte. Rifiutata con 409 `on_list` finché le tabelle delle persone in Postura Cyber citano ancora l'indirizzo: rimuovilo prima da lì. Proprietari e Responsabili della sicurezza, finché la licenza è attiva (403 `licence_ended`)."
+openapi: post /api/v1/cyber-tools/exposure/{organization_id}/findings/former
+---

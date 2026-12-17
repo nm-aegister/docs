@@ -1,0 +1,6 @@
+---
+title: "Imposta gli indirizzi esterni per gli avvisi di Cyber Risk Investigation"
+sidebarTitle: "Imposta indirizzi esterni"
+description: "Gli «Indirizzi esterni» della sezione «Chi riceve gli avvisi» della configurazione: invia l'intero elenco `contacts`, ciascuno `{email, name}`, al massimo 10. Queste persone esterne alla Console (un fornitore, un consulente) ricevono per email ogni avviso con il suo PDF, mai il report mensile e nessun link alla Console. L'indirizzo di un membro segue l'interruttore email di quel membro, e quello di un Visualizzatore non riceve mai email. Salvato subito, senza conferma; 400 `invalid` per una voce errata. Proprietari e Responsabili della sicurezza, finché la licenza è attiva (403 `licence_ended`)."
+openapi: put /api/v1/cyber-tools/exposure/{organization_id}/setup/contacts
+---

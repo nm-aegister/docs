@@ -1,0 +1,108 @@
+---
+title: "Cyber Risk Investigation: avvisi, report mensile e NIS 2"
+sidebarTitle: "Avvisi e report"
+description: "Gli avvisi di credenziali esposte che invia Cyber Risk Investigation, il report mensile emesso da Aegister, il controllo NIS 2 a cui risponde, e le email, le notifiche e gli interruttori che avvisano Proprietari e Responsabili della sicurezza."
+---
+
+Cyber Risk Investigation ti informa di una fuga di dati in due modi: un **avviso** appena un
+controllo trova nuove credenziali, e un **report mensile** di tutto ciò che è stato trovato e
+gestito. Entrambi sono per Proprietari e Responsabili della sicurezza; i Visualizzatori non ricevono né
+vedono nessuno dei due.
+
+## Avvisi di credenziali esposte
+
+Quando un controllo trova tue credenziali **per la prima volta**, la Console scrive un **Avviso di
+credenziali esposte**: una pagina A4 con **Cosa è successo**, le credenziali esposte e **Cosa fare
+subito**. Non mostra mai una password né il luogo in cui la credenziale è stata trovata, ed è scritto
+nella lingua delle comunicazioni dell'organizzazione.
+
+Lo ricevono:
+
+- **i Proprietari e i Responsabili della sicurezza che hanno attivato l'email di Cyber Risk
+  Investigation**, allegato all'email delle nuove credenziali esposte;
+- **gli indirizzi esterni** impostati in **Chi riceve gli avvisi** nella configurazione (fino a 10):
+  un fornitore o un consulente esterno alla Console riceve ogni avviso con il PDF, senza link alla
+  Console e nient'altro.
+
+La scheda **Avvisi** elenca ogni avviso con **Data**, **Credenziali**, **Account**, **Prima
+rilevazione** e **Inviato a** (i destinatari al momento dell'invio). Chi può aprire la pagina può
+scaricare di nuovo un avviso. Se non ce n'è ancora nessuno, la scheda dice **Nessun avviso** e chi
+riceverebbe oggi un avviso.
+
+## Il report mensile
+
+Un report per ogni mese di calendario, dal mese in cui la configurazione è stata confermata per la
+prima volta. Anche un mese senza novità ha il suo report, che allora dice **Nessuna nuova esposizione
+di credenziali nel periodo.**
+
+**Aegister emette il report** dopo la fine del mese. All'emissione:
+
+- compare nella scheda **Report** con **Periodo**, **Emesso il** e **Contenuto**, e **Scarica PDF**;
+- la campanella segnala **Nuovo report Cyber Risk Investigation**;
+- parte un'email ai Proprietari e Responsabili della sicurezza che hanno attivato l'email. Gli indirizzi
+  esterni non ricevono mai il report.
+
+Il report si apre con un riepilogo e i dati che copre: i domini monitorati (tutti gli indirizzi di
+ogni dominio, controllati ogni giorno) e gli **Account con avvisi 24/7**, elencati per indirizzo.
+Seguono le esposizioni del mese, una riga per indirizzo con la gravità e cosa fare o la tua risposta,
+le azioni numerate, le menzioni nel dark web del mese e l'elenco di ogni credenziale trovata.
+Indirizzi e nomi sono per intero, così sai chi chiamare; le password non compaiono mai.
+
+Quando la licenza scade, il report del suo ultimo mese viene comunque emesso e inviato per email. Un
+mese che inizia dopo la scadenza della licenza non ha report.
+
+## Il controllo NIS 2
+
+Se la tua organizzazione usa il framework NIS 2 in **Conformità → Postura Cyber**, Cyber Risk
+Investigation risponde al controllo **3.1.1 (2)**, "Credenziali robuste", con l'ultimo report emesso
+come evidenza:
+
+- **Implementato** finché la licenza è attiva, un report è stato emesso e nessuna credenziale esposta
+  di gravità alta o critica è aperta da più di **14 giorni**.
+- **Iniziato** finché una credenziale di gravità alta o critica è aperta da più di 14 giorni. La nota
+  dice quante sono, mai quale casella. Torna Implementato quando sono gestite.
+- **Torna alla risposta precedente** quando la licenza scade, o quando nessun controllo viene eseguito
+  per **45 giorni**.
+
+Prima del primo report non viene scritto nulla. La nota del controllo dice anche che la politica
+delle password non è visibile al servizio: la documenta la tua organizzazione. Un livello più alto
+impostato da te viene mantenuto, e quando una persona modifica il controllo il servizio non lo tocca
+più.
+
+Il controllo viene rivalutato dopo ogni controllo, ogni segnatura e ogni report emesso, e una volta al
+giorno.
+
+## Email, notifiche e interruttori
+
+Email e notifiche nella campanella restano spente finché ogni persona non le attiva. L'interruttore è
+**Cyber Risk Investigation**: "Nuove credenziali esposte e report pronti da scaricare". Esiste solo
+per Proprietari e Responsabili della sicurezza.
+
+Le **email** sono scritte nella lingua delle comunicazioni dell'organizzazione; quando più tue
+organizzazioni hanno novità nello stesso momento, una sola email le copre tutte:
+
+- **Primi risultati**, dopo il primo controllo, con le credenziali trovate o la notizia che il primo
+  controllo non ne ha trovate;
+- **Nuove credenziali esposte**, con l'avviso allegato;
+- **Nuovo report**, quando Aegister ne emette uno.
+
+**Campanella:** nuove credenziali esposte, **Primi risultati**, credenziali esposte ora più gravi,
+**Nuovo report Cyber Risk Investigation**, e **Rivedere gli account monitorati** quando le tue persone
+sono cambiate dall'ultima conferma.
+
+Dove attivarli:
+
+- **I tuoi:** **Profilo → Notifiche**, sulla riga **Cyber Risk Investigation** di ogni organizzazione
+  in cui sei Proprietario o Responsabile della sicurezza.
+- **Quelli di ogni membro:** un Proprietario li imposta in **Organizzazioni → la tua organizzazione →
+  Membri**, oppure imposta l'email dei membri in **Chi riceve gli avvisi** nella configurazione. Un
+  Responsabile della sicurezza li vede lì in sola lettura.
+
+Vedi [scegliere chi riceve gli avvisi](/documentation/it/cloud-defender/alerts-and-reports#scegliere-chi-riceve-gli-avvisi)
+per come funzionano gli interruttori tra i servizi.
+
+## Dall'API
+
+Con un token API puoi [scaricare un report mensile](/api-reference/it/cyber-risk-investigation/download-monthly-report)
+e [scaricare un avviso](/api-reference/it/cyber-risk-investigation/download-leak-notice). Gli id di
+report e avvisi vengono dalla [pagina dell'organizzazione](/api-reference/it/cyber-risk-investigation/get-exposure-page).

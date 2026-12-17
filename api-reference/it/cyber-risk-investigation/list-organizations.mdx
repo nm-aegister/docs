@@ -1,0 +1,6 @@
+---
+title: "Elenca le organizzazioni con Cyber Risk Investigation"
+sidebarTitle: "Elenco organizzazioni"
+description: "Leggi ciò che mostra l'elenco Cyber Tools → Cyber Risk Investigation: ogni organizzazione in cui sei Proprietario o Responsabile della sicurezza che ha o ha avuto la licenza Cyber Risk Investigation, con le credenziali da gestire per gravità (`open_by_severity`), la più grave, quando è stata trovata l'ultima credenziale ed emesso l'ultimo report, e lo stato della configurazione (`not_set_up`, `starting`, `watched`, oppure `changes` quando una modifica attende la conferma). `view=directory` è obbligatorio (400 senza); aggiungi `organization=123` per una sola organizzazione. I Visualizzatori non vedono nulla: un'organizzazione in cui sei Visualizzatore risponde 403 `forbidden`."
+openapi: get /api/v1/cyber-tools/exposure
+---

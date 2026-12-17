@@ -1,0 +1,93 @@
+---
+title: "Cyber Risk Investigation: configurare cosa sorvegliare"
+sidebarTitle: "Configurazione"
+description: "Come Proprietari e Responsabili della sicurezza scelgono i domini controllati ogni giorno, gli account monitorati in continuo e chi riceve gli avvisi, e poi confermano la configurazione di Cyber Risk Investigation."
+---
+
+La configurazione decide cosa sorveglia Cyber Risk Investigation e chi viene avvisato. Nulla viene
+sorvegliato finché una persona non la conferma, quindi il primo passo dopo che Aegister ha concesso la
+licenza è aprire la configurazione e confermarla.
+
+**Chi:** Proprietari e Responsabili della sicurezza, finché la licenza è attiva.
+
+**Dove:** il pulsante **Configurazione** in alto nella pagina **Cyber Risk Investigation**
+dell'organizzazione, o la riga della Dashboard **Avviare Cyber Risk Investigation**. Se fai parte di
+una sola organizzazione mai configurata, la voce di menu apre direttamente la configurazione.
+
+La pagina ha tre sezioni, ciascuna chiusa con **Salva**. Accanto, la scheda **Servizio** riassume
+ciò che è impostato e segna ogni sezione completata con **Fatto**.
+
+## 1. Domini controllati ogni giorno
+
+Un dominio copre tutti i suoi indirizzi: non occorre aggiungerli uno a uno.
+
+- La pagina propone i domini del profilo dell'organizzazione e l'host del suo sito web.
+- Un sottodominio di un dominio in elenco resta fuori con **Coperto da example.com**: la ricerca del
+  dominio lo copre già. L'host di accesso della Console resta fuori come **Pagina di accesso di
+  terzi**.
+- **Aggiungere un dominio** ne aggiunge un altro. Un servizio di posta pubblico (come il dominio di una
+  webmail gratuita) viene rifiutato, perché non è un dominio dell'organizzazione. Puoi elencare fino a
+  50 domini.
+- **Aggiungi una nota** tiene una breve nota accanto a un dominio, per esempio "solo posta": testo
+  semplice su una riga, al massimo 200 caratteri. Le note si salvano subito e non chiedono conferma.
+
+## 2. Account monitorati in continuo
+
+Ogni account spuntato è monitorato in continuo, oltre al controllo giornaliero. Prima amministratori
+di sistema, consiglieri di amministrazione e dirigenti.
+
+- La pagina propone le persone delle tabelle che tieni in **Conformità → Postura Cyber** e i membri
+  della Console, ordinati per gruppo: **Amministratori di sistema**, **Consiglieri di
+  amministrazione**, **Dirigenti**, **Altri** e **Caselle di servizio**. Le caselle di servizio
+  condivise non vengono mai spuntate per te.
+- Per aggiungere un indirizzo a mano, assegnagli un gruppo.
+- Il contatore mostra quanti account sono spuntati rispetto al limite. Il limite lo fissa Aegister (5,
+  salvo accordi diversi). Al limite la pagina dice **Tutti i posti sono occupati: deselezionare prima
+  un account.** Chiedi ad Aegister se te ne servono di più.
+
+## 3. Chi riceve gli avvisi
+
+Ogni avviso arriva per email con il PDF; il report mensile solo ai membri. Una spunta vale subito,
+senza conferma.
+
+- **Membri:** una riga per ogni Proprietario e Responsabile della sicurezza, con il suo interruttore email
+  di Cyber Risk Investigation. Qui può spuntarlo solo un Proprietario. Un Responsabile della sicurezza lo
+  vede in sola lettura, con **Le email dei membri le modifica il titolare; la propria si trova in
+  Profilo → Notifiche.**
+- **Indirizzi esterni:** fino a 10 indirizzi esterni alla Console, come un fornitore o un consulente.
+  Ognuno riceve ogni avviso con il suo PDF, senza link alla Console e mai il report mensile. Un
+  indirizzo che appartiene a un membro segue invece l'interruttore di quel membro, e l'indirizzo di un
+  Visualizzatore non riceve mai email.
+
+I Visualizzatori non hanno interruttori per questo servizio.
+
+## Confermare
+
+Fai clic su **Conferma e avvia il monitoraggio** (la prima volta) o **Conferma le modifiche** (in
+seguito). Il monitoraggio parte appena confermato: la prima ricerca viene eseguita entro un'ora.
+Seguono l'email e la notifica **Primi risultati**, anche quando non si trova nulla.
+
+Modificare domini o account dopo una conferma salva una bozza: la configurazione confermata resta
+sorvegliata finché non confermi di nuovo, e la Dashboard mostra **Confermare le modifiche a Cyber
+Risk Investigation**. Note e destinatari degli avvisi si salvano subito e non chiedono conferma.
+
+## Tenerla aggiornata
+
+Le persone arrivano e se ne vanno. Una volta al giorno, e ogni volta che apri la configurazione, la
+Console confronta le tue tabelle delle persone e i membri con ciò che hai confermato:
+
+- Le nuove persone che la pagina proporrebbe, e gli account confermati che nessuna tabella o
+  iscrizione cita più, vengono segnati **Da rivedere**.
+- La campanella e la Dashboard dicono **Rivedere gli account monitorati**, e la scheda **Domini e
+  account** mostra **Modifiche dopo la conferma** con **Rivedi e conferma**.
+
+Ciò che viene sorvegliato non cambia mai da solo: una persona rivede l'elenco e lo conferma.
+
+## Dall'API
+
+La configurazione è disponibile anche con un token API:
+[leggerla](/api-reference/it/cyber-risk-investigation/get-setup),
+[salvare la bozza](/api-reference/it/cyber-risk-investigation/save-setup),
+[confermarla](/api-reference/it/cyber-risk-investigation/confirm-setup),
+[impostare gli indirizzi esterni](/api-reference/it/cyber-risk-investigation/set-external-addresses)
+e [impostare le note sui domini](/api-reference/it/cyber-risk-investigation/set-domain-notes).

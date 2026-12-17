@@ -1,0 +1,103 @@
+---
+title: "Cyber Risk Investigation: notices, monthly report and NIS 2"
+sidebarTitle: "Notices and reports"
+description: "The leak notices Cyber Risk Investigation sends, the monthly report Aegister releases, the NIS 2 control it answers, and the emails, bells and switches that tell Owners and Security Officers."
+---
+
+Cyber Risk Investigation tells you about a leak in two ways: a **notice** as soon as a check finds
+new credentials, and a **monthly report** of everything found and handled. Both are for Owners and
+Security Officers; Viewers receive and see neither.
+
+## Leak notices
+
+When a check finds credentials of yours **for the first time**, the Console writes an **Exposed
+credentials notice**: one A4 page with **What happened**, the exposed credentials, and **What to do
+now**. It never shows a password or where the credential was found, and it is written in the
+organization's communication language.
+
+It reaches:
+
+- **Owners and Security Officers who switched on the Cyber Risk Investigation email**, attached to the
+  new exposed credentials email.
+- **The external addresses** set in the setup's **Who receives the notices** (up to 10): a supplier or
+  consultant outside the Console receives each notice and its PDF, with no link to the Console and
+  nothing else.
+
+The **Notices** tab lists every notice with **Date**, **Credentials**, **Account**, **First seen** and
+**Sent to** (the recipients when it was sent). Anyone who can open the page can download a notice
+again. With no notice yet, the tab says **No notice yet** and who a notice would reach today.
+
+## The monthly report
+
+One report per calendar month, from the month the setup was first confirmed. A month with nothing
+new still gets its report, which then says **No new credential exposure in the period.**
+
+**Aegister releases the report** after the month ends. On release:
+
+- it appears in the **Reports** tab with **Period**, **Released on** and **Contents**, and **Download
+  PDF**;
+- the bell rings **New Cyber Risk Investigation report**;
+- an email goes to the Owners and Security Officers who switched on the email. External addresses
+  never receive the report.
+
+The report opens with a summary and the data it covers: the domains watched (every address of each
+domain, checked every day) and the **Accounts with 24/7 alerts**, listed by address. Then the month's
+exposures, one row per address with its severity and what to do or your answer, the numbered actions,
+the dark-web mentions of the month, and the list of every credential found. Addresses and names are
+whole, so you know whom to call; passwords never appear.
+
+When the licence ends, the report for its last month is still released and emailed. A month that
+starts after the licence has ended gets no report.
+
+## The NIS 2 control
+
+If your organization uses the NIS 2 framework in **Compliance → Cyber Posture**, Cyber Risk
+Investigation answers control **3.1.1 (2)**, "Credenziali robuste" (strong credentials), with the
+latest released report as evidence:
+
+- **Implemented** while the licence is live, a report has been released, and no high or critical
+  exposed credential has been open for more than **14 days**.
+- **Started** while any high or critical credential has been open longer than 14 days. The note says
+  how many, never which mailbox. It goes back to Implemented once they are handled.
+- **Back to the earlier answer** when the licence ends, or when no check has run for **45 days**.
+
+Nothing is written before the first report. The control's note also says that the password policy
+itself is not visible to the service: your organization documents it. A higher level you set yourself
+is kept, and once a person changes the control, the service leaves it alone.
+
+The control is checked again after each check, each mark and each released report, and once a day.
+
+## Emails, bells and switches
+
+Emails and bells are off until each person switches them on. The switch is **Cyber Risk
+Investigation**: "New exposed credentials, and reports ready to download". It exists only for Owners
+and Security Officers.
+
+**Emails** are written in the organization's communication language; when several of your
+organizations have news at the same time, one email covers them all:
+
+- **First results**, after the first check, with the credentials found or the news that the first
+  check found none;
+- **New exposed credentials**, with the leak notice attached;
+- **New report**, when Aegister releases one.
+
+**Bells:** new exposed credentials, **First results**, exposed credentials now more serious, **New
+Cyber Risk Investigation report**, and **Review the monitored accounts** when your people changed
+since the last confirmation.
+
+Where to switch them:
+
+- **Your own:** **Profile → Notifications**, on the **Cyber Risk Investigation** line of each
+  organization where you are an Owner or Security Officer.
+- **Every member's:** an Owner sets them on **Organizations → your organization → Members**, or sets
+  the members' email in the setup's **Who receives the notices**. A Security Officer sees them
+  read-only there.
+
+See [choosing who receives alerts](/documentation/en/cloud-defender/alerts-and-reports#choosing-who-receives-alerts)
+for how the switches work across services.
+
+## From the API
+
+With an API token you can [download a monthly report](/api-reference/cyber-risk-investigation/download-monthly-report)
+and [download a leak notice](/api-reference/cyber-risk-investigation/download-leak-notice). The report
+and notice ids come from [the organization's page](/api-reference/cyber-risk-investigation/get-exposure-page).

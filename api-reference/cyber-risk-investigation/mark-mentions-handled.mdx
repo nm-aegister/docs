@@ -1,0 +1,6 @@
+---
+title: "Mark dark-web mentions as handled"
+sidebarTitle: "Mark mentions handled"
+description: "The mark on a row of the Dark-web mentions tab: send the `mention_keys` (1 to 500) and the `action`: `checked` (checked, nothing to do), `incident_opened`, `not_ours` (not about us) or `other`. The mention keeps who marked it, when and what was done. `incident_opened` only records your answer: it opens no incident. Owners and Security Officers, while the licence is live (403 `licence_ended`)."
+openapi: post /api/v1/cyber-tools/exposure/{organization_id}/mentions/handled
+---

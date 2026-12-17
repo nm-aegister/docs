@@ -1,0 +1,90 @@
+---
+title: "Cyber Risk Investigation: setting up what is watched"
+sidebarTitle: "Setup"
+description: "How Owners and Security Officers choose the domains checked every day, the accounts monitored continuously and who receives the leak notices, then confirm the Cyber Risk Investigation setup."
+---
+
+The setup decides what Cyber Risk Investigation watches and who is told. Nothing is watched until a
+person confirms it, so the first step after Aegister grants the licence is to open the setup and
+confirm it.
+
+**Who:** Owners and Security Officers, while the licence is live.
+
+**Where:** the **Setup** button at the top of the organization's **Cyber Risk Investigation** page,
+or the Dashboard row **Start Cyber Risk Investigation**. If you belong to one organization that was
+never set up, the menu entry opens the setup directly.
+
+The page has three sections, each closed with **Save**. A **Service** card beside them sums up what
+is set and marks each finished section **Done**.
+
+## 1. Domains checked every day
+
+A domain covers every address on it: no need to add them one by one.
+
+- The page proposes the domains of the organization's profile and the host of its website.
+- A subdomain of a listed domain is left out with **Covered by example.com**: the domain's search
+  already covers it. The Console's own sign-in host is left out as **Third-party sign-in page**.
+- **Add a domain** adds one more. A public mail service (such as a free webmail domain) is refused,
+  because it is not the organization's domain. You can list up to 50 domains.
+- **Add a note** keeps a short note beside a domain, for example "mail only": plain text on one line,
+  at most 200 characters. Notes are saved at once and need no confirmation.
+
+## 2. Continuously monitored accounts
+
+Each ticked account is continuously monitored, on top of the daily check. System administrators,
+board members and managers first.
+
+- The page proposes people from the people tables you keep in **Compliance → Cyber Posture** and from
+  the Console's members, sorted by group: **System administrators**, **Board members**,
+  **Managers**, **Others** and **Service mailboxes**. Shared service mailboxes are never ticked for
+  you.
+- To add an address by hand, give it a group.
+- The counter shows how many are ticked out of the limit. The limit is set by Aegister (5 unless
+  agreed otherwise). At the limit the page says **Every slot is used: untick an account first.** Ask
+  Aegister if you need more.
+
+## 3. Who receives the notices
+
+Each notice is emailed with its PDF; the monthly report goes to members only. A tick is saved at
+once, with no confirmation.
+
+- **Members:** one line per Owner and Security Officer, with their Cyber Risk Investigation email
+  switch. Only an Owner can tick it here. A Security Officer sees it read-only, with **The owner
+  changes the members' email; yours is in Profile → Notifications.**
+- **External addresses:** up to 10 addresses outside the Console, such as a supplier or a consultant.
+  Each receives every leak notice and its PDF, with no link to the Console and never the monthly
+  report. An address that belongs to a member follows that member's own switch instead, and a
+  Viewer's address is never mailed.
+
+Viewers have no switch for this service.
+
+## Confirm
+
+Click **Confirm and start watching** (the first time) or **Confirm the changes** (later). The watch
+starts as soon as it is confirmed: the first search runs within the hour. The **First results**
+email and bell follow, even when nothing is found.
+
+Changing domains or accounts after a confirmation saves a draft: the confirmed setup stays watched
+until you confirm again, and the Dashboard shows **Confirm the Cyber Risk Investigation changes**.
+Notes and notice recipients are saved at once and need no confirmation.
+
+## Keeping it current
+
+People join and leave. Once a day, and each time the setup is opened, the Console compares your
+people tables and members with what you confirmed:
+
+- New people the page would propose, and confirmed accounts that no table or membership names any
+  more, are marked **To review**.
+- The bell and the Dashboard say **Review the monitored accounts**, and the **Domains and accounts**
+  tab shows **Changed since confirmation** with **Review and confirm**.
+
+What is watched never changes by itself: a person reviews the list and confirms it.
+
+## From the API
+
+The setup is also available with an API token:
+[read it](/api-reference/cyber-risk-investigation/get-setup),
+[save the draft](/api-reference/cyber-risk-investigation/save-setup),
+[confirm it](/api-reference/cyber-risk-investigation/confirm-setup),
+[set the external addresses](/api-reference/cyber-risk-investigation/set-external-addresses) and
+[set the domain notes](/api-reference/cyber-risk-investigation/set-domain-notes).

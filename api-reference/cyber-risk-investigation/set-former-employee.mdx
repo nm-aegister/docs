@@ -1,0 +1,6 @@
+---
+title: "Mark a mailbox as a former employee's"
+sidebarTitle: "Former employee"
+description: "The answer 'Former employee, account deactivated' of the Credentials and People tabs. Send `finding_key` (a credential of the mailbox, or the People row's `finding_key`) with `former: true` to confirm it, or `former: false` to withdraw the answer. While it holds, every credential of that mailbox, found now or later, counts as handled and raises no alert, and the reports list it apart. Refused with 409 `on_list` while the people tables in Cyber Posture still name the address: remove it there first. Owners and Security Officers, while the licence is live (403 `licence_ended`)."
+openapi: post /api/v1/cyber-tools/exposure/{organization_id}/findings/former
+---

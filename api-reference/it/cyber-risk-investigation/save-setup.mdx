@@ -1,0 +1,6 @@
+---
+title: "Salva la bozza della configurazione di Cyber Risk Investigation"
+sidebarTitle: "Salva la configurazione"
+description: "Salva l'intera bozza, come fa il pulsante Salva di ogni sezione della configurazione: i `domains` controllati ogni giorno (al massimo 50) e gli `accounts` monitorati in continuo, ciascuno con la sua `email`, un `name` facoltativo e un `group` (`administrator`, `board`, `director`, `member`, `service`) per un indirizzo aggiunto a mano. Nulla di ciò che è monitorato cambia finché non confermi. 400 `public_mail` (il dominio di un servizio di posta pubblico), `subdomain` (coperto da un dominio in elenco), `sign_in_page`, o `no_slots` (più account del limite). Proprietari e Responsabili della sicurezza, finché la licenza è attiva (403 `licence_ended`)."
+openapi: put /api/v1/cyber-tools/exposure/{organization_id}/setup
+---

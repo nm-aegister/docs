@@ -1,0 +1,6 @@
+---
+title: "Set the external addresses for Cyber Risk Investigation notices"
+sidebarTitle: "Set external addresses"
+description: "The 'External addresses' of the setup's 'Who receives the notices': send the whole list `contacts`, each `{email, name}`, at most 10. These people outside the Console (a supplier, a consultant) receive each leak notice and its PDF by email, never the monthly report and no Console link. A member's address follows that member's own email switch, and a Viewer's is never mailed. Saved at once, with no confirmation; 400 `invalid` for a bad entry. Owners and Security Officers, while the licence is live (403 `licence_ended`)."
+openapi: put /api/v1/cyber-tools/exposure/{organization_id}/setup/contacts
+---

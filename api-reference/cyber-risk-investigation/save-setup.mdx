@@ -1,0 +1,6 @@
+---
+title: "Save the Cyber Risk Investigation setup draft"
+sidebarTitle: "Save the setup"
+description: "Saves the whole draft, as each setup section's Save does: the `domains` checked every day (at most 50) and the `accounts` monitored continuously, each with its `email`, an optional `name`, and a `group` (`administrator`, `board`, `director`, `member`, `service`) for an address you add by hand. Nothing monitored changes until you confirm. 400 `public_mail` (a public mail service's domain), `subdomain` (covered by a listed domain), `sign_in_page`, or `no_slots` (more accounts than the limit). Owners and Security Officers, while the licence is live (403 `licence_ended`)."
+openapi: put /api/v1/cyber-tools/exposure/{organization_id}/setup
+---
