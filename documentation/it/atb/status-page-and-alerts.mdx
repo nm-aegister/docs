@@ -1,7 +1,7 @@
 ---
 title: "Threat Blocker: pagina di stato, avvisi e report settimanale"
 sidebarTitle: "Pagina di stato e avvisi"
-description: "Cosa mostrano le pagine Threat Blocker della Cyber Console (riquadri, Host in elenco, Registro delle connessioni, Apparato e i suoi controlli), e gli avvisi e il report settimanale che Threat Blocker invia."
+description: "Cosa mostrano le pagine Threat Blocker della Cyber Console (riquadri, IP segnalati, Registro delle connessioni, Apparato e i suoi controlli), e gli avvisi e il report settimanale che Threat Blocker invia."
 ---
 
 Apri **Protezione → Threat Blocker** per vedere i tuoi apparati. Ogni Visualizzatore, Responsabile
@@ -30,9 +30,9 @@ In alto ci sono quattro riquadri, ciascuno porta alla sua scheda:
 - **Connessioni bloccate:** le connessioni rifiutate nel periodo. **Di cui dal Threat Blocker**
   conta quelle rifiutate dalla regola del firewall che applica l'elenco del Threat Blocker (in
   serie, ogni rifiuto: il Threat Blocker è il tuo firewall).
-- **Host in elenco:** gli indirizzi dell'elenco delle minacce che si sono collegati, con i loro
+- **IP segnalati:** gli indirizzi dell'elenco delle minacce che si sono collegati, con i loro
   paesi e il più attivo.
-- **Connessioni ispezionate:** la quota consentita e bloccata. **Consentite con host in elenco**
+- **Connessioni ispezionate:** la quota consentita e bloccata. **Consentite con IP segnalati**
   conta le connessioni che il firewall ha lasciato passare con un indirizzo dell'elenco, e che
   l'elenco avrebbe dovuto fermare; in parallelo, **Bloccate dal firewall** conta i rifiuti delle
   altre regole del firewall.
@@ -43,11 +43,11 @@ Le schede:
 
 - **Panoramica:** i paesi di provenienza delle connessioni, l'attività nel tempo (traffico o livello
   di rischio), le fasce orarie e gli esiti delle connessioni.
-- **Host in elenco:** gli indirizzi in elenco che hanno raggiunto la tua rete, in classifica, con il
-  loro **Crime Score**, le **Porte raggiunte**, e i **Dispositivi che hanno contattato host in
-  elenco** dall'interno della tua rete.
+- **IP segnalati:** gli indirizzi dell'elenco che hanno raggiunto la tua rete, in classifica, con il
+  loro **Crime Score**, le **Porte raggiunte**, e i **Dispositivi interni collegati a IP
+  segnalati**.
 - **Registro delle connessioni:** ogni connessione registrata dall'apparato, con il suo **Esito**:
-  **Bloccata dal Threat Blocker**, **Bloccata dal firewall**, **Consentita con host in elenco** o
+  **Bloccata dal Threat Blocker**, **Bloccata dal firewall**, **Consentita con IP segnalato** o
   **Consentita**. Filtra per esito, **Porta di destinazione**, **Direzione**, **Livello di rischio**
   o **Regola firewall**, ed **Esporta** ciò che vedi.
 - **Apparato:** i dati dell'apparato (servizi, tipo di configurazione, ultimi dati ricevuti, IP
@@ -58,7 +58,7 @@ Le schede:
   - **Accesso remoto:** **Raggiungibile** quando Aegister raggiunge l'apparato tramite la sua VPN per
     gestirlo e aggiornarlo.
 
-In parallelo, gli esiti, gli host in elenco, gli avvisi sull'elenco IP e il report settimanale
+In parallelo, gli esiti, gli IP segnalati, gli avvisi sull'elenco IP e il report settimanale
 derivano dai log che il tuo firewall inoltra all'apparato (vedi
 [Come attivarlo](/documentation/it/atb/how-to-get-started)). Senza l'inoltro dei log queste pagine
 restano vuote.
@@ -75,8 +75,8 @@ Via email e nella campanella, l'interruttore porta:
 - **Apparato offline o controllo non superato, poi il ritorno alla normalità:** quando l'apparato
   smette di comunicare o un suo controllo non è superato, e di nuovo quando torna alla normalità.
 - **Elenco IP non applicato o non aggiornato**, per gli apparati in parallelo con l'inoltro dei log:
-  - *non applicato*: nelle ultime 24 ore il firewall ha consentito connessioni con indirizzi in
-    elenco, e la regola che applica l'elenco non ne ha bloccata nessuna, in entrambe le direzioni o
+  - *non applicato*: nelle ultime 24 ore il firewall ha consentito connessioni con IP
+    segnalati, e la regola che applica l'elenco non ne ha bloccata nessuna, in entrambe le direzioni o
     solo in entrata. L'email indica le regole che hanno consentito il traffico e cosa verificare,
     di solito che la regola dell'elenco venga prima delle regole che pubblicano i tuoi server.
   - *non aggiornato*: l'apparato comunica, ma ha smesso di scaricare l'elenco IP dalla Cyber
@@ -90,7 +90,7 @@ Solo via email, lo stesso interruttore porta il **Report settimanale**.
 
 Ogni lunedì, un'email con la settimana precedente di ciascuno dei tuoi apparati, e un report PDF per
 apparato in allegato. Per ogni apparato riporta le **Connessioni bloccate**, **Di cui dal Threat
-Blocker**, le connessioni **Consentite con host in elenco** e gli **Host in elenco che si sono
-collegati**. Segue un elenco **Da controllare**: un apparato il cui firewall ha consentito
-connessioni con host in elenco, o i cui dispositivi interni hanno contattato host in elenco. Quando
+Blocker**, le connessioni **Consentite con IP segnalati** e gli **IP segnalati che si sono
+collegati alla rete**. Segue un elenco **Da controllare**: un apparato il cui firewall ha consentito
+connessioni con IP segnalati, o i cui dispositivi interni hanno contattato IP segnalati. Quando
 non c'è nulla, l'email dice **Nulla richiede la vostra attenzione**.
