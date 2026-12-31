@@ -1,0 +1,6 @@
+---
+title: "Send the sign-in mail again to everyone who never signed in"
+sidebarTitle: "Send the invitations again"
+description: "The Send the invitation again to N people button: a new email to set the password, valid for 7 days, to each Trainee who never signed in and was sent none today, or only to the ids in `learners` (at most 1000; any other id is ignored). One call tries at most 10 people: send the ids in `left` again to continue. Answers how many were `sent`, `skipped` (a password is already set) and `failed`. Owners and Security Officers. 503 when the account service does not answer and no email was sent."
+openapi: post /api/v1/courses/organizations/{organization_id}/access
+---

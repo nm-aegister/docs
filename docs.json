@@ -238,7 +238,8 @@
                     "group": "Organizzazione",
                     "pages": [
                       "api-reference/it/training/list-training-organizations",
-                      "api-reference/it/training/get-organization-training"
+                      "api-reference/it/training/get-organization-training",
+                      "api-reference/it/training/list-notice-recipients"
                     ]
                   },
                   {
@@ -249,6 +250,7 @@
                       "api-reference/it/training/enrol-people",
                       "api-reference/it/training/correct-participant-address",
                       "api-reference/it/training/resend-sign-in-mail",
+                      "api-reference/it/training/resend-sign-in-mails",
                       "api-reference/it/training/remove-person"
                     ]
                   },
@@ -257,6 +259,7 @@
                     "pages": [
                       "api-reference/it/training/assign-courses",
                       "api-reference/it/training/change-course-deadline",
+                      "api-reference/it/training/change-course-deadlines",
                       "api-reference/it/training/remove-assigned-course"
                     ]
                   },
@@ -781,7 +784,8 @@
                     "group": "Organization",
                     "pages": [
                       "api-reference/training/list-training-organizations",
-                      "api-reference/training/get-organization-training"
+                      "api-reference/training/get-organization-training",
+                      "api-reference/training/list-notice-recipients"
                     ]
                   },
                   {
@@ -792,6 +796,7 @@
                       "api-reference/training/enrol-people",
                       "api-reference/training/correct-participant-address",
                       "api-reference/training/resend-sign-in-mail",
+                      "api-reference/training/resend-sign-in-mails",
                       "api-reference/training/remove-person"
                     ]
                   },
@@ -800,6 +805,7 @@
                     "pages": [
                       "api-reference/training/assign-courses",
                       "api-reference/training/change-course-deadline",
+                      "api-reference/training/change-course-deadlines",
                       "api-reference/training/remove-assigned-course"
                     ]
                   },

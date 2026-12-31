@@ -1,0 +1,6 @@
+---
+title: "Change the deadline of several assigned Training courses"
+sidebarTitle: "Change several deadlines"
+description: "The Change deadlines action: one new `due_on` for all the courses in `assignments` (assignment ids, at most 5000), from today to the last day of the licence. All or none: 404 `not_found` names the first id that is not a course assigned in the organization. A course already completed keeps its date. The bell of each person shows the new deadline. Answers `changed`, how many deadlines moved. Owners and Security Officers. 403 `not_licensed` outside the licence period."
+openapi: put /api/v1/courses/organizations/{organization_id}/assignments/deadline
+---

@@ -1,6 +1,6 @@
 ---
-title: "Sollecita un partecipante in ritardo"
+title: "Sollecita un partecipante in ritardo o vicino alla scadenza"
 sidebarTitle: "Sollecita una persona"
-description: "L'azione Invia un promemoria nel pannello di una persona: invia di nuovo, subito, la mail Corso in ritardo per ogni suo corso oltre la scadenza, e fa suonare la sua campanella. Una volta al giorno per persona. Proprietari e Responsabili della sicurezza. Rifiuti: 409 `reminded_today`, 409 `not_late` quando nessun corso è oltre la scadenza, 502 `mail_failed`."
+description: "L'azione Invia un promemoria nel pannello di una persona: invia subito una mail con tutti i suoi corsi in ritardo o in scadenza entro 7 giorni, e fa suonare la sua campanella. Una volta al giorno per persona. Solo Proprietari e Responsabili della sicurezza. Rifiuti: 409 `reminded_today` se ha già ricevuto un promemoria oggi, 409 `not_due` se nessun corso è in ritardo o in scadenza entro 7 giorni, 502 `mail_failed` se la mail non è partita."
 openapi: post /api/v1/courses/organizations/{organization_id}/learners/{learner_id}/reminder
 ---

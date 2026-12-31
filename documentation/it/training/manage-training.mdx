@@ -28,7 +28,7 @@ Sotto, **Formazione in sintesi** ha tre riquadri:
   completati.
 - **Da sollecitare:** le persone in ritardo, quelle che non hanno mai effettuato l'accesso tre
   giorni dopo la mail di accesso, e quelle con un questionario da ripetere. Conta anche le persone
-  con corsi in scadenza entro 14 giorni.
+  con corsi in scadenza entro 7 giorni.
 - **Registro:** quanti corsi sono stati completati e, con NIS 2, quando il registro è stato inviato
   l'ultima volta a Postura Cyber.
 
@@ -100,8 +100,9 @@ Fai clic su una persona per aprire il suo pannello:
 
 E queste azioni:
 
-- **Invia un promemoria:** invia di nuovo, subito, la mail "Corso in ritardo" per ogni corso oltre
-  la scadenza. Una volta al giorno per persona, e solo a chi è in ritardo.
+- **Invia un promemoria:** invia subito una mail con tutti i corsi della persona in ritardo o in
+  scadenza entro 7 giorni, e fa suonare la sua campanella. Una volta al giorno per persona, e solo a
+  chi ha almeno un corso in ritardo o in scadenza entro 7 giorni.
 - **Invia di nuovo l’invito:** una nuova mail per impostare la password, per un Partecipante che non
   l'ha ancora impostata (per esempio dopo i 7 giorni).
 - **Correggi l’indirizzo:** per un Partecipante iscritto con un indirizzo sbagliato che non ha mai
@@ -114,8 +115,17 @@ E queste azioni:
 - **Rimuovi la persona:** chiude la sua formazione. Un Partecipante perde l'accesso; un membro
   mantiene il suo ruolo. I corsi non iniziati vengono ritirati, risultati e attestati restano.
 
-Per sollecitare più persone insieme, filtra **Da sollecitare** o **In ritardo**, selezionale e usa
-**Invia un promemoria a N persone**. Chi ha già ricevuto un promemoria oggi viene saltato.
+Per sollecitare più persone insieme, filtra **Da sollecitare** o **In ritardo** e usa **Invia un
+promemoria a N persone**: lo riceve chi, nell'elenco filtrato, ha un corso in ritardo o in scadenza
+entro 7 giorni. Chi ha già ricevuto un promemoria oggi viene saltato.
+
+Allo stesso modo, **Invia di nuovo l'invito a N persone** invia una nuova mail per impostare la
+password a chi, nell'elenco filtrato, non ha mai effettuato l'accesso. Il pulsante c'è anche con il
+filtro **Nessun accesso effettuato**. Chi ha già ricevuto l'invito oggi viene saltato.
+
+Per spostare più scadenze insieme, usa **Cambia le scadenze**: scegli i corsi e le persone e imposta
+una sola nuova data, da oggi all'ultimo giorno della licenza. Cambia solo la scadenza dei corsi non
+completati, e la campanella di ogni persona mostra quella nuova.
 
 Raramente serve sollecitare a mano: ogni partecipante riceve promemoria automatici **14 e 3 giorni
 prima di ogni scadenza e il giorno dopo**.
@@ -178,7 +188,8 @@ segna mai come approvato.
 |---|---|
 | Viene assegnato un corso | Corso assegnato |
 | 14 e 3 giorni prima della scadenza | Corso in scadenza |
-| Il giorno dopo la scadenza (una volta), o quando invii un promemoria | Corso in ritardo |
+| Il giorno dopo la scadenza (una volta) | Corso in ritardo |
+| Quando invii un promemoria | Corso in scadenza, Corso in ritardo o, con corsi in entrambi gli stati, Aggiornamento sui corsi |
 | Il corso è superato | Attestato disponibile, con il PDF allegato |
 
 Anche la loro campanella mostra un nuovo corso, una scadenza vicina, un corso in ritardo, un
@@ -211,5 +222,5 @@ Tutto ciò che è descritto qui è disponibile anche con un token API, nell'
 [API di Formazione](/api-reference/it/training/list-training-organizations): iscrivi le persone con
 [Aggiungi persone](/api-reference/it/training/enrol-people), assegna i corsi con
 [Assegna corsi](/api-reference/it/training/assign-courses), sollecita con
-[Sollecita le persone in ritardo](/api-reference/it/training/remind-late-people), e leggi il
+[Sollecita più persone](/api-reference/it/training/remind-late-people), e leggi il
 [registro](/api-reference/it/training/get-training-register).

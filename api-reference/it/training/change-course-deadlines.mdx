@@ -1,0 +1,6 @@
+---
+title: "Cambia la scadenza di più corsi di Formazione assegnati"
+sidebarTitle: "Cambia più scadenze"
+description: "L'azione Cambia le scadenze: imposta una sola nuova data `due_on`, da oggi all'ultimo giorno della licenza, per tutti i corsi in `assignments` (gli id delle assegnazioni, al massimo 5000). Le scadenze cambiano tutte o nessuna: 404 `not_found` indica il primo id che non è un corso assegnato nell'organizzazione. Un corso già completato mantiene la sua data. La campanella di ogni persona mostra la nuova scadenza. Risponde `changed`, quante scadenze sono cambiate. Solo Proprietari e Responsabili della sicurezza. 403 `not_licensed` fuori dal periodo di licenza."
+openapi: put /api/v1/courses/organizations/{organization_id}/assignments/deadline
+---

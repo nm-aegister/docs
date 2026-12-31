@@ -1,0 +1,6 @@
+---
+title: "Invia di nuovo la mail di accesso a chi non ha mai effettuato l'accesso"
+sidebarTitle: "Invia di nuovo gli inviti"
+description: "Il pulsante Invia di nuovo l'invito a N persone: una nuova mail per impostare la password, valida 7 giorni, a ogni Partecipante che non ha mai effettuato l'accesso e che oggi non l'ha ancora ricevuta. Con `learners` la invia solo agli id indicati (al massimo 1000; gli altri id vengono ignorati). Una chiamata tratta al massimo 10 persone: invia di nuovo gli id in `left` per continuare. Risponde quante mail sono state inviate (`sent`), quante persone sono state saltate perché hanno già impostato la password (`skipped`) e quanti invii non sono riusciti (`failed`). Solo Proprietari e Responsabili della sicurezza. 503 se il servizio degli account non risponde e nessuna mail è partita."
+openapi: post /api/v1/courses/organizations/{organization_id}/access
+---
